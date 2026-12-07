@@ -76,7 +76,7 @@ Create the carousel following this structure:
 - Must work as a standalone image in the feed
 
 **Slide 2 — The Problem / Context**
-- State the problem, frustration, or situation the audience recognizes
+- State the problem, frustration, or situation the audience recognizes. **The audience must think "this is exactly what happens to me"** — self-identification on slide 2 is what drives swiping. If the reader doesn't recognize themselves in the problem, they won't swipe to slide 3
 - Use a specific data point if available
 - Create the "open loop" that makes people keep swiping
 
@@ -123,6 +123,7 @@ Check every point:
 - [ ] CTA is clear and natural?
 - [ ] 4-10 slides total?
 - [ ] Caption is ready?
+- [ ] Self-identification: does the target persona see themselves in slide 2's problem?
 - [ ] The hero is the reader, not the brand?
 
 **AI Detection Check** (refer to `framework/ai-detection-signals.md`):

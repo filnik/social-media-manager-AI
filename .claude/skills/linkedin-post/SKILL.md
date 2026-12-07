@@ -74,6 +74,7 @@ Fill in the selected framework template with the provided topic. The post must:
 7. Be 800-1300 characters long
 8. Be written in the language determined in Step 3b (technical terms in English where natural)
 9. Incorporate data and insights from online research (Step 2) where relevant
+10. The target persona must see themselves in this content — the post should trigger "this is exactly my experience" or "finally someone says it". This is the primary virality driver. If the reader thinks "cool" but not "this is me", rewrite from the reader's perspective
 
 ### Step 5 — Verify with Checklist
 Check every point from the checklist in `framework/linkedin-playbook.md`:
@@ -88,6 +89,7 @@ Check every point from the checklist in `framework/linkedin-playbook.md`:
 - [ ] Max 1-2 functional emojis?
 - [ ] Natural CTA?
 - [ ] 800-1300 characters?
+- [ ] Self-identification: does the target persona read this and immediately think "this is me"?
 - [ ] Data/statistics are accurate with source?
 
 **AI Detection Check** (refer to `framework/ai-detection-signals.md`):

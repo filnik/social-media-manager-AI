@@ -2,26 +2,31 @@
 
 ## Platform Rules
 
-### LinkedIn Algorithm (2026)
-1. **The first 90 minutes decide everything**: engagement in the first 1.5 hours determines distribution
-2. **Comments are worth more than likes**: one comment = 5-10x the value of a like for the algorithm
-3. **External links get penalized**: posts with links in the body get ~40% less reach. Put links in comments
-4. **Dwell time matters**: longer posts that hold the reader's attention get rewarded
-5. **Conversations amplify**: when you reply to comments within 1 hour, the algorithm pushes the post
-6. **Carousels and documents** get high reach (native format)
-7. **Native videos** get decent reach, but lower than well-written text posts
-8. **Reposts** get very low reach. Leave a valuable comment instead of reposting
+### LinkedIn Algorithm (2026) — Powered by 360Brew
 
-### Optimal Posting Times (CET)
+LinkedIn's feed is now driven by **360Brew**, a 150B-parameter decoder-only LLM trained exclusively on LinkedIn data. This replaces the old multi-source system (chronological + trending + collaborative filtering) with unified semantic ranking.
+
+1. **Dwell time is the #1 signal**: posts read for 30+ seconds outperform those with 50 quick likes. The "See more" click is a tracked engagement signal
+2. **Saves > Comments > Likes**: a save = 5x the reach of a like and 2x a comment. Create saveable content (frameworks, lists, templates, how-tos, checklists)
+3. **Expert comments carry premium weight**: comments from industry experts weigh 5-7x more than random connection comments. A generic comment = near-zero value
+4. **Evaluation window: 3-8 hours** (not "90 minutes decide everything"). Delayed engagement (24-72h after publishing) performs 4-6x better — 360Brew interprets late engagement as lasting value. Reply to comments within 1h for the initial boost
+5. **External links penalized ~60%**: always put links in comments (penalty increased from ~40%)
+6. **Document posts (carousels)** = highest engagement format (6.6%). Then native video 30-90s (5.6%). Text (2-4%). Reposts = minimal reach
+7. **Topical consistency > volume**: 360Brew builds your "Topic DNA" over ~90 days. Diversifying too much dilutes distribution
+8. **Generic AI content gets downranked**: the system detects content that feels "engineered rather than written for humans". Authentic human voice is essential
+9. **Engagement pods detected and penalized**: 360Brew analyzes comment velocity, account relationships, and timing anomalies. Scripted comments get removed from "Most relevant"
+10. **1-3 highly relevant hashtags** (no longer 3-5). Optional: place them in the first comment
+
+### Optimal Posting Times (in your audience's timezone)
 | Day | Best time | Good time |
 |-----|-----------|-----------|
-| Monday | 8:00-9:00 | 12:30-13:30 |
-| Tuesday | 8:00-9:00 | 12:30-13:30 |
-| Wednesday | 8:00-9:00 | 17:00-18:00 |
-| Thursday | 8:00-9:00 | 12:30-13:30 |
-| Friday | 8:00-9:00 | 12:00-13:00 |
+| Monday | 8:00-9:00 | 10:00-11:00 |
+| **Tuesday** | **10:00-11:00** | 8:00-9:00 |
+| **Wednesday** | **10:00-11:00** | 8:00-9:00 |
+| **Thursday** | **10:00-11:00** | 8:00-9:00 |
+| Friday | 10:00-11:00 | 8:00-9:00 |
 
-**Note**: adjust posting times to your audience's timezone and habits. Professionals typically check LinkedIn during their morning commute and lunch break.
+**2026 update**: Tuesday-Thursday 10:00-11:00 is the highest-reach slot based on current data. Monday 8:00-9:00 remains optimal for launch posts (first premium slot of the week). Always adjust to your audience's timezone — the algorithm distributes based on when *your* audience is active, not a universal clock.
 
 ### Optimal Length
 - **Text post**: 800-1300 characters (the sweet spot for dwell time without losing attention)
@@ -31,29 +36,27 @@
 
 ### Hashtag Strategy
 
-**Primary hashtags** (use in every post, rotate 3-5):
+**Primary hashtags** (rotate 1-2 per post):
 - #HR
 - #HumanResources
 - #Recruiting
 - #TalentAcquisition
-- #SMB
 
-**Secondary hashtags** (use when relevant):
+**Secondary hashtags** (use when relevant, as 2nd or 3rd tag):
 - #AIRecruiting
 - #HRTech
 - #CVScreening
-- #HRManager
 - #Hiring
-- #TalentAcquisition
 - #CandidateExperience
 
-**Brand hashtags** (use in Level 2-4 posts):
+**Brand hashtags** (use in Level 2-4 posts, counts toward max 3):
 - #[your brand]
 
 **Hashtag rules**:
-- Max 3-5 per post (too many = spam for the algorithm)
-- Place them at the end of the post, not in the body
+- **Max 1-3 per post** (algorithm effectiveness of heavy hashtag use has declined in 2025-2026)
+- Place them at the end of the post **or in the first comment** (first comment placement is now a valid strategy)
 - Never use irrelevant hashtags to inflate reach
+- Fewer, highly relevant hashtags outperform more generic ones
 
 ---
 
@@ -81,7 +84,7 @@ OR pointer to the link in comments
 
 [BLANK LINE]
 
-[HASHTAGS — 3-5, at the end]
+[HASHTAGS — 1-3, at the end or in first comment]
 ```
 
 ### Hook Types (first line)
@@ -105,6 +108,36 @@ OR pointer to the link in comments
 **Story hook**:
 - "Last week we found a candidate who had been rejected 3 times."
 - "When I started working in HR, manual screening seemed normal."
+
+### Virality Principle: Self-Identification
+
+> **The Self-Identification Principle (Virality Engine)**
+> Content goes viral when the target audience sees themselves in it and feels strong approval or relief ("this is exactly my experience", "I'm not the only one", "finally someone says it"). This is the primary driver of organic reach: the reader's like/comment/share becomes an act of self-expression, not just engagement. Every piece of content must pass this test: **"Does the target persona read this and immediately think 'this is me'?"**
+
+**The psychological mechanism**: Self-identification → Approval ("finally someone says it") → Share (the share becomes an act of identity, not just engagement). When someone shares your post, they're telling their network "this is who I am" or "this is what I go through". That's why self-identification content outperforms educational or inspirational content in organic reach.
+
+**Connection to hook types**:
+- **Frustration hook** = highest self-identification potential. "Monday morning. 200 CVs on your desk" — the reader lives this. It's not a concept, it's their Monday
+- **Question hook** = medium-high. "If your screening process is the same as 10 years ago..." — triggers reflection and self-recognition
+- **Data hook** = medium. Works when the data reflects the reader's situation ("72% of recruiters don't have time to read every CV" — the reader IS that 72%)
+- **Opinion hook** = medium. Works when it validates what the reader already thinks but hasn't said out loud
+- **Story hook** = variable. High when the story mirrors the reader's experience, low when it's too personal to the author
+
+**Hooks that trigger self-identification**:
+| Hook | Why it works |
+|------|-------------|
+| "Monday morning. 200 CVs on your desk. The CEO wants names by Friday." | The reader is living this right now. It's their exact situation described in detail |
+| "Raise your hand if your ATS has ever rejected a qualified candidate." | Direct invitation to self-identify. The "raise your hand" format creates community |
+| "If your screening process is the same as 10 years ago, why do you expect different results?" | The reader recognizes themselves and feels the discomfort of the truth |
+
+**Hooks that DON'T trigger self-identification**:
+| Hook | Why it fails |
+|------|-------------|
+| "We built a tool that screens 200 CVs in 10 minutes." | The hero is the brand, not the reader. The reader thinks "cool for you" not "this is me" |
+| "AI is transforming the future of recruiting." | Generic statement. Nobody identifies with a trend |
+| "Last quarter we achieved 3x the productivity." | The reader has no emotional connection to someone else's achievement |
+
+**The litmus test**: After writing any hook, ask: "Does the target persona read this and think 'this is my life'?" If the answer is no, rewrite the hook from the reader's perspective, not yours.
 
 ### Formatting
 
@@ -141,7 +174,7 @@ OR pointer to the link in comments
 
 What about you? {{QUESTION_FOR_COMMENTS}}
 
-#HR #Recruiting #{{TOPIC_HASHTAG}} #SMB #HumanResources
+#HR #Recruiting #{{TOPIC_HASHTAG}}
 ```
 
 ### Template 2: Before/After Post (L2)
@@ -159,7 +192,7 @@ After: {{POSITIVE_SITUATION}}.
 
 {{SOFT_CTA}}
 
-#HR #Screening #AIRecruiting #SMB #[your brand]
+#HR #AIRecruiting #[your brand]
 ```
 
 ### Template 3: How-To Post (L3)
@@ -179,7 +212,7 @@ After: {{POSITIVE_SITUATION}}.
 
 Which one will you try first? Drop it in the comments.
 
-#HR #TalentAcquisition #Recruiting #{{TOPIC_HASHTAG}}
+#HR #Recruiting #{{TOPIC_HASHTAG}}
 ```
 
 ### Template 4: Frustration Post (L8)
@@ -196,7 +229,7 @@ The best part: {{DETAIL_SO_SPECIFIC_YOU_CANT_HELP_BUT_RELATE}}.
 
 Tag that colleague who knows EXACTLY what I'm talking about.
 
-#HR #HRLife #Recruiting #HumanResources #SMB
+#HR #HRLife #Recruiting
 ```
 
 ### Template 5: Opinion Post (L7)
@@ -217,7 +250,7 @@ I'm saying it's not the only answer.
 
 Agree? Make your case in the comments.
 
-#HR #{{TOPIC_HASHTAG}} #HRInnovation #Recruiting
+#HR #{{TOPIC_HASHTAG}} #HRInnovation
 ```
 
 ### Template 6: Founder Post (L6)
@@ -234,7 +267,7 @@ That's why at [your brand] {{LIGHT_CONNECTION}}.
 
 Has something similar ever happened to you? Tell me about it.
 
-#Startup #HR #{{TOPIC_HASHTAG}} #[your brand]
+#Startup #HR #[your brand]
 ```
 
 ### Template 7: Case Study Post (L5)
@@ -256,7 +289,7 @@ The lesson: {{INSIGHT}}.
 
 {{CTA}}
 
-#HR #CaseStudy #Recruiting #AIRecruiting #SMB
+#HR #CaseStudy #Recruiting
 ```
 
 ### Template 8: Uncomfortable Question Post (L4)
@@ -273,7 +306,7 @@ But the good news: {{POSITIVE_OPENING}}.
 
 What do you think? {{QUESTION_FOR_COMMENTS}}
 
-#HR #Recruiting #{{TOPIC_HASHTAG}} #SMB #HumanResources
+#HR #Recruiting #{{TOPIC_HASHTAG}}
 ```
 
 ---
@@ -313,10 +346,17 @@ What do you think? {{QUESTION_FOR_COMMENTS}}
 - [ ] No links in the body?
 - [ ] Short paragraphs (max 2-3 lines)?
 - [ ] Blank lines between paragraphs?
-- [ ] Max 3-5 hashtags at the end?
+- [ ] Max 1-3 hashtags (at the end or first comment)?
 - [ ] Max 1-2 functional emoji?
 - [ ] Clear and natural CTA?
 - [ ] Length 800-1300 characters?
+
+### Algorithm Alignment Check
+- [ ] Is the content saveable? (frameworks, lists, templates, how-tos)
+- [ ] Does the post support 30+ seconds of dwell time?
+- [ ] Is the topic consistent with your Topic DNA / content pillars?
+- [ ] Does it sound authentically human (not AI-generated)?
+- [ ] Is your profile headline aligned with this post's topic?
 
 ### Strategy Check
 - [ ] Is the pillar appropriate for the day of the week?
@@ -336,6 +376,56 @@ Consistency beats volume. 3 excellent posts per week for 1 year beats 7 mediocre
 
 ---
 
+## Reach Expectations (2026)
+
+Overall LinkedIn reach has declined ~47% year-over-year. This is **by design** — 360Brew serves fewer posts per user but with higher relevance.
+
+| Account size | Good reach per post |
+|--------------|-------------------|
+| 1K-5K followers | 500-1,000 views |
+| 5K-10K followers | 1,000+ views (above average) |
+| 10K-50K followers | 2,000-5,000 views |
+| 50K+ followers | 5,000-15,000 views |
+
+**What this means for strategy**:
+- Don't panic about lower impression numbers — the impressions you get are higher quality
+- Focus on engagement rate (comments, saves) rather than raw views
+- A post with 800 views and 30 saves outperforms one with 3,000 views and 5 likes
+- The algorithm rewards depth of engagement over breadth of reach
+
+---
+
+## Profile Alignment
+
+360Brew evaluates your **profile** (headline, summary, work history) for alignment with your post topics **before** the content itself is evaluated. This is a ranking factor.
+
+**Best practices**:
+- Your headline and summary should clearly reflect the topics you post about
+- Misalignment between profile and content = reduced distribution
+- Verified profiles receive a baseline trust boost
+- Update your profile if you're shifting your content strategy — the algorithm checks alignment
+
+**Example**: If your headline says "Marketing Manager" but you consistently post about AI in recruiting, 360Brew sees a disconnect and may limit distribution to the recruiting audience.
+
+---
+
+## Content Saveability
+
+Saves are the most valuable engagement signal in the 2026 algorithm (5x a like, 2x a comment). Design content that people want to **come back to**.
+
+**High-save content types**:
+- **Frameworks and models** — visual or structured thinking tools
+- **Numbered lists** — tips, mistakes, lessons (easy to reference later)
+- **Step-by-step how-tos** — actionable processes
+- **Templates and checklists** — ready-to-use resources
+- **Key data and statistics** — reference-worthy numbers
+
+**CTA for saves**: Instead of just "What do you think?", add: "Save this for your next [relevant situation]" or structure the post so it's obviously reference material.
+
+**Connection to carousels**: Carousel/document posts are already the highest-engagement format. Combining carousel format + saveable content type = maximum algorithmic boost.
+
+---
+
 ## Launch Post Strategy (Promoting a Project/Product)
 
 This section gathers best practices from analyzing viral LinkedIn posts for launching open-source projects, AI tools, and side projects (research February 2026).
@@ -351,8 +441,8 @@ Posts that open with something like "I studied 60 world-class experts" or concre
 **3. Proof > Claims**
 Show the real work: repo screenshots, project structure, actual names. The tech audience recognizes and appreciates transparency. A claim without proof is noise.
 
-**4. Comments Are Worth 2x Likes**
-For the LinkedIn algorithm, a comment weighs twice as much as a like. Your CTA should provoke long, genuine responses — not a "nice post!"
+**4. Saves > Comments > Likes**
+A save = 5x the reach of a like and 2x a comment. Comments from industry experts weigh 5-7x more than random ones. Your CTA should provoke long, genuine responses — not a "nice post!" Structure content to be saveable (frameworks, lists, how-tos).
 
 **Weak CTAs** (binary answers):
 - "Agree or disagree?"
@@ -362,8 +452,8 @@ For the LinkedIn algorithm, a comment weighs twice as much as a like. Your CTA s
 - "How do you handle X? Single prompts, paid tools, or do you have your own system?"
 - "What's the one part of your process you'd change first?"
 
-**5. The First 60-90 Minutes Decide Everything**
-Reply to EVERY comment in the first hour. The algorithm measures interaction speed and decides in this window whether to push the post or let it die.
+**5. The First Hour Matters — But the Window Is Wider**
+Reply to EVERY comment in the first hour for the initial boost. But the evaluation window is now 3-8 hours, and delayed engagement (24-72h) performs 4-6x better — it signals lasting value.
 
 **6. Carousel/PDF > Single Image > Text Only**
 Native documents (PDF carousels) increase dwell time and have the highest reach. For a launch post, 3-4 slides with a visual breakdown of the project work better than an AI-generated image.
@@ -403,7 +493,7 @@ It's not a {{EXPENSIVE_THING}}. It's a {{ACCESSIBLE_THING}}.
 Link in comments.
 {{QUESTION}} — I'm curious to hear your take.
 
-[HASHTAGS — 3-5, at the end]
+[HASHTAGS — 1-3, at the end or in first comment]
 ```
 
 ### Winning Hook Patterns for Launch Posts
@@ -424,14 +514,15 @@ Link in comments.
 | No social proof | Without proof, it's just an opinion | Screenshots, numbers, real names |
 | Vague CTA | "Learn more" doesn't drive action | "Link in comments" + specific question |
 | Generic AI images | The tech audience spots them and scrolls past | Real screenshots, carousels, project diagrams |
-| Links in the body | LinkedIn penalizes external links in the text (~40% less reach) | Always use "link in comments" |
+| Links in the body | LinkedIn penalizes external links in the text (~60% less reach) | Always use "link in comments" |
 
 ### Launch Post Timing
 
-- **Best day**: Monday or Tuesday 8:00-9:00 CET (first premium slot of the week)
+- **Best day**: Monday or Tuesday 8:00-9:00 in your audience's timezone (first premium slot of the week)
+- **Alternative**: Tuesday-Thursday 10:00-11:00 (highest general reach slot in 2026)
 - **Never on weekends**: LinkedIn engagement drops sharply on Saturday-Sunday
 - **Space out your posts**: if you have 3 variants, publish them Monday-Wednesday-Friday
-- **Prepare your replies**: in the first 60-90 minutes after publishing, you need to be available to respond to every comment
+- **Prepare your replies**: in the first hour after publishing, be available to respond to every comment. The evaluation window extends to 3-8 hours
 
 ---
 
@@ -517,4 +608,4 @@ The text that accompanies the carousel:
 - 2-4 sentences that add context
 - A question to generate comments
 - "Link in comments" if appropriate
-- 3-5 hashtags at the end
+- 1-3 hashtags at the end (or in first comment)

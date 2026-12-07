@@ -81,14 +81,17 @@ For each post found, extract and present:
 - **Engagement signals**: likes, comments, shares (estimated from source)
 - **Framework match**: map to L1-L8 / V1-V6 from `framework/content-frameworks.md`
 - **Hook analysis**: what makes the hook work (pattern interrupt, data shock, curiosity gap, etc.)
-- **Virality driver**: why it went viral. Categories:
-  - Relatability ("this is SO me")
+- **Virality driver**: why it went viral. Categories (ordered by self-identification power):
+  - **Relatability ("this is SO me")** — TOP DRIVER. The audience sees their exact situation. Highest share rate because the share = self-expression
+  - **Identity validation ("I'm not the only one")** — TOP DRIVER. The audience feels seen and understood. Generates relief-driven engagement (comments like "FINALLY someone says this")
   - Controversy / contrarian take
   - Data shock / surprising statistic
   - Emotional storytelling
   - Humor / meme format
   - Practical value / actionable tips
-  - Identity validation ("I'm not the only one")
+
+  **Priority note**: Posts scoring highest on Relatability + Identity validation should be prioritized — they have the highest adaptation success rate because the self-identification mechanism is universal across markets. A frustration that resonates in the US market will resonate in Italy too, because the underlying human experience is the same. Format-dependent virality (meme, trending audio) is harder to transfer across markets.
+
 - **Adaptability score** (1-5): how easy it is to adapt to the brand
   - 5 = universal emotion/structure, zero brand-specific elements
   - 4 = easy swap of niche-specific details

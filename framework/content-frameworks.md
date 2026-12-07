@@ -11,6 +11,24 @@ For brand-specific examples, see `brands/[your-brand]/framework-examples.md`.
 
 ---
 
+## Why Frameworks Work: The Self-Identification Engine
+
+Every framework in this document works because of the same underlying mechanism: **self-identification**. Content goes viral when the target audience sees themselves in it and feels strong approval or relief ("this is exactly my experience", "I'm not the only one", "finally someone says it").
+
+The frameworks that consistently perform best are those with the highest self-identification potential:
+
+- **L8 (Shared Frustration)**: the audience literally lives the situation described. Self-ID is the entire premise
+- **V1 (Professional's POV)**: "POV: you are [role] and [situation]" — viewer self-identifies from frame 1
+- **V6 (Daily Situation + Plot Twist)**: frustrating setup = the viewer's daily life. Escalation = "yes, that happens to me too"
+- **L7 (Contrarian Take)**: validates what the reader already thinks but hasn't said out loud ("I've always thought this!")
+- **L4 (Uncomfortable Question)**: triggers self-reflection — the reader recognizes the problem in themselves
+
+When choosing a framework, consider: **how strongly will the target persona see themselves in this content?** A framework with high self-identification potential + mediocre execution will outperform a framework with low self-identification + flawless execution.
+
+Each framework below includes a `Self-ID potential` tag (High / Medium / Low) to help guide selection.
+
+---
+
 ## LinkedIn Frameworks (L1-L8)
 
 ### L1 — The Surprising Data Point
@@ -19,6 +37,7 @@ For brand-specific examples, see `brands/[your-brand]/framework-examples.md`.
 **When to use**: you have a statistic that challenges your target audience's expectations.
 **Recommended pillars**: TOFU, education
 **Brand level**: 0-1 (absent or implicit)
+**Self-ID potential**: Medium — works when the data reflects the reader's own situation (e.g., "72% of recruiters don't have time..." — the reader IS that 72%)
 
 **Template**:
 ```
@@ -58,6 +77,7 @@ What about you? How many hours per week do you waste due to misalignment? Be hon
 **When to use**: you want to showcase a transformation (product result or process change).
 **Recommended pillars**: case study, BOFU
 **Brand level**: 3 (case study)
+**Self-ID potential**: Medium — high when the "before" mirrors the reader's current situation, low when it's someone else's success story
 
 **Template**:
 ```
@@ -103,6 +123,7 @@ Want to know how it works → link in the comments
 **When to use**: you want to educate your audience with practical, immediately actionable tips.
 **Recommended pillars**: education, MOFU
 **Brand level**: 0-1 (absent or implicit)
+**Self-ID potential**: Low — educational content is useful but doesn't trigger "this is me". Can be raised by framing tips around a frustration the reader already experiences
 
 **Template**:
 ```
@@ -138,6 +159,7 @@ Want to know how it works → link in the comments
 **When to use**: you want to provoke reflection and generate comments.
 **Recommended pillars**: TOFU, thought leadership
 **Brand level**: 0 (absent)
+**Self-ID potential**: High — the reader recognizes the problem in themselves and feels the discomfort of the truth
 
 **Template**:
 ```
@@ -181,6 +203,7 @@ What's the one piece of YOUR email strategy you'd change first? Drop it in the c
 **When to use**: you have a real case (client or situation) to tell in narrative form.
 **Recommended pillars**: BOFU, case study
 **Brand level**: 3 (case study)
+**Self-ID potential**: Medium — depends on how closely the case mirrors the reader's situation. Anonymized cases ("a company with 200 employees...") help the reader project themselves into the story
 
 **Template**:
 ```
@@ -212,6 +235,7 @@ The lesson: {{UNIVERSAL_INSIGHT}}.
 **When to use**: founders share a personal experience, a lesson learned, a startup moment.
 **Recommended pillars**: brand, behind the scenes
 **Brand level**: 2 (mention)
+**Self-ID potential**: Low-Medium — personal stories are engaging but the reader thinks "cool story" not "this is me". Higher when the story mirrors a universal experience the reader has also lived
 
 **Template**:
 ```
@@ -238,6 +262,7 @@ The lesson: {{UNIVERSAL_INSIGHT}}.
 **When to use**: you want to express an opinion that goes against industry consensus.
 **Recommended pillars**: thought leadership, TOFU
 **Brand level**: 0-1 (absent or implicit)
+**Self-ID potential**: High — validates what the reader already thinks but hasn't said out loud. The reader thinks "I've always thought this!" and shares to signal their identity
 
 **Template**:
 ```
@@ -264,6 +289,7 @@ Agree or disagree? Make your case in the comments.
 **When to use**: you want to drive engagement through identification with a daily frustration your audience experiences.
 **Recommended pillars**: infotainment, MOFU
 **Brand level**: 1 (implicit)
+**Self-ID potential**: **Highest** — self-identification IS the framework. The reader literally lives the situation described. The "raise your hand if..." format is an explicit invitation to self-identify
 
 **Template**:
 ```
@@ -309,6 +335,7 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 **When to use**: you want to create a Reel/TikTok where the audience identifies immediately.
 **Recommended pillars**: infotainment
 **Duration**: 15-30 seconds
+**Self-ID potential**: **Highest** — "POV: you are [role]" puts the viewer directly in the situation from frame 1
 
 **Template**:
 ```
@@ -339,6 +366,7 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 **When to use**: you want to show the contrast between the old way and the new way.
 **Recommended pillars**: education, case study
 **Duration**: 20-30 seconds
+**Self-ID potential**: Medium — the viewer identifies with the "old way" frustration, but the comparison format is more educational than emotional
 
 **Template**:
 ```
@@ -369,6 +397,7 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 **When to use**: you have a surprising data point and want to create a short, effective video.
 **Recommended pillars**: TOFU, education
 **Duration**: 15-20 seconds
+**Self-ID potential**: Low-Medium — data-driven, informational. Self-ID increases when the data describes the viewer's own situation
 
 **Template**:
 ```
@@ -396,6 +425,7 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 **When to use**: you want to teach something practical in under 30 seconds.
 **Recommended pillars**: education, MOFU
 **Duration**: 20-30 seconds
+**Self-ID potential**: Low — purely educational. The viewer learns but doesn't think "this is me"
 
 **Template**:
 ```
@@ -431,6 +461,7 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 **When to use**: you want to make people laugh AND inform with an acted-out scene.
 **Recommended pillars**: infotainment
 **Duration**: 20-45 seconds
+**Self-ID potential**: High — comedy sketches work when the viewer recognizes the situation from their own work life
 
 **Template**:
 ```
@@ -463,6 +494,7 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 **When to use**: the primary format for Reels/TikTok. Frustrating setup → escalation → twist with implicit solution.
 **Recommended pillars**: infotainment, case study
 **Duration**: 15-30 seconds
+**Self-ID potential**: **Highest** — the daily frustration IS the viewer's life. The escalation amplifies recognition ("yes, and THEN this happens too!")
 
 **Template**:
 ```

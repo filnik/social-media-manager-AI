@@ -84,12 +84,13 @@ The hook in the first 2-3 seconds MUST:
 - Create an "open loop" that the viewer wants to close
 - Work EVEN without audio (text + visual only)
 - Make the viewer think "wait, what did they say?" or "oh god, that's me"
+- **The hook must trigger self-identification** — the viewer thinks "this is my exact situation". This is the primary reason content gets shared. A hook that makes the viewer think "interesting" will get views; a hook that makes them think "this is me" will get shares. Prioritize recognition over surprise
 
 If the hook doesn't pass this test, rewrite it before proceeding.
 
 ### Step 6 — Verify the Tone
 The video must:
-- Make the target smile/recognize themselves
+- Make the target smile/recognize themselves — self-recognition is the virality engine. When the viewer sees their own daily life on screen, the share becomes an act of self-expression ("this is SO me")
 - Provide value (insight, data, advice)
 - Not be a brand ad (unless it's a BOFU pillar)
 - Use humor about the SITUATION, never about the person
