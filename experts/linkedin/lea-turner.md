@@ -88,7 +88,7 @@ Engagement isn't "great post!" on other people's content. It's leaving genuine c
 - But "Has something like this ever happened to you? How did you react?"
 - A specific question generates specific answers — conversation — engagement
 
-> *Example for a B2B brand*: The founder tells the exact moment they realized the industry process was broken. Not "we noticed an inefficiency in the market" but "It was 11 PM on a Wednesday. I was still reading resumes. The 47th of the day. I closed the laptop and thought: there must be a better way." This type of post generates 5-10x the engagement of a "product feature" post.
+> *Example for a B2B brand*: The founder tells the exact moment they realized the industry process was broken. Not "we noticed an inefficiency in the market" but "It was 11 PM on a Wednesday and I was still typing invoices into a spreadsheet, the 47th of the day. I closed the laptop and thought there had to be a better way." (founder of a B2B invoicing SaaS) This type of post generates 5-10x the engagement of a "product feature" post.
 
 ---
 
@@ -126,10 +126,10 @@ Engagement isn't "great post!" on other people's content. It's leaving genuine c
 
 | Level | Example | Effect |
 |-------|---------|--------|
-| **1 - Observation** | "I've noticed Monday is the hardest day for recruiters" | Low engagement, no risk |
-| **2 - Experience** | "Last Monday I read 200 resumes in 8 hours. I was exhausted" | Medium engagement, target identifies |
-| **3 - Frustration** | "Sometimes I wonder if the way we screen resumes makes sense" | High engagement, generates empathy |
-| **4 - Failure** | "Our first approach to screening was wrong. Here's why" | Very high engagement, builds trust |
+| **1 - Observation** | "I've noticed Monday is the hardest day for developers on call" | Low engagement, no risk |
+| **2 - Experience** | "Last Monday I spent 8 hours on one bug. I was exhausted" | Medium engagement, target identifies |
+| **3 - Frustration** | "Sometimes I wonder if the way we run code reviews makes sense" | High engagement, generates empathy |
+| **4 - Failure** | "Our first release process was wrong, and it cost us two weekends" | Very high engagement, builds trust |
 | **5 - Deep doubt** | "I wasn't sure our idea would work. For months" | Maximum engagement, maximum connection |
 
 **Turner's rule**: Stay in the 2-4 range for regular content. Level 5 is extremely powerful but should be used rarely (1-2 times per month).
@@ -180,7 +180,7 @@ In a corporate industry where everyone communicates the same way, showing imperf
 **2. The unexpected confession**
 - Admitting something no one in the industry would admit
 - Total pattern interrupt in a feed full of success stories
-- *Example*: "I have no idea how it happened. But that candidate was the best we've ever found."
+- *Example*: "I have no idea how it happened. But the client we almost lost in March just signed for three more years." (accounting firm)
 
 **3. The short, isolated sentence**
 - One line alone. Powerful. Followed by white space
@@ -188,7 +188,7 @@ In a corporate industry where everyone communicates the same way, showing imperf
 
 **4. The expectation/reality contrast**
 - "Everyone thinks [X]. In reality [Y]."
-- *Example*: "Everyone thinks hiring is easy. Nobody talks about the 200 hours of screening."
+- *Example*: "Everyone thinks running a gym is about the equipment. Nobody talks about the evenings spent handling cancellations." (local gym)
 
 ### Recurring Patterns
 1. **Scene — Emotion — Lesson — Question**: The complete narrative pattern

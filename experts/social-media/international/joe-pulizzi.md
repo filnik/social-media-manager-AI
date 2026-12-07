@@ -165,10 +165,10 @@ Pulizzi emphasizes: on average it takes **15-17 months** to monetize a content m
 
 **Practical framework in 4 questions:**
 
-1. **What is your area of expertise?** (Not "marketing" but "recruiting automation for manufacturing SMBs")
-2. **Who is your specific audience?** (Not "HR" but "solo HR managers in SMBs with 20-200 employees who do everything themselves")
-3. **What do all competitors already do?** (Technical, formal content, in English, for enterprise)
-4. **What is the angle that NO ONE covers?** (Infotainment HR-tech in your local market, with humor and real SMB case studies)
+1. **What is your area of expertise?** (Not "accounting" but "tax and cash flow for independent restaurants")
+2. **Who is your specific audience?** (Not "business owners" but "owners of restaurants with 5-30 staff who do the books themselves after closing time")
+3. **What do all competitors already do?** (Technical, formal content full of legal references, written for other accountants)
+4. **What is the angle that NO ONE covers?** (Restaurant finances explained in your local language, with humor and real, anonymized cases from kitchens and dining rooms)
 
 **The definitive tilt test (Joe Pulizzi):**
 > "If someone gathered all your content and locked it in a box as if it never existed, would anyone go looking for it?"

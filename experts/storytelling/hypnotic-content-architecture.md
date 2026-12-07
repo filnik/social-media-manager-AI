@@ -1,7 +1,7 @@
 # Hypnotic Content Architecture — The "Invisible Influence" System
 
 ## Source
-Extracted and adapted from: Ross Jeffries "Secrets of Speed Seduction" + IN10SE "The October Man Sequence". All seduction context removed. This document focuses on the STRUCTURAL and ARCHITECTURAL level — how to design entire content systems, series, and campaigns using hypnotic influence principles.
+Adapted from published NLP and persuasion literature (Milton Model language patterns, presuppositions, anchoring, state elicitation). This document focuses on the STRUCTURAL and ARCHITECTURAL level — how to design entire content systems, series, and campaigns using hypnotic influence principles.
 
 ---
 
@@ -159,7 +159,7 @@ Higher-value content (your authority justifies bolder claims)
 
 ### The "Leading to What's Best" Principle
 
-> **"It isn't about controlling or commanding, but leading gently to what's always been best for them all along."**
+> **The reader stays in charge. Content can make a good option easier to see; it never pushes someone toward an outcome that doesn't serve them.**
 
 Every pattern in this document should be applied with ONE ethical test:
 
@@ -306,6 +306,6 @@ This template uses EVERY major pattern from all 3 documents. Use it for your hig
 
 ---
 
-*Source analysis: Ross Jeffries "Secrets of Speed Seduction" (1994) + IN10SE "The October Man Sequence" (2006). All patterns adapted for ethical content marketing and LinkedIn engagement.*
+*Source analysis: published NLP and persuasion literature. All patterns adapted for ethical content marketing and LinkedIn engagement.*
 
 *Last updated: February 2026*

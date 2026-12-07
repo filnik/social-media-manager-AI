@@ -75,7 +75,7 @@ Most B2B companies spend 80-90% of marketing budget on demand capture (Google Ad
 5. Measure demand creation with self-reported attribution (see below)
 6. Measure demand capture with traditional software attribution
 
-**Application for your brand**: Instead of buying keyword "recruiting software SME" on Google (pure demand capture), create content that educates Italian SMEs on WHY traditional recruiting doesn't work anymore, how AI reasoning changes the rules of the game, and what mistakes they're making. This creates demand for [your brand] before the prospect actively searches.
+**Application for your brand**: A B2B invoicing SaaS, instead of buying the keyword "invoicing software small business" on Google (pure demand capture), can create content that educates small business owners on WHY late payments eat their cash flow, how automatic reminders and e-invoicing change the month-end routine, and what mistakes they're making. This creates demand for the product before the prospect actively searches.
 
 ---
 
@@ -204,36 +204,38 @@ This is perhaps Walker's most practical contribution to B2B marketing:
 
 ## How to Apply to Your Brand
 
-### 1. How to apply Demand Creation for HR-tech
+### 1. How to apply Demand Creation for a B2B company
 
-**Strategy**: [your brand] shouldn't compete for the keyword "recruiting software" on Google. It should create a new narrative:
+Worked example: a manufacturing supplier of machined parts.
 
-- **Central theme**: "Traditional recruiting is broken. AI reasoning (not keyword matching) is the future."
-- **Weekly educational content**: LinkedIn posts from the founder showing real cases of how keyword matching loses perfect candidates, while AI reasoning finds them
-- **Weekly live**: "HR Talks" -- 30 min where [your brand]'s CEO interviews HR managers from Italian SMEs about their real pain points
+**Strategy**: The company shouldn't compete for the keyword "CNC machining supplier" on Google. It should create a new narrative:
+
+- **Central theme**: "Most delays in a production line start with a part ordered from the cheapest quote."
+- **Weekly educational content**: LinkedIn posts from the founder showing real (anonymized) cases of what a late or out-of-tolerance part cost a customer's line
+- **Weekly live**: "Shop Floor Talks" -- 30 min where the CEO interviews production and purchasing managers about their real pain points
 - **Micro-content**: cut the best parts into 60-90 sec clips for LinkedIn
-- **Provocative angle**: "Your ATS discards 90% of perfect resumes because they're missing the right keywords. And you don't know it."
+- **Provocative angle**: "The part that saved you [N] euros on the quote stopped your line for a day. Did anyone add that to the comparison?"
 
 ### 2. Dark Social: how to generate conversations about [your brand]
 
-**Concrete tactics for the Italian market**:
-1. **Create content so good that people share it on WhatsApp**: WhatsApp groups of Italian HR managers are the #1 "dark social" in Italy
-2. **Join Italian HR communities**: Facebook HR groups, recruiter Slack communities, AIDP events
-3. **Case studies with real names**: "How [Italian SME] reduced screening time by 60% with AI reasoning" -- this type of content gets shared privately
+**Concrete tactics** (example: an accounting firm):
+1. **Create content so good that people share it on WhatsApp**: in many markets, WhatsApp groups of business owners and professionals are a major "dark social" channel
+2. **Join the communities your clients are in**: local trade associations, freelancer Slack communities, chamber of commerce events
+3. **Case studies with real names** (with the client's permission): "How [client] stopped paying late-filing penalties" -- this type of content gets shared privately
 4. **Add "How did you discover us?" on the demo form**: free text field, mandatory. You'll discover that word of mouth weighs more than Google
 5. **Activate your customers as ambassadors**: ask satisfied customers to talk about [your brand] in their networks (not with referral links, but with genuine stories)
 
-### 3. LinkedIn Strategy for Italian B2B SaaS
+### 3. LinkedIn Strategy for a B2B SaaS
 
-**Specific playbook for [your brand]**:
+**Specific playbook** (example: a B2B invoicing SaaS):
 
 - **Who posts**: the CEO/founder as the human face, not the company page
 - **Frequency**: minimum 3 posts per week, every morning 8:00-8:30
 - **Format mix**:
-  - Monday: provocative insight/data ("73% of Italian SMEs still use Excel for recruiting. In 2026.")
-  - Wednesday: practical case / behind the scenes ("This week our AI found a perfect candidate that 3 ATS systems had discarded. Here's how.")
-  - Friday: reflection / industry trend ("Why the future of HR isn't automation, but reasoning.")
-- **Active engagement**: comment on 5-10 posts per day from HR directors, SME CEOs, recruiters
+  - Monday: provocative insight/data ("[N]% of our new customers were still tracking unpaid invoices in a spreadsheet when they signed up.")
+  - Wednesday: practical case / behind the scenes ("This week a customer got paid [N] days earlier because the reminder went out on the due date instead of a week later. What we changed in the reminder schedule.")
+  - Friday: reflection / industry trend ("What mandatory e-invoicing will change for companies with fewer than 10 employees.")
+- **Active engagement**: comment on 5-10 posts per day from small business owners, CFOs, accountants
 - **Respond to everyone**: every comment received deserves a response within the first 5 minutes
 - **Paid amplification**: after 3-6 months of organic, boost the best posts toward a target SME list
 
@@ -318,24 +320,21 @@ He often closes with a question that invites comments:
 [Call-to-comment - 1 line]
 ```
 
-**Application for [your brand]**: Use the same structure. Example:
+**Application for [your brand]**: Use the same structure. Example for a logistics company:
 ```
-90% of perfect resumes for your company get discarded by your ATS.
+For the online shops we ship for, a failed delivery costs more than the shipping itself.
 
-Not because the candidates aren't qualified.
-But because they're missing the right keywords in their resume.
+We went through [N] months of failed first attempts. Most of them failed for reasons the driver couldn't fix on the doorstep.
 
-Here's what happens:
-- The ATS searches for "project management"
-- The candidate wrote "managing projects"
-- Discarded. Automatically. Without anyone reading it.
+What the data showed:
+- [N]% had an incomplete address (no intercom name, no floor)
+- [N]% were for customers at work during the delivery window
+- [N]% were parcels left with a neighbor who never passed them on
+- each second attempt cost the shop about [N] euros
 
-AI reasoning doesn't search for keywords.
-It understands skills, context, potential.
+Since [month] we text the customer the evening before with the delivery window and a link to change it. Failed first attempts went from [N]% to [M]%. We still haven't solved the neighbor problem.
 
-It's the difference between searching for a word and understanding a person.
-
-How does your company screen resumes today?
+If you run an online shop, does your checkout ask for the floor and the name on the intercom?
 ```
 
 ---

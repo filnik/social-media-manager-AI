@@ -13,17 +13,17 @@ For brand-specific examples, see `brands/[your-brand]/framework-examples.md`.
 
 ## Why Frameworks Work: The Self-Identification Engine
 
-Every framework in this document works because of the same underlying mechanism: **self-identification**. Content goes viral when the target audience sees themselves in it and feels strong approval or relief ("this is exactly my experience", "I'm not the only one", "finally someone says it").
+Every framework in this document works because of the same underlying mechanism: **self-identification**. Content spreads when the target audience sees themselves in it and feels approval or relief ("this is exactly my experience", "I'm not the only one", "finally someone says it").
 
-The frameworks that consistently perform best are those with the highest self-identification potential:
+The frameworks with the highest self-identification potential:
 
-- **L8 (Shared Frustration)**: the audience literally lives the situation described. Self-ID is the entire premise
-- **V1 (Professional's POV)**: "POV: you are [role] and [situation]" — viewer self-identifies from frame 1
-- **V6 (Daily Situation + Plot Twist)**: frustrating setup = the viewer's daily life. Escalation = "yes, that happens to me too"
-- **L7 (Contrarian Take)**: validates what the reader already thinks but hasn't said out loud ("I've always thought this!")
-- **L4 (Uncomfortable Question)**: triggers self-reflection — the reader recognizes the problem in themselves
+- **L8 (Shared Frustration)**: the audience lives the situation described. Self-ID is the entire premise
+- **V1 (Professional's POV)**: "POV: you are [role] and [situation]", so the viewer self-identifies from frame 1
+- **V6 (Daily Situation + Plot Twist)**: the frustrating setup is the viewer's daily life; the escalation reads as "yes, that happens to me too"
+- **L7 (Contrarian Take)**: validates what the reader already thinks but hasn't said out loud
+- **L4 (Uncomfortable Question)**: the reader recognizes the problem in themselves
 
-When choosing a framework, consider: **how strongly will the target persona see themselves in this content?** A framework with high self-identification potential + mediocre execution will outperform a framework with low self-identification + flawless execution.
+When choosing a framework, ask: **how strongly will the target persona see themselves in this content?** A framework with high self-identification potential and average execution usually beats one with low self-identification and flawless execution.
 
 Each framework below includes a `Self-ID potential` tag (High / Medium / Low) to help guide selection.
 
@@ -31,42 +31,57 @@ Each framework below includes a `Self-ID potential` tag (High / Medium / Low) to
 
 ## LinkedIn Frameworks (L1-L8)
 
+**Rules for every LinkedIn framework** (details and sources in `framework/linkedin-playbook.md`, updated December 2026):
+- **`{{FIRST_HAND_DETAIL}}` is mandatory**: a number from the brand's own work, a named situation, a real quote or a screenshot. Take it from the brand files, the content library or the user; never invent it. If none is available, ask, or leave `[TO CONFIRM: what is missing]` in the draft. Since May 2026 LinkedIn shows AI-looking posts without a clear perspective to fewer people outside the author's network.
+- **Point of view in the first two lines.** First line under ~80 characters (0-40 was the best bucket in the hook data), whole hook inside the first ~140. Text posts: aim for 1,000-1,800 characters. That is a target, not a gate: shorter is fine when the post is complete, and a post is never padded to reach the range.
+- **Close with at most one specific question, or none.** Never "Thoughts?", "Agree?", "What do you think?", "Tag a colleague", "comment to agree" or "Comment KEYWORD": LinkedIn deprioritizes engagement bait.
+- **Hashtags: 0-2**, taken from the brand's own files. They don't affect distribution.
+- **Lists: 2-4 items of uneven length**, with "-" or numbers, never arrows. Use prose when it reads better. For 5 or more items, consider a carousel; a real list of 5-7 short steps or items can stay in a text post.
+- **Vary openers and shapes.** Don't use the same framework or opener twice in a row.
+- **Never end on the lesson.** If a template's optional closing slots stay empty, the last two lines must still be a fact, a decision, an open doubt or a post-specific question (item 9 in `framework/ai-detection-signals.md` section 7).
+- Text in parentheses inside a template is an instruction for the writer; delete it before publishing. "e.g." text shows the kind of line wanted; write a new one for each post.
+- Placeholders are slots to fill. Write the connecting words around them in the brand's voice.
+- Example numbers in this file are illustrative; a real post never uses illustrative numbers (`framework/ai-detection-signals.md` section 2).
+- **Worked examples show the kind of detail wanted, not a skeleton.** Don't reuse their opener shape, their counts, their time markers ("Last quarter", "Six months later") or their closing form. The four examples differ on purpose: different fields, lengths, closers and hashtag counts.
+- The worked examples below are written to pass the 12-item check in `framework/ai-detection-signals.md` section 7.
+- Before publishing, run the checklist in `framework/linkedin-playbook.md` and the voice checks in `framework/ai-detection-signals.md`.
+
 ### L1 — The Surprising Data Point
 *(inspired by: Neil Patel, Luca La Mesa, Veronica Gentili)*
 
-**When to use**: you have a statistic that challenges your target audience's expectations.
+**When to use**: you have a statistic, ideally from your own data, that challenges your audience's expectations.
 **Recommended pillars**: TOFU, education
 **Brand level**: 0-1 (absent or implicit)
-**Self-ID potential**: Medium — works when the data reflects the reader's own situation (e.g., "72% of recruiters don't have time..." — the reader IS that 72%)
+**Self-ID potential**: Medium. Works when the number describes the reader's own situation (the reader is part of the statistic)
 
 **Template**:
 ```
-{{SURPRISING_DATA}}.
+{{SURPRISING_DATA}} ({{SOURCE}}, {{YEAR}}, or "our own data")
 
-{{SIMPLE_TRANSLATION}} — what this actually means in practice.
+{{SIMPLE_TRANSLATION}} (what this means in the reader's week, 1-2 lines)
 
-{{CONTEXT}} (2-3 lines explaining why this data matters)
+{{FIRST_HAND_DETAIL}} (where you saw this number play out)
 
-{{INSIGHT}} — the lesson no one tells you.
+{{CONTEXT}} (2-3 lines on why it matters, or 2-4 points of uneven length)
 
-{{OPEN_QUESTION}} — what do you think? Can you relate?
+{{POINT_OF_VIEW}} (what you would change because of it)
 
-{{HASHTAGS}}
+{{OPTIONAL_SPECIFIC_QUESTION}}
+
+{{HASHTAGS_0_2}}
 ```
 
-**Example** (B2B SaaS — project management):
+**Example** (manufacturing, a stamping line; numbers illustrative; under 1,000 characters because it is complete; no hashtags):
 ```
-68% of software projects fail not because of technical issues, but because of communication problems.
+Our night shift scraps fewer parts.
 
-In plain English: 7 out of 10 projects that fail didn't have a bug in the code. They had a bug in the process.
+Over the past 12 months, scrap on the stamping line ran at 2.1% at night and 3.4% during the day. Same presses, same steel coils, and the day shift has the more experienced operators.
 
-In a team of 15 people, that means at least 10 meetings per week that serve no purpose. Duplicate tasks. Information lost between email and Slack. Deadlines nobody knew existed.
+We expected the opposite, so we went through the shift logs. During the day the line stops for quality checks, visitor tours and the 10:30 planning call. Each restart scraps the first 15 to 20 parts while the die warms up again. At night the line runs for hours without a stop.
 
-The problem isn't the team. It's the way they collaborate.
+The tours were the easiest cut. In the spring that line hosted 23 of them, mostly for customers who could have watched the same presses on video.
 
-What about you? How many hours per week do you waste due to misalignment? Be honest in the comments.
-
-#ProjectManagement #SaaS #TeamWork #Productivity #DigitalTransformation
+From January, visitors watch from the mezzanine and the quality checks move to the scheduled tool changes. The 10:30 call stays for now because the planners want the operators on it, and in March we'll see whether the restart scrap is worth that call.
 ```
 
 ---
@@ -74,45 +89,45 @@ What about you? How many hours per week do you waste due to misalignment? Be hon
 ### L2 — The Before vs After
 *(inspired by: Russell Brunson, Brendan Kane, Chiara Dosio)*
 
-**When to use**: you want to showcase a transformation (product result or process change).
+**When to use**: you want to show a transformation (product result or process change).
 **Recommended pillars**: case study, BOFU
 **Brand level**: 3 (case study)
-**Self-ID potential**: Medium — high when the "before" mirrors the reader's current situation, low when it's someone else's success story
+**Self-ID potential**: Medium. High when the "before" mirrors the reader's current situation, low when it reads as someone else's success story
 
 **Template**:
 ```
-Before: {{BEFORE_SITUATION}}.
-After: {{AFTER_SITUATION}}.
+{{BEFORE_STATE_WITH_NUMBER}}. Now {{AFTER_STATE_WITH_NUMBER}}.
 
-{{BRIEF_CONTEXT}} — what changed and why.
+{{WHAT_CHANGED}} (1-2 lines: the one decision or tool, named plainly)
 
-{{DETAIL_1}}
-{{DETAIL_2}}
-{{DETAIL_3}}
+{{FIRST_HAND_DETAIL}} (the moment you noticed it worked, or what nearly broke)
 
-{{LESSON}} — what you can learn from this case.
+{{DETAILS}} (2-4 points or a short paragraph; include one thing that got worse or is still hard)
 
-{{SOFT_CTA}}
+{{WHAT_WE_DO_NOW}} (a decision or next step that follows from the case; not a moral)
 
-{{HASHTAGS}}
+{{SOFT_CTA}} (optional; a link only if the click is the goal)
+
+{{HASHTAGS_0_2}}
 ```
 
-**Example** (B2B SaaS — customer support):
+**Example** (B2B software, customer support; numbers illustrative):
 ```
-Before: 200 tickets. 3-day average wait time. 45% satisfaction.
-After: 200 tickets. 2-hour average response time. 92% satisfaction.
+Our support team used to take 3 days to answer a ticket.
 
-Same team. Same customers. Same products. The only difference: how they handled requests.
+Last month the average was 2 hours, with the same eight people and roughly the same 200 tickets a week.
 
-→ Before: everything via email, manual responses. Agents searched for solutions from scratch every time
-→ After: knowledge base + AI suggesting responses. Agents review and personalize
-→ Result: average resolution time dropped from 72 hours to 4
+Before, every agent searched old emails for a fix someone else had already found. Now a shared knowledge base suggests a draft reply, and the agent edits it before sending. Satisfaction went from 45% to 92% over the same months.
 
-Technology doesn't change customers. It changes how fast you help them.
+We didn't expect the first month to be worse. Agents didn't trust the drafts and rewrote every one of them, so response time went up for a few weeks. It only dropped once we let the two most skeptical agents decide which articles went into the base.
 
-Want to know how it works → link in the comments
+They cut it from 340 articles to 60. Most of what we had written covered edge cases nobody asked about, and the questions customers actually send were missing.
 
-#CustomerSuccess #SaaS #Support #AI #CX
+If your team answers the same questions every week, start there. Write down the ten answers you give most often before you buy any tool.
+
+I wrote up how we set up the knowledge base, link in the first comment.
+
+#CustomerSupport
 ```
 
 ---
@@ -120,35 +135,33 @@ Want to know how it works → link in the comments
 ### L3 — The Practical List (How-To)
 *(inspired by: Brian Dean, Ann Handley, Julia McCoy)*
 
-**When to use**: you want to educate your audience with practical, immediately actionable tips.
+**When to use**: you want to teach something the reader can apply right away.
 **Recommended pillars**: education, MOFU
 **Brand level**: 0-1 (absent or implicit)
-**Self-ID potential**: Low — educational content is useful but doesn't trigger "this is me". Can be raised by framing tips around a frustration the reader already experiences
+**Self-ID potential**: Low. Useful but rarely "this is me". Raise it by framing the tips around a frustration the reader already has
 
 **Template**:
 ```
-{{NUMBER_HOOK}} — {{VALUE_PROMISE}}.
+{{NUMBER}} {{THINGS}} {{WE_OR_I}} use to {{GOAL}}, after {{FIRST_HAND_CONTEXT}}.
 
-{{INTRO}} (1-2 lines of context)
+{{INTRO}} (1-2 lines: the problem that made you write this down)
 
 1. {{TIP_1}}
-→ {{EXPLANATION_1}}
+{{EXPLANATION_1}}
 
 2. {{TIP_2}}
-→ {{EXPLANATION_2}}
+{{EXPLANATION_2}}
 
 3. {{TIP_3}}
-→ {{EXPLANATION_3}}
+{{EXPLANATION_3}}
 
-4. {{TIP_4}}
-→ {{EXPLANATION_4}}
+(2-4 tips; for 5 or more, consider a carousel, though 5-7 short steps can stay in the post. Vary the length of the explanations; give at least one tip a real example with a number)
 
-5. {{TIP_5}}
-→ {{EXPLANATION_5}}
+{{WHAT_DID_NOT_WORK}} (optional: one thing you tried and dropped)
 
-{{CLOSING}} — which one will you try first?
+{{OPTIONAL_SPECIFIC_QUESTION}} (a question that names something only this post contains, e.g. "Which of the 4 cache keys above would you drop first?")
 
-{{HASHTAGS}}
+{{HASHTAGS_0_2}}
 ```
 
 ---
@@ -156,43 +169,42 @@ Want to know how it works → link in the comments
 ### L4 — The Uncomfortable Question
 *(inspired by: Gianluca Diegoli, Seth Godin, Riccardo Scandellari)*
 
-**When to use**: you want to provoke reflection and generate comments.
+**When to use**: you want to provoke reflection on a habit your audience rarely questions.
 **Recommended pillars**: TOFU, thought leadership
 **Brand level**: 0 (absent)
-**Self-ID potential**: High — the reader recognizes the problem in themselves and feels the discomfort of the truth
+**Self-ID potential**: High. The reader recognizes the problem in themselves
+**Note**: question hooks rank last in 2026 hook data, so the question must be specific (a number, a role, a habit). The hook is already a question: don't add a closing one.
 
 **Template**:
 ```
-{{UNCOMFORTABLE_QUESTION}}
+{{UNCOMFORTABLE_QUESTION}} (specific, under 80 characters)
 
-{{PAUSE}} (empty line — let the question breathe)
+{{CONTEXT}} (why this question matters, 2-4 lines)
 
-{{CONTEXT}} — why this question matters (3-4 lines)
+{{FIRST_HAND_DETAIL}} (where you saw the problem, with a number if you have one)
 
-{{PROVOCATION}} — the answer nobody wants to hear.
+{{PROVOCATION}} (the answer nobody wants to hear)
 
-{{OPENING}} — but it could be different. Here's how.
+{{WHAT_TO_DO_INSTEAD}} (one change the reader can try this week)
 
-What do you think? {{SPECIFIC_QUESTION_FOR_COMMENTS}}
-
-{{HASHTAGS}}
+{{HASHTAGS_0_2}}
 ```
 
-**Example** (B2B SaaS — marketing automation):
+**Example** (a marketing team's newsletter; numbers illustrative; the first-hand detail is an artifact, the template file, and the post ends on an open doubt):
 ```
-If your email strategy is identical to what it was 5 years ago, why do you expect different open rates?
+When did your team last change how the newsletter is written?
 
-The market has changed. Customers have changed. Inboxes have changed. Attention spans have changed.
+Our team had rebuilt its segments twice in five years and kept the template it set up in 2019, down to the "Hi {first name}" and the Tuesday 9 a.m. send.
 
-But in too many companies, email marketing still works like this: list → template → blast send → hope for the best.
+Last quarter we finally looked at the numbers. Open rate had dropped from 31% to 19% in three years, while the list grew by half. We had blamed the list the whole time and never tested the template.
 
-It's nobody's fault. It's inertia. And inertia is the silent enemy of marketing.
+When we opened the template file, the last edit was by someone who left the company in 2021. The Tuesday send had never been tested either. It was Tuesday because the first campaign happened to go out on a Tuesday.
 
-The good news: you don't need a revolution. Just change ONE piece of the process to see different results.
+Once the automation was running, improving the email stopped being anyone's job.
 
-What's the one piece of YOUR email strategy you'd change first? Drop it in the comments.
+This week, try sending the next issue as plain text, signed by a named person, to half the list. We did that in September and the plain-text half opened 9 points higher. We still don't know whether the plain text or the named sender did it, and the next test splits the two.
 
-#EmailMarketing #MarketingAutomation #SaaS #DigitalMarketing
+#EmailMarketing
 ```
 
 ---
@@ -200,31 +212,31 @@ What's the one piece of YOUR email strategy you'd change first? Drop it in the c
 ### L5 — The Narrative Case Study
 *(inspired by: Donald Miller, Luca La Mesa, Chris Walker)*
 
-**When to use**: you have a real case (client or situation) to tell in narrative form.
+**When to use**: you have a real case (client or situation) to tell as a story.
 **Recommended pillars**: BOFU, case study
 **Brand level**: 3 (case study)
-**Self-ID potential**: Medium — depends on how closely the case mirrors the reader's situation. Anonymized cases ("a company with 200 employees...") help the reader project themselves into the story
+**Self-ID potential**: Medium. Depends on how closely the case mirrors the reader's situation. Anonymized cases ("a company with 200 employees...") help the reader project themselves into the story
+**Note**: only real cases, anonymized if needed. Never invent a client or a result.
 
 **Template**:
 ```
-{{ANONYMOUS_NAME}} had a problem: {{SPECIFIC_PROBLEM}}.
+{{ANONYMOUS_NAME}} {{PROBLEM_AS_A_SCENE_WITH_NUMBER}}. (e.g. "A 200-person logistics firm was missing 3 delivery windows a week.")
 
-{{COMPANY_CONTEXT}} (size, industry, situation — 2-3 lines)
+{{COMPANY_CONTEXT}} (size, industry, situation; 2-3 lines)
 
 They had tried {{PREVIOUS_SOLUTIONS}}. It didn't work because {{REASON}}.
 
 Then {{WHAT_CHANGED}}.
 
-Results:
-→ {{RESULT_1}}
-→ {{RESULT_2}}
-→ {{RESULT_3}}
+{{RESULTS}} (1-3 measured results with a time frame; include the one that disappointed, if any)
 
-The lesson: {{UNIVERSAL_INSIGHT}}.
+{{FIRST_HAND_DETAIL}} (a client quote, or the moment the team noticed the change)
 
-{{CTA_OR_QUESTION}}
+{{WHAT_WE_DO_NOW}} (a decision or next step that follows from the case; not a moral)
 
-{{HASHTAGS}}
+{{CTA_OR_QUESTION}} (optional, one at most)
+
+{{HASHTAGS_0_2}}
 ```
 
 ---
@@ -235,23 +247,23 @@ The lesson: {{UNIVERSAL_INSIGHT}}.
 **When to use**: founders share a personal experience, a lesson learned, a startup moment.
 **Recommended pillars**: brand, behind the scenes
 **Brand level**: 2 (mention)
-**Self-ID potential**: Low-Medium — personal stories are engaging but the reader thinks "cool story" not "this is me". Higher when the story mirrors a universal experience the reader has also lived
+**Self-ID potential**: Low-Medium. The reader may think "nice story" rather than "this is me". Higher when the story mirrors something the reader has also lived
 
 **Template**:
 ```
-{{PERSONAL_OPENING}} — a specific moment, a memory, an emotion.
+{{PERSONAL_OPENING}} (a specific moment: a date, a place, a number)
 
-{{CONTEXT}} (what was happening — 2-3 lines)
+{{CONTEXT}} (what was happening, 2-3 lines)
 
-{{DEVELOPMENT}} — what happened next, what I realized.
+{{DEVELOPMENT}} (what you did, what went wrong, what you realized)
 
-{{LESSON}} — the reflection I carry with me.
+{{LESSON}} (one sentence, in your own words; never the last line of the post)
 
-{{BRAND_CONNECTION}} — how this experience shaped our approach (subtle, not promotional).
+{{WHAT_CHANGED_SINCE}} (what you or the team do differently now, with one detail; may name the brand in one line, not promotional)
 
-{{PERSONAL_QUESTION}} — has something like this ever happened to you?
+{{OPTIONAL_SPECIFIC_QUESTION}} (about the reader's version of the exact moment in the opening, e.g. "What did your first customer ask for that you hadn't built yet?")
 
-{{HASHTAGS}}
+{{HASHTAGS_0_2}}
 ```
 
 ---
@@ -259,70 +271,72 @@ The lesson: {{UNIVERSAL_INSIGHT}}.
 ### L7 — The Contrarian Take
 *(inspired by: Rand Fishkin, Gianluca Diegoli, Rudy Bandiera)*
 
-**When to use**: you want to express an opinion that goes against industry consensus.
+**When to use**: you hold an opinion that goes against industry consensus and can back it up.
 **Recommended pillars**: thought leadership, TOFU
 **Brand level**: 0-1 (absent or implicit)
-**Self-ID potential**: High — validates what the reader already thinks but hasn't said out loud. The reader thinks "I've always thought this!" and shares to signal their identity
+**Self-ID potential**: High. Validates what the reader already thinks but hasn't said out loud, and sharing it signals their identity
 
 **Template**:
 ```
-Unpopular opinion: {{CONTRARIAN_OPINION}}.
+{{CONTRARIAN_OPINION}} (a plain statement of what you believe; no "Unpopular opinion:" label)
 
-{{WHY_EVERYONE_THINKS_OTHERWISE}} (2-3 lines)
+{{WHY_EVERYONE_THINKS_OTHERWISE}} (2-3 lines, stated fairly)
 
-But here's what the data says: {{DATA_OR_EVIDENCE}}.
+{{FIRST_HAND_DETAIL}} (what you saw that changed your mind)
 
-{{ARGUMENT}} — why my opinion is grounded (3-4 lines)
+{{DATA_OR_EVIDENCE}} (1-2 data points with source, or one concrete case)
 
-{{OPENING}} — I'm not saying {{COMMON_POSITION}} is wrong. I'm saying it's not the only answer.
+{{LIMITS}} (where your opinion does not hold; name the case)
 
-Agree or disagree? Make your case in the comments.
+{{OPTIONAL_SPECIFIC_QUESTION}} (name the evidence that would change your mind, e.g. "If you have a team where weekly status meetings cut delays, with numbers, I'd like to see it.")
 
-{{HASHTAGS}}
+{{HASHTAGS_0_2}}
 ```
 
 ---
 
 ### L8 — The Shared Frustration (INFOTAINMENT)
-*(infotainment framework — inspired by: Mirko Pallera, Rudy Bandiera, Dario Vignali)*
+*(infotainment framework, inspired by: Mirko Pallera, Rudy Bandiera, Dario Vignali)*
 
-**When to use**: you want to drive engagement through identification with a daily frustration your audience experiences.
+**When to use**: you want engagement through identification with a daily frustration your audience lives.
 **Recommended pillars**: infotainment, MOFU
 **Brand level**: 1 (implicit)
-**Self-ID potential**: **Highest** — self-identification IS the framework. The reader literally lives the situation described. The "raise your hand if..." format is an explicit invitation to self-identify
+**Self-ID potential**: **Highest**. Self-identification is the framework: the reader lives the situation described. Open with the scene itself; "Raise your hand if..." is a worn opener, use it at most once a month
 
 **Template**:
 ```
-Raise your hand if {{RELATABLE_SITUATION}}.
+{{RELATABLE_SITUATION}} (one concrete scene, under ~80 characters, in the reader's words)
 
-{{IRONIC_EXPANSION}} (2-3 lines amplifying the absurdity of the situation)
+{{IRONIC_EXPANSION}} (2-3 lines amplifying the absurdity; humor about the situation, never the person)
 
-{{SPECIFIC_DETAIL}} — that one detail so specific that anyone who lives it can't help but relate.
+{{FIRST_HAND_DETAIL}} (the detail so specific that only someone who lived it would know it)
 
-And then someone tells you: "{{LINE_YOUR_AUDIENCE_HATES_HEARING}}."
+{{LINE_YOUR_AUDIENCE_HATES_HEARING}} (a real quote, framed in your own words; only if the tone guide allows irony)
 
-{{IRONIC_CLOSING}} — the truth everyone thinks but nobody says.
+{{POINT_OF_VIEW}} (what actually causes this, in 1-2 sentences)
 
-Tag that colleague who knows EXACTLY what I'm talking about.
+{{OPTIONAL_SPECIFIC_QUESTION}} (a question about the exact scene in the hook, e.g. "Who in your team writes the follow-up after a no-show: sales or the SDR?")
 
-{{HASHTAGS}}
+{{HASHTAGS_0_2}}
 ```
 
-**Example** (B2B SaaS — sales):
+**Example** (B2B sales; quote and details illustrative; the first-hand detail is a real reply, and the post ends on a decision and an open doubt):
 ```
-Raise your hand if you've ever prepared a perfect demo and the prospect didn't show up.
+They wrote "Can't wait!" on Monday and skipped the demo on Tuesday.
 
-Demo prepared. Slides updated. CRM filled in. 15 minutes early on the call. Timer running. Nobody joins.
+You'd rebuilt the slides around their use case and joined 15 minutes early. At 10:07 you're still alone on the call, rereading their LinkedIn page to check you booked the right company.
 
-And the best part: they wrote you "Can't wait!" the day before.
+At 10:30 your manager walks past: "How did the demo go?" You say "fine", because explaining a no-show takes longer than the demo would have.
 
-And then the sales manager asks: "So, how did the demo go?" You: "Great." (No. Nobody showed up.)
+Then you write the follow-up and read it twice before sending: "Hi! Just checking everything's okay, happy to find another slot!"
 
-The truth? The problem isn't the no-show. It's that nobody qualified that lead before making you work it.
+Two weeks after my last no-show, the prospect finally replied. "Sorry, I only booked it to find out the price."
 
-Tag that colleague who knows EXACTLY what I'm talking about.
+After that I went through our booking form. It asks for name, company and team size, and the price only comes up on the demo, so anyone who just wants a number has to book a call to get one.
 
-#Sales #SaaS #B2B #LeadQualification #SalesLife
+On Monday the price range goes on the booking page, next to the calendar. I expect fewer bookings, and I don't know yet whether the people we lose were ever going to buy.
+
+#Sales
 ```
 
 ---
@@ -530,7 +544,7 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 ### S1 — The TOFU-MOFU-BOFU Weekly Framework
 *(from Joe Pulizzi, Chris Walker, Russell Brunson)*
 
-**Rule**: every week must cover the full funnel.
+**Rule**: cover the full funnel over a cycle of posts. At the default of 3 posts a week (LinkedIn recommends 2-5 a week; in van der Blom's November 2026 data each post did slightly better at 2-3 a week than at 4-5; see `framework/linkedin-playbook.md`), not every week can hold every stage: balance the mix over 2-3 weeks instead.
 
 | Funnel | % of content | Goal | Content type |
 |--------|-------------|------|--------------|
@@ -539,10 +553,12 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 | **BOFU** | 20% | Convert, demo, trial | Case studies, before/after |
 | **BRAND** | 10% | Humanize, build loyalty | Storytelling, behind the scenes |
 
+These shares are a planning choice, not a measured optimum. When a post's metadata names a funnel stage, BRAND is a valid value alongside TOFU, MOFU and BOFU.
+
 ### S2 — The Content Distribution Framework
 *(from Gary Vaynerchuk, Marco Montemagno, Alessio Beltrami)*
 
-**Rule**: 1 pillar piece of content → many micro-contents.
+**Rule**: 1 pillar piece of content becomes many micro-contents.
 
 ```
 1 LONG-FORM VIDEO (5-10 min, YouTube/LinkedIn)
@@ -556,17 +572,23 @@ Tag that colleague who knows EXACTLY what I'm talking about.
 1 NEWSLETTER (deep dive for subscribers)
 ```
 
-One weekly theme → 10+ pieces of content across different platforms.
+One weekly theme feeds 10+ pieces of content across platforms.
+
+**LinkedIn notes**:
+- Rewrite each piece for its platform. LinkedIn deprioritizes recycled posts, so a LinkedIn post is a new text with its own hook and first-hand detail, not a transcript of the video.
+- Start a LinkedIn newsletter only if the brand can publish it every month.
 
 ### S3 — The Zero-Click Framework
 *(from Rand Fishkin)*
 
-**Rule**: every piece of content must deliver COMPLETE value on the platform. Zero teasers, zero "learn more on our website."
+**Rule**: every piece of content delivers its full value on the platform. No teasers, no "learn more on our website".
 
 | Click-bait | Zero-Click |
 |---|---|
-| "5 common mistakes → read the article on our blog" | "5 common mistakes: 1. ... 2. ... 3. ... 4. ... 5. ..." (all in the post) |
+| "5 common mistakes: read the article on our blog" | "5 common mistakes: 1. ... 2. ... 3. ... 4. ... 5. ..." (all in the post) |
 | "How does [feature] work? Find out on our site" | "How [feature] works: [full explanation in the post]" |
-| "Incredible results → link in bio" | "The actual results: [data and explanation in the post]" |
+| "Incredible results, link in bio" | "The actual results: [data and explanation in the post]" |
 
-Complete content builds trust → trust generates organic leads → organic leads convert better.
+Complete content builds trust, trust generates organic leads, and organic leads convert better.
+
+**On LinkedIn**: in 2026 vendor datasets a link in the body costs about 19-26% of median reach, mostly on Company Pages (one vendor finds almost no penalty on personal profiles), and a link in the first comment about 11% (not confirmed by LinkedIn; sources in `framework/linkedin-playbook.md`). LinkedIn says a link post is fine when the post itself carries value. Default to zero-click; add a link only when the click is the goal, and make the post worth reading without it.

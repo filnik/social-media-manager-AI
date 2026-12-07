@@ -141,12 +141,12 @@ With all collected info, create `brands/[brand-name]/` with this structure:
 ## Important Notes
 
 - **Language**: brand files are written in the language confirmed in Step 4c. Framework and documentation files are always in English.
-- **Quality**: generated files must be complete and operational, not placeholders. The brand should be able to start generating content immediately after setup.
+- **Quality**: generated files must be complete and operational. The brand should be able to start generating content immediately after setup. In `framework-examples.md` and `brand-voice.md`, real facts (numbers, anecdotes, clients) come from the source material; where none exist, use visible `[TO CONFIRM: ...]` placeholders and list them for the user at the end. Never fill them with plausible inventions.
 - **StoryBrand**: always apply Donald Miller's framework — the hero is the customer, the brand is the guide.
 - **Competitors**: ALWAYS search for competitors automatically with `WebSearch`. Don't ask the user to list them — find them yourself and ask for confirmation.
 - **Input from documents**: when the user provides source material (repo, slides, PDF, website), extract as much as possible and only ask for missing info. The goal is to minimize questions.
 - **Flexibility**: not all questions are mandatory. If the user doesn't know how to answer something, propose sensible defaults based on the sector.
-- **AI detection**: all generated text (especially `framework-examples.md` and `tone-guide.md`) must pass the AI detection checklist from `framework/ai-detection-signals.md`. Examples should sound human, not AI-generated.
+- **AI detection**: examples written into `framework-examples.md` and `tone-guide.md` must pass items 3 to 10 of the Pre-publish AI check in `framework/ai-detection-signals.md` (section 7), because every later draft imitates them. In particular: no negation pivots ("Non X ma Y"), no "Perché? Perché..." question-then-answer, no aphorism closers, no arrow bullets, no em dashes. Prefer real phrases the founder or brand has actually written (from the source material) over invented ones, and never invent anecdotes or numbers.
 
 ## Invocation Examples
 

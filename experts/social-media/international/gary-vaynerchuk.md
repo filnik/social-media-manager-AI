@@ -284,21 +284,21 @@ Gary Vaynerchuk identifies the first 3 seconds as the maximum leverage point. Hi
 **1. The shock statement**
 - Open with a strong, polarizing, impossible-to-ignore statement
 - GaryVee example: "You're not going to make it if you keep doing this"
-- [Your brand] application: "90% of what you do in recruiting is useless"
+- [Your brand] application: "Most of the hours you spend on your annual tax folder are spent looking for receipts" (accounting firm)
 
 **2. The targeted rhetorical question**
 - A question the target can't help but process mentally
 - GaryVee example: "Why are you spending money on things that don't work?"
-- [Your brand] application: "How much time do you waste every week reading CVs that have nothing to do with the role?"
+- [Your brand] application: "How much time do you lose every week rewriting AI drafts that sound nothing like you?" (AI Social Media Manager)
 
 **3. The immediate cliffhanger**
 - Open with a story fragment that requires completion
 - GaryVee example: "This one change made my company $30 million more..."
-- [Your brand] application: "A small business in Turin hired 12 people in 3 weeks. Here's the trick nobody tells you..."
+- [Your brand] application: "A small gym in Turin kept 80% of its January sign-ups until summer, and it started with one phone call in week two..." (local gym)
 
 **4. Overlaid text (pattern interrupt)**
 - Large text overlay in the first frames: shocking figure, strong statement
-- "73% of SMBs hire randomly"
+- "[N]% of our parcels are delivered before 10 a.m." (logistics company, with your real figure)
 - The eye reads BEFORE deciding whether to scroll
 
 **5. Physical movement**
@@ -328,7 +328,7 @@ Gary Vaynerchuk identifies the first 3 seconds as the maximum leverage point. Hi
 
 **Pattern 5 — The Stat + Opinion**
 - Open with an objective data point, close with a strong opinion
-- "40% of Italian workers are looking for a job. And the reason isn't salary."
+- "[N]% of patients who skip a check-up say cost was the reason, according to [source]. I think most clinics make the price harder to find than the phone number." (dental clinic, with a cited figure)
 - Works because: data creates credibility, opinion creates engagement
 
 ### Structure of His Most Successful Videos/Posts
@@ -372,9 +372,9 @@ Gary Vaynerchuk identifies the first 3 seconds as the maximum leverage point. Hi
 - **"Your personal brand is your reputation. And your reputation in perpetuity is the foundation of your career."**
 
 ### Quotable Concepts for [your brand] Content
-- Adaptation: "Attention is the true currency. If your recruiting doesn't capture attention, you're losing candidates" (riff on "Attention is the asset")
-- Adaptation: "Content is king, but context is God. A job posting on LinkedIn can't be the same as one on Indeed" (riff on "Content is king, context is God")
-- Adaptation: "Companies chase CVs, not talent. When you chase CVs, you lose. Even if you find them." (riff on "People are chasing cash, not happiness")
+- Adaptation: "Attention is the true currency. If your shop window online doesn't capture attention, the customer buys from the marketplace" (independent retailer; riff on "Attention is the asset")
+- Adaptation: "Content is king, but context is God. A law office's LinkedIn post can't be the same as its Instagram reel" (riff on "Content is king, context is God")
+- Adaptation: "Suppliers who chase the biggest order often lose the steady client who orders every week" (manufacturing supplier; riff on "People are chasing cash, not happiness")
 
 ---
 

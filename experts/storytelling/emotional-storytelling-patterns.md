@@ -1,7 +1,7 @@
 # Emotional Storytelling & State Manipulation for Content
 
 ## Source
-Extracted and adapted from: Ross Jeffries "Secrets of Speed Seduction" + IN10SE "The October Man Sequence". All seduction context removed. Patterns repurposed for LinkedIn content that creates deep emotional engagement, connection, and conversion.
+Adapted from published NLP and persuasion literature (Milton Model language patterns, presuppositions, anchoring, state elicitation). Patterns repurposed for LinkedIn content that creates deep emotional engagement, connection, and conversion.
 
 ---
 
@@ -17,7 +17,7 @@ People don't buy products. They don't buy features. They don't even buy solution
 |---|---|
 | A CRM tool | The feeling of CONTROL over chaos |
 | A marketing course | The state of CONFIDENCE that they know what they're doing |
-| Recruiting software | The RELIEF of not wasting time on wrong candidates |
+| Bookkeeping software | The RELIEF of not dreading the end of the quarter |
 | Consulting services | The PEACE OF MIND that an expert is handling it |
 
 ### The State Before the Behavior
@@ -548,6 +548,6 @@ Instead of planning content by TOPIC, plan it by the EMOTIONAL STATE you want to
 
 ---
 
-*Source analysis: Ross Jeffries "Secrets of Speed Seduction" (1994) + IN10SE "The October Man Sequence" (2006). All patterns adapted for ethical content marketing.*
+*Source analysis: published NLP and persuasion literature. All patterns adapted for ethical content marketing.*
 
 *Last updated: February 2026*

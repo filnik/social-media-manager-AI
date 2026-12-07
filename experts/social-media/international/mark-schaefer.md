@@ -66,27 +66,27 @@ Based on 2+ years of research and interviews with nearly 100 thought leaders. Th
 - Not a "passion" (that can be fleeting) but a **sustainable interest**: something you can provide value on for years
 - Must be at the intersection of: deep expertise + genuine interest + market value
 - Test: "Can I talk about this topic every week for the next 5 years without getting bored?"
-- *[your brand]*: The sustainable interest is "how AI is changing recruiting in SMEs" — not generic "HR" nor overly narrow "CV screening with NLP"
+- *Example (accounting firm)*: The sustainable interest is "how freelancers can keep their taxes under control" — not generic "finance" nor overly narrow "the reverse-charge VAT rule"
 
 **Step 2: Find Your "Space" (Unexplored Niche)**
 - Identify a specific niche that is relatively unexplored but large enough to be worth the investment
 - Having expertise alone isn't enough — you need to find it in an area where competition is low
 - Pulizzi's "tilt" is very similar: look where NOBODY is
-- *[your brand]*: The space is "HR-tech infotainment in Italian for SMEs". Nobody occupies this space. Competitors do corporate communication in English for enterprise
+- *Example (AI Social Media Manager)*: The space is "open-source knowledge systems for social content, explained to developers". Most AI writing tools talk to marketers about speed; few show developers the files behind the output
 
 **Step 3: Build a Consistent Approach to Content**
 - Choose ONE dominant format and publish with obsessive regularity
 - Consistency beats quality in the long run (not because quality doesn't matter, but because without consistency, quality is irrelevant)
 - Every piece of content must reinforce your positioning in the niche
-- *[your brand]*: 3-4 LinkedIn posts per week + 1-2 short videos, always within the HR-tech infotainment framework
+- *Example (dental clinic)*: 3-4 Instagram posts per week + 1-2 short videos, always within the "plain answers to the questions patients are embarrassed to ask" framework
 
 **Step 4: Create an "Alpha Audience" (Relevant Audience)**
 - The alpha audience is small enough to build real relationships with, but large enough to sustain and amplify you
 - You don't need 100K followers. You need 500-1,000 people who know you, trust you, and talk about you
 - The alpha audience is the nucleus that generates organic word-of-mouth
-- *[your brand]*: The first 500 HR managers and SME entrepreneurs who follow [your brand] on LinkedIn and respond to the content. They are the ones who will bring the next 5,000
+- *Example (manufacturing supplier)*: The first 500 purchasing managers and plant engineers who follow the company on LinkedIn and respond to the content. They are the ones who will bring the next 5,000
 
-> **For [your brand] founders (Marta and Michele)**: KNOWN is directly applicable. The founders' personal brand is the Trojan horse for the company brand. Marta or Michele should become "the voice of AI recruiting in Italy" — KNOWN provides the exact playbook.
+> **For [your brand] founders**: KNOWN is directly applicable. The founders' personal brand is the Trojan horse for the company brand. One of the founders should become "the voice of [your niche] in [your market]" (e.g., "the logistics manager who explains late deliveries in plain language") — KNOWN provides the exact playbook.
 
 ---
 
@@ -102,7 +102,7 @@ Based on 2+ years of research and interviews with nearly 100 thought leaders. Th
 **Strategies for winning despite Content Shock:**
 
 **Strategy 1: Radical niche**
-- Instead of competing in the open sea ("marketing"), dominate a lake ("AI recruiting for Italian SMEs")
+- Instead of competing in the open sea ("marketing"), dominate a lake ("bookkeeping for independent restaurants")
 - In a sufficiently narrow niche, Content Shock doesn't exist yet
 
 **Strategy 2: Premium quality**
@@ -117,7 +117,7 @@ Based on 2+ years of research and interviews with nearly 100 thought leaders. Th
 - "Human" content (personal stories, authenticity, vulnerability) breaks through Content Shock because it can't be replicated at scale
 - AI can create infinite content. It can't create human relationships
 
-> **Application for [your brand]**: Content Shock is the reason why the infotainment tone is strategic, not just tactical. In an Italian HR market where everyone produces "professional" and boring content, infotainment is the only way to break through the noise. The ironic tone is [your brand]'s anti-Content-Shock strategy.
+> **Application for [your brand]**: Content Shock is the reason why tone is strategic, not just tactical. A logistics company in a market where everyone posts truck photos and "on-time delivery" slogans can stand out with the driver's view of a delivery day, told with some irony. A distinctive tone is an anti-Content-Shock strategy.
 
 ---
 
@@ -137,12 +137,12 @@ The framework for rethinking marketing in a world of hyper-empowered consumers.
 
 **The central principle**: "The most human company wins."
 
-> **Application for [your brand]**: These 5 truths are the DNA of [your brand]'s tone:
-> - **Belonging**: Creating a community of Italian HR managers who share daily frustrations
-> - **Respect**: Never paternalistic. "You know how to do your job. We free you from busywork"
-> - **Love/Empathy**: "We know what it's like. We've been there"
-> - **Meaning**: "HR shouldn't be doing data entry. It should be doing strategy"
-> - **Protection**: Total transparency on how the AI works, limitations included
+> **Application for [your brand]**: Example of how these 5 truths can shape the tone of a dental clinic:
+> - **Belonging**: A group of patients who are afraid of the dentist and share how they got through the first visit
+> - **Respect**: Never paternalistic. No lectures about flossing; explain what happens if you skip it
+> - **Love/Empathy**: "We know the sound of the drill is the worst part. We'll tell you before we use it"
+> - **Meaning**: Free check-ups one Saturday a month for people who can't afford them
+> - **Protection**: Prices on the website, including what the insurance doesn't cover
 
 ---
 
@@ -159,7 +159,7 @@ The framework for rethinking marketing in a world of hyper-empowered consumers.
 
 **The "emotional switching cost"**: When a customer has friends in your community, leaving your product means leaving those friends. This creates retention that no feature can replicate.
 
-> **Application for [your brand]**: Build a community of HR managers and SME entrepreneurs (on LinkedIn Group, Slack, or Skool) where members help each other — not a product community, but a mission community ("revolutionizing recruiting in Italian SMEs"). [Your brand]'s value becomes inseparable from the human bonds in the community.
+> **Application for [your brand]**: A local gym can build a community of members (WhatsApp group, Saturday group runs, a yearly challenge) where members help each other — not a product community, but a mission community ("getting back in shape after 40, together"). The gym's value becomes inseparable from the human bonds in the community.
 
 ---
 
@@ -169,12 +169,12 @@ The framework for building cumulative advantage, based on the sociological work 
 
 **The 5 Themes of Cumulative Advantage:**
 
-| Theme | Meaning | Application for [your brand] |
+| Theme | Meaning | Example application (AI Social Media Manager) |
 |-------|---------|------------------------------|
-| **Initial Advantage** | Find your initial advantage — you don't need to be the best, you need to start | The initial advantage is the infotainment tone + AI reasoning (nobody does both) |
-| **The Seam** | Find the "crack" in the market — the space nobody occupies | The crack: nobody does HR-tech infotainment in Italian for SMEs |
-| **Sonic Boom** | Create a breakthrough moment that generates mass attention | A viral piece of content that breaks the mold (e.g., a satirical video on Italian recruiting) |
-| **Reaching Up** | Build strategic alliances with those "above" you | Collaborations with Italian HR influencers, mentions from larger brands |
+| **Initial Advantage** | Find your initial advantage — you don't need to be the best, you need to start | The initial advantage is a working repo with expert profiles and skills that anyone can clone and read |
+| **The Seam** | Find the "crack" in the market — the space nobody occupies | The crack: most AI content tools hide their prompts; this one puts the whole knowledge base in plain files |
+| **Sonic Boom** | Create a breakthrough moment that generates mass attention | A launch post or Hacker News thread that shows the same brief written with and without the brand files |
+| **Reaching Up** | Build strategic alliances with those "above" you | Contributions to or mentions from larger open-source and Claude Code communities |
 | **Constancy** | Maintain momentum with absolute consistency | Consistent publishing for 18+ months without interruptions |
 
 ---
@@ -185,7 +185,7 @@ His most recent book (2024), directly relevant to [your brand].
 
 **The thesis**: In a world where AI can create infinite content, the competitive advantage is the human factor — the audacity, creativity, and authenticity that machines can't replicate.
 
-**Implication for [your brand]**: [Your brand] USES AI in the product, but the communication must be hyper-human. Irony, the founders' personal stories, authentic reactions — these are the anti-Content-Shock weapons in the AI era.
+**Implication for [your brand]**: Even a brand that USES AI in its product (a B2B invoicing SaaS that reads incoming invoices, for example) needs hyper-human communication. Irony, the founders' personal stories, authentic reactions — these are the anti-Content-Shock weapons in the AI era.
 
 ---
 
@@ -195,25 +195,26 @@ His most recent book (2024), directly relevant to [your brand].
 
 Following the KNOWN framework:
 
-**Marta Della Valle and/or Michele Pavone should become "the voice of AI recruiting in Italy"**
+**One or both founders should become "the voice of [your niche] in [your market]"**
 
 KNOWN roadmap for [your brand] founders:
-1. **Place**: AI recruiting for Italian SMEs — a sustainable interest for both
-2. **Space**: Italian HR-tech infotainment — an unoccupied space
+Example for the founders of a law office that works with small businesses:
+1. **Place**: contracts for small businesses — a sustainable interest for both
+2. **Space**: contract law explained with real (anonymized) cases in plain language — a thinly occupied space
 3. **Content**: Personal LinkedIn posts (not just from the [your brand] account) 3-4 times/week
 4. **Alpha Audience**: The first 500 qualified followers who engage -> word-of-mouth
 
 **Why the founders' personal brand is more powerful than the company brand**:
 - People trust people, not logos
-- A post from Marta saying "I've hired 15 people in my life. 4 were wrong. Here's what I learned" outperforms a company post "[your brand] reduces hiring mistakes" by 5x
+- A post from a founder saying "I've signed 15 supplier contracts in my life and 4 of them went to court. I wrote down what the 4 had in common" tends to outperform a company post "[your brand] reduces contract disputes"
 - The founders' personal brand is the communication's Talk Trigger
 
 ### 2. Community as a differentiator vs competitors
 
-HR-tech competitors don't have communities. They have "users." [Your brand] can build a community of Italian SME HR managers:
-- **Format**: LinkedIn Group or Skool community
-- **Mission**: "Revolutionizing recruiting in Italian SMEs — together"
-- **Community content**: Recruiting stories, questions, best practices, shared frustration
+Many competitors don't have communities. They have "users." An independent bookshop, for example, can build a community of readers that the online giants can't:
+- **Format**: monthly reading group + a WhatsApp or Discord channel
+- **Mission**: "Reading the books nobody's algorithm recommends — together"
+- **Community content**: reading notes, questions to authors, swaps, shared frustration with unfinished books
 - **Effect**: The emotional switching cost makes customers loyal even if a competitor offers a lower price
 
 ### 3. Content Shock as strategic guidance
@@ -233,17 +234,17 @@ Content Shock tells us that "more content" is not the answer. The answer is:
 **1. The contrarian prediction**
 - Schaefer built his reputation making predictions that contradict the consensus (Content Shock when everyone was saying "create more content")
 - Contrarian predictions generate debate -> engagement -> virality
-- Application for [your brand]: "AI won't improve recruiting. It will reinvent it completely. And half the ATS you use today won't exist in 3 years."
+- Application for [your brand] (B2B invoicing SaaS): "In three years, most small companies will never type an invoice by hand again, and the ones still doing it will pay their bookkeeper for it."
 
 **2. The numbered framework with a memorable name**
 - Every concept has a name: Content Shock, Marketing Rebellion, Cumulative Advantage, Belonging
 - The names are evocative and spark curiosity
-- Application for [your brand]: Name your own frameworks: "Reasoning Recruiting", "The Zero-Keyword Method", "The Liberated HR"
+- Application for [your brand]: Name your own frameworks: "Framework > Prompt" (AI Social Media Manager), "The 48-Hour Quote" (manufacturing supplier), "The Empty Chair Method" (a dental clinic's approach to no-shows)
 
 **3. Research-based storytelling**
 - Every claim is supported by data or interviews
 - Creates credibility that opinion alone doesn't have
-- Application for [your brand]: "We interviewed 50 HR managers at Italian SMEs. 78% say they spend more time screening resumes than conducting interviews."
+- Application for [your brand] (logistics company): "We asked [N] of our customers what they check first when a delivery is late. [N] of them said they call the driver before they look at the tracking page." (run the survey first; the numbers come from it)
 
 ### Recurring Patterns
 1. **Macro trend -> Practical implication**: Starts from a global trend and translates it into concrete action
@@ -274,8 +275,8 @@ Content Shock tells us that "more content" is not the answer. The answer is:
 
 ### Quotable Concepts for [your brand]
 - "In a world of Content Shock, the only content that survives is the kind you can't ignore. Irony is an anti-shock weapon."
-- "Italian SMEs don't need more HR content. They need HR content that's worth their time."
-- "[Your brand]'s AI analyzes resumes. But [your brand]'s community builds bonds between HR managers that no AI can replicate."
+- "Small business owners don't need more tax content. They need tax content that's worth their time." (accounting firm)
+- "Any software can send a payment reminder. A community of business owners who swap stories about late payers builds bonds no software can replicate." (B2B invoicing SaaS)
 
 ---
 
@@ -287,7 +288,7 @@ Content Shock tells us that "more content" is not the answer. The answer is:
 | **KNOWN** | 2017 | Personal branding in 4 steps | **Essential** — for the founders' brand |
 | **Belonging to the Brand** | 2023 | Community as a marketing strategy | **Essential** — for the community strategy |
 | **Marketing Rebellion** | 2019 | Human marketing wins | **Very useful** — philosophy behind [your brand]'s tone |
-| **Audacious** | 2024 | How humans win in AI marketing | **Very useful** — directly relevant to HR-tech + AI |
+| **Audacious** | 2024 | How humans win in AI marketing | **Very useful** — directly relevant to any brand that uses AI |
 | **Cumulative Advantage** | 2021 | How to build momentum | **Useful** — long-term growth strategy |
 
 ### Blog and Sites

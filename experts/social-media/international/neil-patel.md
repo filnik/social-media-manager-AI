@@ -81,7 +81,7 @@ A growth hacker has only one goal: growth. They don't worry about vanity metrics
 
 **Patel's data**: removing a single field from a lead generation form increased conversions by 26% on neilpatel.com. Short-form lead magnets (checklists, 1-2 page templates) convert better in 73% of cases.
 
-**Application for [your brand]**: for every article on HR topics (e.g., "How to Reduce Turnover in SMBs"), create a specific upgrade: a downloadable "10-Point Anti-Turnover Checklist." Much higher email conversion.
+**Application for [your brand]**: for every article, create a specific upgrade. A dental clinic's article "How to Cut No-Shows in a Small Practice" gets a downloadable "10-Point No-Show Checklist"; a B2B invoicing SaaS's "How to Get Paid in 30 Days" gets a late-payment reminder template. Much higher email conversion.
 
 ---
 
@@ -90,14 +90,14 @@ A growth hacker has only one goal: growth. They don't worry about vanity metrics
 **Goal**: create the absolute best content on a topic and dominate the SERPs.
 
 **The 4-step process**:
-1. **Research**: find the top-ranking content for your target keyword (e.g., "ATS software for SMBs")
+1. **Research**: find the top-ranking content for your target keyword (e.g., "invoicing software for freelancers")
 2. **Analysis**: count backlinks, analyze depth, identify gaps (what's missing? Updated data? Local examples?)
 3. **Create 10x better**: longer, more up-to-date content with original data, better visuals, practical examples
 4. **Outreach**: contact those who linked to the original content, show yours as a superior alternative
 
 **Note**: Patel himself acknowledges that in 2025-2026 this technique requires more effort than before, but it remains effective for evergreen and long-form content.
 
-**Application for [your brand]**: create THE definitive guide on "AI Recruiting for SMBs" -- more comprehensive than any competitor. Become the industry reference.
+**Application for [your brand]**: create THE definitive guide on your core topic -- "Last-Mile Delivery for Small Retailers" for a logistics company, "Using Claude Code as a Social Media Manager" for the AI Social Media Manager demo brand -- more comprehensive than any competitor. Become the industry reference.
 
 ---
 
@@ -165,31 +165,26 @@ AWARENESS --> ACQUISITION --> ACTIVATION --> RETENTION --> REFERRAL --> REVENUE
 
 ## How to Apply to Your Brand
 
-### 1. Using Data to Guide HR Content Strategy
+### 1. Using Data to Guide Your Content Strategy
 
-**Concrete action**:
-- Use **Ubersuggest** (free) to search for keywords like: "SMB recruiting software," "artificial intelligence HR," "applicant tracking system," "how to hire without a recruiter," "AI job interview"
-- Use **Answer The Public** to discover the real questions SMBs are asking about recruiting
-- Analyze competitors' HR content: who's ranking? What's missing?
-- **Create a "Content Score"**: for every content idea, evaluate search volume + keyword difficulty + relevance to the SMB target. Only produce content with a high score
+**Concrete action** (example: a B2B invoicing SaaS for small businesses):
+- Use **Ubersuggest** (free) to search for keywords like: "invoicing software for small business," "automatic payment reminders," "how to chase unpaid invoices," "e-invoicing requirements," "invoice template freelancer"
+- Use **Answer The Public** to discover the real questions small business owners are asking about getting paid
+- Analyze competitors' content: who's ranking? What's missing?
+- **Create a "Content Score"**: for every content idea, evaluate search volume + keyword difficulty + relevance to your target. Only produce content with a high score
 
-**Strategic HR-tech keywords**:
-- "free recruiting software"
-- "how to automate hiring process"
-- "ATS for small businesses"
-- "artificial intelligence human resources"
-- "reduce time to hire"
-- "automated CV screening"
-- "structured interview template"
-- "employer branding SMBs"
-- "cost of employee turnover"
+**Example keyword lists by domain**:
+- B2B invoicing SaaS: "free invoice generator," "late payment interest calculator," "how to write a payment reminder email"
+- Dental clinic: "teeth whitening cost," "emergency dentist open Saturday," "how often should you get a dental cleaning"
+- Logistics company: "same-day delivery for small retailers," "pallet shipping cost," "how to reduce failed deliveries"
+- AI Social Media Manager (demo brand): "Claude Code for marketing," "AI LinkedIn post generator open source," "how to make AI content sound human"
 
-### 2. Content Repurposing: From 1 HR Topic to 7+ Pieces of Content
+### 2. Content Repurposing: From 1 Topic to 7+ Pieces of Content
 
 **Patel's system applied to [your brand]**:
 
 ```
-1 HR TOPIC (e.g., "Why AI in recruiting doesn't search keywords but reasons")
+1 TOPIC (e.g., for an accounting firm: "The 5 expenses small businesses forget to deduct")
     |
     +--> Long-form SEO blog post (1,500-2,500 words)
     +--> LinkedIn post (condensed version with hook + shocking data)
@@ -207,25 +202,25 @@ AWARENESS --> ACQUISITION --> ACTIVATION --> RETENTION --> REFERRAL --> REVENUE
 4. **Thursday**: create an Instagram carousel with the main data points
 5. **Friday**: send the newsletter with a "behind the scenes" angle or practical case study
 
-### 3. SEO for HR-Tech: Specific Strategy
+### 3. SEO for a B2B SaaS: Specific Strategy
 
-**B2B SaaS approach according to Patel**:
-- **Long-tail keywords**: in B2B, 3-6 word keywords generate the most qualified leads. E.g., "automated CV screening software for SMBs" instead of "recruiting software"
+**B2B SaaS approach according to Patel** (example: a B2B invoicing SaaS):
+- **Long-tail keywords**: in B2B, 3-6 word keywords generate the most qualified leads. E.g., "recurring invoice software for agencies" instead of "invoicing software"
 - **Content funnel**: create content for every stage:
-  - **Top of funnel (awareness)**: "How Much Does a Bad Hire Really Cost?" (informational article)
-  - **Middle of funnel (consideration)**: "5 ATS Solutions Compared for SMBs" (comparison)
-  - **Bottom of funnel (decision)**: "How [your brand] Reduced Screening Time by 60%" (case study)
-- **Search Everywhere Optimization**: optimize not only for Google but also for LinkedIn (where HR decision makers look for solutions) and YouTube (video tutorials)
+  - **Top of funnel (awareness)**: "How Much Does a Late Payment Really Cost a Small Business?" (informational article)
+  - **Middle of funnel (consideration)**: "5 Invoicing Tools Compared for Agencies" (comparison)
+  - **Bottom of funnel (decision)**: "How a 20-Person Agency Cut Overdue Invoices with [your brand]" (case study, with the client's real numbers)
+- **Search Everywhere Optimization**: optimize not only for Google but also for LinkedIn (where finance and operations decision makers look for solutions) and YouTube (video tutorials)
 
 ### 4. Growth Hacking for Startups with Limited Budget
 
 **Patel tactics you can apply right away to [your brand]**:
 
-1. **Free tool as lead magnet**: create a free mini-tool (e.g., "Calculate Your Turnover Cost in 2 Minutes") -- same model as Ubersuggest
-2. **Strategic guest posting**: write articles on HR blogs and media outlets with a link to [your brand]
-3. **Referral program**: offer 1 free month for every referred SMB that signs up
-4. **Community building**: create a LinkedIn/Telegram group "HR Innovation" -- give value before selling
-5. **Webinar with exclusive data**: "The State of SMB Recruiting 2026" -- generate qualified leads
+1. **Free tool as lead magnet**: create a free mini-tool (e.g., an invoicing SaaS's "Calculate What Late Payments Cost You in 2 Minutes", a gym's "Find Your Training Plan in 5 Questions") -- same model as Ubersuggest
+2. **Strategic guest posting**: write articles on your industry's blogs and media outlets (retail trade blogs for a logistics company, developer blogs for the AI Social Media Manager demo brand) with a link to [your brand]
+3. **Referral program**: offer 1 free month for every referred customer that signs up
+4. **Community building**: create a LinkedIn/Telegram group around your audience's shared problem (e.g., "Small Practice Owners" for a dental software brand) -- give value before selling
+5. **Webinar with exclusive data**: "The State of Small Business Payments 2026" -- generate qualified leads
 6. **Original data-driven content**: survey 100-500 SMBs, publish the results as a report. Generates backlinks and natural authority
 7. **Hello Bar / Strategic pop-up**: use Hello Bar (Patel's tool) on the site to capture emails with a specific offer
 
@@ -280,11 +275,13 @@ AWARENESS --> ACQUISITION --> ACTIVATION --> RETENTION --> REFERRAL --> REVENUE
 
 ### Hook Application for [your brand] (Ready-to-Use Examples)
 
-- "73% of SMBs lose their best candidate because they take too long to respond. Here's the data."
-- "We analyzed 1,000 hiring processes. The problem isn't finding candidates -- it's filtering them."
-- "Your ATS searches for keywords in the CV. Our AI reasons. Here's the difference in 60 seconds."
-- "How much does a bad hire really cost you? (Spoiler: more than the annual salary)"
-- "3 mistakes 90% of SMBs make in recruiting. #2 will cost you dearly."
+Numbers in brackets are placeholders: fill them with your own data or a cited source.
+
+- "[N]% of our clients' invoices were paid late last year, and most of them had no reminder set up." (B2B invoicing SaaS)
+- "We looked at [N] failed deliveries from last quarter. In [M] of them the customer had given us a phone number nobody called." (logistics company)
+- "Same topic, same model, two LinkedIn drafts. One came from a single prompt, one from 60 expert files. Both are in the comments." (AI Social Media Manager)
+- "How much does a missed dental cleaning cost a three-chair practice in a year? We added it up: [N] euros." (dental clinic)
+- "3 mistakes small businesses make when they file their first VAT return, and the one that triggered most of our clients' penalties." (accounting firm)
 
 ---
 
@@ -321,7 +318,7 @@ AWARENESS --> ACQUISITION --> ACTIVATION --> RETENTION --> REFERRAL --> REVENUE
 ### Key Concept for [your brand]
 > "Build a brand -- that's the only real moat left." (2025)
 
-In other words: for an HR-tech startup, the product can be copied. But the brand, the community, the trust built through valuable content -- those can't be.
+In other words: for a B2B software startup, the product can be copied. But the brand, the community, the trust built through valuable content -- those can't be.
 
 ---
 

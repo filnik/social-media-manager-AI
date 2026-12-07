@@ -221,44 +221,44 @@ Visual and textual techniques to break monotony and recapture attention:
 
 ## How to Apply to Your Brand
 
-### 1. Create definitive HR content that outperforms competitors
+### 1. Create definitive content that outperforms competitors
 
-**Direct application of the Skyscraper Technique to HR:**
+**Direct application of the Skyscraper Technique** (example: a B2B invoicing SaaS for small businesses):
 
-1. **Research**: Identify the most-linked and most-shared Italian HR content (e.g., onboarding guides, job description templates, hiring guides)
-2. **Gap analysis**: Find where competitors (Factorial, Personio blog, Dipendenti in Cloud) fall short — outdated data, generic advice, no Italian case studies
+1. **Research**: Identify the most-linked and most-shared content in your niche (e.g., invoice templates, guides to e-invoicing rules, late-payment guides)
+2. **Gap analysis**: Find where competitors' blogs fall short: outdated data, generic advice, no local case studies
 3. **10x creation**: Create the definitive version with:
-   - Updated data on the Italian job market
+   - Updated data for your market
    - Downloadable ready-to-use templates
-   - Real case studies from Italian SMEs
+   - Real case studies from your customers
    - Original infographics
    - Integrated explainer videos
-4. **Outreach**: Contact HR bloggers, labor consultants, and industry associations that have linked to similar content
+4. **Outreach**: Contact the bloggers, accountants, and trade associations that have linked to similar content
 
-**Concrete example**: If the best article on "how to write an effective job description" has 1,500 words and 5 generic templates, [your brand] creates "The Definitive Guide to Job Descriptions for Italian SMEs" with 4,000 words, 15 industry-specific templates, ISTAT labor market data, and an integrated AI tool to generate them.
+**Concrete example**: If the best article on "how to write a payment reminder email" has 1,500 words and 5 generic templates, [your brand] creates "The Definitive Guide to Payment Reminders for Small Businesses" with 4,000 words, 15 templates by industry and by days overdue, official data on payment times, and an integrated tool to generate them.
 
-### 2. Skyscraper applied: HR guides that outperform competitors
+### 2. Skyscraper applied: guides that outperform competitors
 
-**Top 5 Power Pages that [your brand] should create:**
+**Top 5 Power Pages, one example per domain:**
 
-| Topic | Target keyword | Differentiating angle |
-|-------|---------------|----------------------|
-| Complete onboarding guide for SMEs | "employee onboarding" | With AI-powered checklist and templates for the first 90 days |
-| How to write job postings that attract talent | "effective job posting" | With real A/B tests and conversion rate data |
-| The real cost of a bad hire | "employee turnover cost" | With an interactive calculator for Italian SMEs |
-| Guide to structured interviews | "job interview questions" | With downloadable scorecards and AI framework |
-| Employer branding for SMEs with no budget | "SME employer branding" | With 20 zero-cost tactics tested on Italian companies |
+| Brand | Topic | Target keyword | Differentiating angle |
+|-------|-------|---------------|----------------------|
+| Dental clinic | Complete guide to dental implants | "dental implant cost" | With a price breakdown by treatment step and a financing calculator |
+| Accounting firm | Guide to the first year of a new business | "how to register a small business" | With a month-by-month deadline calendar to download |
+| Logistics company | How to ship pallets without damage | "pallet shipping" | With photos of real damaged loads and the packing fix for each |
+| AI Social Media Manager | Using Claude Code for content marketing | "Claude Code for marketing" | With the repo's real files and before/after drafts |
+| Local gym | Strength training after 50 | "strength training for beginners over 50" | With a 12-week plan and videos filmed in the gym |
 
 ### 3. Copywriting techniques for LinkedIn hooks
 
 **APP Formula adapted for [your brand] LinkedIn posts:**
 
-**Example post — Agree, Promise, Preview:**
-> **[Agree]** You spend weeks searching for candidates and then the good ones accept another offer.
+**Example post — Agree, Promise, Preview** (manufacturing supplier):
+> **[Agree]** You send a quote, the client goes quiet for two weeks, and then they tell you they ordered from someone else.
 >
-> **[Promise]** There's a specific reason why this happens. And once you understand it, your time-to-fill drops by half.
+> **[Promise]** In our case the reason was how long the quote took to arrive, and once we fixed that, we won back about [N] of every 10 quotes we used to lose.
 >
-> **[Preview]** I'm going to share 3 mistakes that 90% of Italian SMEs make in their hiring process (and how to fix them in 48 hours).
+> **[Preview]** Below are the 3 changes we made to our quoting process, including the one that took a single afternoon.
 
 ### 4. Bucket Brigades and Pattern Interrupt for text posts
 
@@ -280,44 +280,33 @@ Visual and textual techniques to break monotony and recapture attention:
 - Direct question to the reader every 3-4 lines
 - One-word sentence as a paragraph ("Exactly." / "Zero." / "Wrong.")
 
-**Example post with Bucket Brigades:**
-> 67% of Italian SMEs lose the ideal candidate.
->
-> Not because of salary.
-> Not because of location.
->
-> Because of the hiring process.
->
-> Let me explain.
->
-> The average candidate today is in 3 interview processes simultaneously.
-> If your process takes 4 weeks, you've already lost.
->
-> Here's the thing:
->
-> You don't need another recruiter.
-> You need a smarter process.
->
-> The best part?
->
-> AI can reduce your screening time from 2 weeks to 2 hours.
-> Without losing quality. In fact, improving it.
->
-> The real question is:
-> How much is it costing you to keep recruiting like it's 2015?
+Several classic bucket brigades ("Here's the thing", "Result?") now read as AI tells (see `framework/ai-detection-signals.md`, T9 and T11). In the example below a single brigade carries the reader over the turn in the story.
 
-### 5. Power Page for key HR topics
+**Example post with Bucket Brigades** (dental clinic):
+> Last spring [N] of our patients booked a cleaning and didn't show up.
+>
+> Every one of them had received a reminder email two days before. We checked the logs, and most of the emails had been opened.
+>
+> I know what you're thinking.
+>
+> We thought the same thing, that people just forget. So we asked a few of them. Most remembered the appointment and had simply decided it could wait, because the email didn't tell them what a cancellation costs us or that someone else was on the waiting list.
+>
+> In June we changed the reminder to a text message that offers the slot to the next patient if they reply "no". No-shows dropped to [M] that month.
+>
+> We still don't know if the effect will last past the summer. We'll check the numbers again in October.
+
+### 5. Power Page for key topics
 
 **Typical Power Page structure for your brand:**
 
 1. **Magnetic title** with a specific number and clear benefit
-   - E.g.: "SME Recruiting: The Complete 2026 Guide (with 47 Free Templates)"
+   - E.g.: "Small Business Invoicing: The Complete 2026 Guide (with 47 Free Templates)"
 2. **APP intro** (3-5 lines max)
 3. **Clickable Table of Contents**
 4. **Sections with H2/H3** optimized for search intent
 5. **Content Upgrade** integrated mid-article (checklist, template, tool)
-6. **Italian data and statistics** (ISTAT, Unioncamere, observatories)
-7. **Case studies** from Italian SMEs
+6. **Official data and statistics** for your market (national statistics office, chambers of commerce, industry observatories)
+7. **Case studies** from your customers
 8. **"Pro Tip" boxes** with advanced advice
 9. **Final CTA** toward demo/free trial of [your brand]
 10. **Related resources** (internal links to other [your brand] content)
@@ -338,25 +327,25 @@ Visual and textual techniques to break monotony and recapture attention:
 
 ### APP Formula Applied to [your brand] Videos
 
-**Video 1 — "Why SMEs Can't Find Candidates"**
-- **Agree**: "If you run an SME in Italy, you know: finding good people has become a nightmare."
-- **Promise**: "But the problem isn't the job market. It's your search process. And today I'll show you how to change it."
-- **Preview**: "I'll show you 3 Italian companies that halved their hiring times with a completely different approach."
+**Video 1 — "Why Small Retailers Lose Deliveries"** (logistics company)
+- **Agree**: "If you run a shop and ship to customers, you know the feeling of a parcel marked 'delivered' that nobody received."
+- **Promise**: "Most of those cases come from three points in the delivery chain, and you control two of them. Today I'll show you which."
+- **Preview**: "I'll walk you through 3 shops that cut their lost parcels by more than half, with the exact changes they made."
 
-**Video 2 — "AI in Recruiting: Hype or Reality?"**
-- **Agree**: "Everyone's talking about AI in recruiting. But most tools do keyword matching — exactly what we were doing 10 years ago."
-- **Promise**: "But there's a different approach: AI reasoning. And it changes everything."
-- **Preview**: "In this video I'll show you the concrete difference between keyword matching and reasoning, with a live experiment on 100 real resumes."
+**Video 2 — "AI-Written LinkedIn Posts: Can Anyone Tell?"** (AI Social Media Manager)
+- **Agree**: "Everyone's using AI to write LinkedIn posts, and most of them sound the same."
+- **Promise**: "A model that reads your brand files and a list of AI tells before writing gives you a draft you can actually edit."
+- **Preview**: "In this video I'll generate the same post twice, once from a single prompt and once with the framework, and we'll compare them line by line."
 
 ### Recurring Patterns in High-Virality Content
 
 | Pattern | Psychological mechanism | Example for [your brand] |
 |---------|------------------------|--------------------------|
-| Specific number + result | Credibility and curiosity | "How 47 SMEs reduced turnover by 34%" |
-| Counterintuitive | Cognitive surprise | "The more job postings you publish, the fewer qualified candidates you get" |
-| "The truth about..." | Revelation and insider knowledge | "The truth about how SMEs hire in Italy (real data)" |
-| List with odd number | Perception of authentic completeness | "7 mistakes your recruiter makes every day" |
-| Before/After | Tangible transformation | "Before: 45 days to hire. After: 12 days. Here's how." |
+| Specific number + result | Credibility and curiosity | "How 47 agencies cut their overdue invoices by 34%" (invoicing SaaS, with real customer data) |
+| Counterintuitive | Cognitive surprise | "The more classes a gym adds to the schedule, the fewer members show up to each one" |
+| "The truth about..." | Revelation and insider knowledge | "The truth about what a dental implant costs (our real price list)" |
+| List with odd number | Perception of authentic completeness | "7 mistakes small businesses make on their first tax return" (accounting firm) |
+| Before/After | Tangible transformation | "Before: 9 days to send a quote. After: 2 days. The 4 changes we made." (manufacturing supplier) |
 
 ---
 

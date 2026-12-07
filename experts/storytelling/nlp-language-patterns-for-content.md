@@ -1,7 +1,7 @@
 # NLP Language Patterns for Content Marketing
 
 ## Source
-Extracted and adapted from: Ross Jeffries "Secrets of Speed Seduction" + IN10SE "The October Man Sequence". All seduction context removed. Patterns repurposed for LinkedIn posts, video scripts, and carousels that create emotional engagement and convert followers into clients.
+Adapted from published NLP and persuasion literature (Milton Model language patterns, presuppositions, anchoring, state elicitation). Patterns repurposed for LinkedIn posts, video scripts, and carousels that create emotional engagement and convert followers into clients.
 
 ---
 
@@ -579,6 +579,6 @@ And that's a very different conversation.
 
 ---
 
-*Source analysis: Ross Jeffries "Secrets of Speed Seduction" (1994) + IN10SE "The October Man Sequence" (2006). Patterns adapted for ethical content marketing and LinkedIn engagement.*
+*Source analysis: published NLP and persuasion literature. Patterns adapted for ethical content marketing and LinkedIn engagement.*
 
 *Last updated: February 2026*

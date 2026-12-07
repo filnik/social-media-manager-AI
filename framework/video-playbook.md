@@ -37,7 +37,7 @@ Every [your brand] video script includes 5 layers of information:
 ### 1. VISUAL (what you see)
 - Framing: close-up, medium shot, wide shot, detail shot
 - Speaker's facial expressions (crucial for infotainment)
-- Props: physical objects used in the scene (pile of resumes, laptop, phone)
+- Props: physical objects used in the scene (pile of invoices, delivery box, laptop, phone)
 - Overlaid graphics, animations
 - Transitions: hard cut, zoom, swipe
 
@@ -81,27 +81,27 @@ An unexpected visual element that breaks the feed scroll.
 
 **Technique 2: Curiosity-Driven Opening Line**
 The first sentence must create an "open loop" the viewer wants to close.
-- "You'll never guess what our ATS did yesterday"
-- "The best candidate was in the one resume I hadn't read"
-- "I have a confession: I don't read all the resumes"
+- "A customer returned a sofa yesterday, and the reason is on the delivery note we never read" (independent retailer)
+- "The patient who complained the most last year is now the one who sends us the most referrals" (dental clinic)
+- "I asked Claude for a LinkedIn post and it used four em dashes in five lines" (AI Social Media Manager)
 
 **Technique 3: Pre-emptive On-Screen Text**
 Text appears BEFORE the speaker starts talking, building anticipation.
-- "200 resumes. 3 hours. Zero candidates lost."
-- "POV: you're an HR on Monday morning"
-- "Manual screening in 2026?"
+- "140 parcels, one van, and a driver who started at 6 a.m." (logistics company)
+- "POV: it's the last day of the VAT quarter and the client sends a shoebox of receipts" (accounting firm)
+- "Still chasing invoices by phone in 2026?" (B2B invoicing SaaS)
 
 **Technique 4: Direct-to-Camera Question**
 The speaker looks at the camera and asks a question that immediately engages.
-- "How many resumes did you read this week?"
-- "Do you know how many candidates your ATS rejected without you knowing?"
-- "Have you ever wondered why you can't find the right candidates?"
+- "How many unpaid invoices are in your inbox right now?" (B2B invoicing SaaS)
+- "Do you know how many members cancelled last month without anyone at the front desk noticing?" (local gym)
+- "When did you last read the contract you signed with your biggest supplier?" (law office)
 
 **Technique 5: "If..." Scenario**
 Start with an "if" the target audience can't ignore.
-- "If you've also spent 3 weeks on 200 resumes, this video is for you"
-- "If your CEO has ever told you 'how long does it take?', keep watching"
-- "If you think manual screening is the only option... sit down"
+- "If you've ever rewritten an AI draft more than twice, this video is for you" (AI Social Media Manager)
+- "If a client has ever asked you 'where's my order?' three times in one day, keep watching" (manufacturing supplier)
+- "If you think the January rush at the gym is good news, wait until February" (local gym)
 
 ---
 
@@ -129,17 +129,17 @@ CTA (25-30s)        → Soft Call to Action
 3. **"I need to show this to [name]"** → shares for connection
 4. **"I didn't know that"** → saves for later
 
-### Performance Guidelines for Founders
+### Performance Guidelines for Speakers
 
-**Marta (primary video speaker)**:
+**Speaker 1 (primary video speaker)**:
 - Look at the camera as if talking to a colleague, not an audience
 - Natural expressions, not rehearsed
 - Short pauses for emphasis (1-2 seconds of silence = extremely powerful)
 - Ironic smirk > forced laugh
-- Hands visible (natural Italian gesturing)
+- Hands visible (natural gesturing)
 - Minor mistakes are fine: imperfection is authentic
 
-**Michele (secondary speaker, tech focus)**:
+**Speaker 2 (secondary speaker, tech focus)**:
 - Calmer but enthusiastic tone
 - Show the screen when explaining the technology
 - "Watch what happens when..." + real demo
@@ -149,12 +149,12 @@ CTA (25-30s)        → Soft Call to Action
 
 ## The 6 Video Templates
 
-### VS1 — The HR POV (V1)
+### VS1 — The Customer POV (V1)
 
-**Use**: everyday situation from the HR perspective.
-**Pillar**: 3 (HR in the Trenches)
+**Use**: everyday situation from the target persona's perspective (the clinic receptionist, the warehouse manager, the marketer staring at a generic AI draft).
+**Pillar**: everyday situations / humor (MOFU)
 **Duration**: 15-25 seconds
-**Speaker**: Marta
+**Speaker**: {{SPEAKER_1}}
 
 ```
 [0-2s]
@@ -187,9 +187,9 @@ VISUAL: small [your brand] logo at the bottom
 ### VS2 — The Visual Comparison (V2)
 
 **Use**: before vs after, old way vs new way.
-**Pillar**: 2 (Hiring Done Right), 4 ([your brand])
+**Pillar**: how-to / best practices (MOFU), brand in action (e.g., "How It Works" in the AI Social Media Manager demo brand)
 **Duration**: 20-30 seconds
-**Speaker**: Marta or Michele
+**Speaker**: {{SPEAKER_1}} or {{SPEAKER_2}}
 
 ```
 [0-3s]
@@ -199,7 +199,7 @@ ON-SCREEN TEXT (right): "{{AFTER_LABEL}}"
 SFX: VS / transition sound
 
 [3-12s] — "BEFORE" SIDE
-VISUAL: {{SPEAKER}} frustrated, at desk with piles of papers
+VISUAL: {{SPEAKER}} frustrated, at desk with piles of papers (or the domain's equivalent: unsorted parcels, a full appointment book)
 AUDIO: "{{BEFORE_DESCRIPTION}}" (tone: slow, heavy)
 ON-SCREEN TEXT:
   "{{NEGATIVE_METRIC_1}}"
@@ -227,9 +227,9 @@ ON-SCREEN TEXT: "Link in bio" + [your brand] logo
 ### VS3 — The Bombshell Stat (V3)
 
 **Use**: a surprising data point with reaction.
-**Pillar**: 1 (The Future of HR), 2 (Hiring Done Right)
+**Pillar**: trends and data (TOFU), how-to / best practices (MOFU)
 **Duration**: 15-20 seconds
-**Speaker**: Marta or Michele
+**Speaker**: {{SPEAKER_1}} or {{SPEAKER_2}}
 
 ```
 [0-2s]
@@ -249,20 +249,20 @@ ON-SCREEN TEXT: "{{BRIEF_TAKEAWAY}}"
 
 [15-18s]
 AUDIO: "{{CTA_OR_QUESTION}}"
-ON-SCREEN TEXT: "Follow us for more HR data"
+ON-SCREEN TEXT: "Follow us for more {{TOPIC}} data"
 VISUAL: [your brand] logo
 ```
 
 ### VS4 — The Mini-Lesson (V4)
 
 **Use**: 3 quick tips in under 30 seconds.
-**Pillar**: 2 (Hiring Done Right)
+**Pillar**: how-to / best practices (MOFU)
 **Duration**: 20-30 seconds
-**Speaker**: Marta or Michele
+**Speaker**: {{SPEAKER_1}} or {{SPEAKER_2}}
 
 ```
 [0-3s]
-AUDIO: "{{QUICK_HOOK}}" (e.g.: "3 screening mistakes that cost you candidates")
+AUDIO: "{{QUICK_HOOK}}" (e.g.: "3 packing mistakes that get your parcels damaged")
 VISUAL: {{SPEAKER}} holds up 3 fingers / uses prop
 ON-SCREEN TEXT: "{{TITLE}}"
 
@@ -293,9 +293,9 @@ MUSIC: closing beat
 ### VS5 — The Comedy Sketch (V5)
 
 **Use**: acted-out skit with 1-2 characters.
-**Pillar**: 3 (HR in the Trenches)
+**Pillar**: everyday situations / humor (MOFU)
 **Duration**: 25-45 seconds
-**Speaker**: Marta (+ optional second actor for CEO/hiring manager)
+**Speaker**: {{SPEAKER_1}} (+ optional second actor for the boss, client or colleague)
 
 ```
 [0-3s] — INTRO
@@ -332,9 +332,9 @@ MUSIC: trending audio
 ### VS6 — Everyday Situation + Plot Twist (V6)
 
 **Use**: the SIGNATURE [your brand] format. Frustration → escalation → twist.
-**Pillar**: 3 (HR in the Trenches) + 4 ([your brand] in Action)
+**Pillar**: everyday situations / humor (MOFU) + brand in action
 **Duration**: 20-30 seconds
-**Speaker**: Marta
+**Speaker**: {{SPEAKER_1}}
 
 ```
 [0-2s] — HOOK (Pattern Interrupt)

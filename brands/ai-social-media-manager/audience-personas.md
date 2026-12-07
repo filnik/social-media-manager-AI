@@ -35,7 +35,7 @@ The framework targets 3 main personas. They all share one problem: creating qual
 - The fact that it's open-source
 - The idea of "knowledge engineering" applied to content
 - The ability to customize and extend
-- Specific numbers (60 experts, 14 templates — not "lots of resources")
+- Specific numbers (60 experts, 17 templates, not "lots of resources")
 
 ### How to Reach Them
 - **GitHub**: Clear README, well-documented structure
@@ -92,7 +92,7 @@ The framework targets 3 main personas. They all share one problem: creating qual
 
 ### Frustrations
 1. **"I'm not a content creator"** — Their job is the product, not marketing
-2. **"Hiring a SMM costs too much"** — A freelancer costs $1,000-3,000/month. An agency, double that
+2. **"Hiring a SMM costs too much"** — A freelancer costs [TO CONFIRM: monthly cost range with a source]. An agency, more
 3. **"AI content doesn't represent me"** — Every generated post "sounds like ChatGPT", not like them
 4. **"I don't know where to start"** — Knows LinkedIn works for B2B but doesn't have a strategy
 

@@ -94,7 +94,7 @@ Radical specificity. Define your audience by shared values, not demographics. Th
 - Offer something of free value in exchange for contact information (lead magnet)
 - The prospect's "payment" is their attention and their data
 - It must be real value, not a trick: discounts, exclusive content, useful tools, early access
-- *Example*: A free tool that estimates the hidden cost of a common problem for your target — for instance, Notion could offer a calculator "How much time do you lose in useless meetings?", or an HR SaaS could create "How much does a bad hire really cost you?"
+- *Example*: A free tool that estimates the hidden cost of a common problem for your target — for instance, Notion could offer a calculator "How much time do you lose in useless meetings?", or a logistics company could create "How much do failed deliveries really cost your shop?"
 
 **Stage 2: Build Trust Through Education**
 - Send a series of messages that educate the prospect on how [your brand] will improve their life
@@ -132,7 +132,7 @@ Radical specificity. Define your audience by shared values, not demographics. Th
 
 **Step 2: Identify by Values, Not Demographics**
 - Not "companies with 10-50 employees in Lombardy" (too generic)
-- But "frustrated Italian entrepreneurs who know that recruiting is broken but don't have the time/budget for a full-time internal HR"
+- But "frustrated small business owners who know their bookkeeping is a mess but don't have the time/budget for a full-time in-house accountant"
 - Your audience shares a worldview, not a zip code
 - *Example*: The shared worldview of Notion users: "Work tools should adapt to you, not the other way around." For [your brand], identify the worldview that unites your ideal customers
 
@@ -375,7 +375,7 @@ Seth Godin has published a post every day for over 20 years. He has never missed
    E.g.: "Just Looking", "Predictions", "The Other Kind of Risk"
 
 2. OPENING: 1-2 sentences that answer the title or launch the provocation
-   E.g.: "The problem isn't that you don't have enough candidates..."
+   E.g.: "Your customers already know where to find a cheaper price..."
 
 3. BODY: Perspective shift in 3-5 sentences
    - Present the common view
@@ -383,7 +383,7 @@ Seth Godin has published a post every day for over 20 years. He has never missed
    - Offer the new perspective
 
 4. CLOSING: 1 memorable sentence (no CTA, no "follow me")
-   E.g.: "The best recruiting doesn't find the right people. It stops discarding the wrong ones."
+   E.g.: "The supplier who picks up the phone on Friday afternoon gets Monday's order."
 ```
 
 **Template for LinkedIn Posts (applicable to any B2B/SaaS brand):**
@@ -402,19 +402,16 @@ Seth Godin has published a post every day for over 20 years. He has never missed
 
 Concrete example:
 
-> **The candidate you would never have hired**
+> **The Saturday shift**
 >
-> Last year, a small business in Bologna was looking for a senior developer.
-> The ATS discarded 147 out of 200 resumes. Among those discarded was Marco.
+> Last year, a small hardware store in [town] tried to find out why its regulars were coming less often.
+> [N] of them filled in a paper survey left at the till, and most wrote the same thing: on Saturdays there was nobody on the floor to ask.
 >
-> Marco hadn't written "agile" on his resume. He didn't have "5 years of React experience"
-> (he had four and a half). His resume was "wrong" for the keywords.
+> The owner had cut one Saturday shift to save money. That was the shift when the regulars came in
+> with their weekend projects and their questions about the right screw or the right glue.
 >
-> Today Marco is their best developer. They found him because they stopped
-> using keywords and started using reasoning.
->
-> The question isn't: "How many candidates are you finding?"
-> The question is: "How many Marcos are you discarding?"
+> The shift came back in [month]. Saturday takings are up [N]% since then, and the owner now
+> keeps a tally of questions answered next to the till receipts.
 
 ---
 

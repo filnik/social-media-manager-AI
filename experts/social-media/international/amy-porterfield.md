@@ -69,7 +69,7 @@ Don't sacrifice your life for the business. Design the business around the life 
 **Step 1: Create an Irresistible Lead Magnet (Signature Freebie)**
 
 The lead magnet is the reason someone gives you their email. It must be:
-- **Specific**: Solves ONE concrete problem (not "marketing guide" but "3 job description templates that attract talent")
+- **Specific**: Solves ONE concrete problem (not "marketing guide" but "3 email templates that get overdue invoices paid")
 - **Immediate**: Value that can be used right away, not a 10-hour course
 - **Aligned with the future offer**: The lead magnet must set the stage for the paid product
 
@@ -83,7 +83,7 @@ The lead magnet is the reason someone gives you their email. It must be:
 
 **Porterfield's key question**: "What does my audience need to understand/know in order to then want/need my paid product?"
 
-> **Application for [your brand]**: Lead magnet: "Calculator: How Much Does a Bad Hire Really Cost You?" (interactive quiz that estimates the hidden cost). Aligned with the product: those who discover they're losing thousands of euros on bad hires are ready for the solution ([your brand]).
+> **Application for [your brand]**: Lead magnet for a dental clinic: "Calculator: How Much Do No-Shows Really Cost Your Practice?" (interactive quiz that estimates the hidden cost). Aligned with the product (a booking and reminder service): those who discover they're losing thousands of euros in empty chair time are ready for the solution ([your brand]).
 
 **Step 2: Create an Opt-in Page That Converts**
 
@@ -124,7 +124,7 @@ The webinar (or masterclass) is Porterfield's preferred conversion tool.
 
 **The golden rule**: The webinar must deliver so much value that the participant almost feels indebted. Only after giving can you ask.
 
-> **Application for [your brand]**: Free webinar "The 3 Mistakes SMBs Make in Recruiting (and How AI Solves Them)" -- 30 min of pure recruiting value, then a natural transition to a demo of [your brand].
+> **Application for [your brand]**: Free webinar for a logistics company: "The 3 Shipping Mistakes That Cost Small Retailers Their December" -- 30 min of pure shipping value, then a natural transition to a demo of [your brand].
 
 ---
 
@@ -192,7 +192,7 @@ High-value free content
 Porterfield has built a list of 400,000+ subscribers. For [your brand] too, the email list should be the top priority:
 
 **Practical plan:**
-- **Month 1**: Create 2-3 lead magnets (cost calculator, AI recruiting guide, job description template)
+- **Month 1**: Create 2-3 lead magnets (for an accounting firm: a tax deadline calendar, a cash flow template, a "first year in business" checklist)
 - **Months 1-3**: Every LinkedIn post has a CTA to the lead magnet
 - **Month 3**: Automated welcome email sequence (5 emails)
 - **Month 3+**: Weekly newsletter with value + updates
@@ -201,15 +201,15 @@ Porterfield has built a list of 400,000+ subscribers. For [your brand] too, the 
 
 ### 2. "10% ahead" applied to [your brand]
 
-Marta and Michele don't need to be the world's top AI experts. They need to be 10% ahead of the average SMB HR manager in understanding how AI changes recruiting. That's enough to create enormous value.
+The founders don't need to be the world's top experts. For the AI Social Media Manager demo brand, they need to be 10% ahead of the average content marketer in understanding how to make Claude Code write in a brand's voice. A gym owner needs to be 10% ahead of members on training and nutrition. That's enough to create enormous value.
 
 ### 3. The webinar as a conversion machine
 
-For a B2B product like [your brand], the webinar (or masterclass) is the ideal conversion vehicle:
-- **Value webinar**: "The 3 Fatal Mistakes in SMB Recruiting" (30 min of genuine insights)
-- **Natural transition**: "These mistakes are solved with reasoning AI. Let me show you how"
+For a B2B product like [your brand], the webinar (or masterclass) is the ideal conversion vehicle. Example: a B2B invoicing SaaS:
+- **Value webinar**: "The 3 Fatal Mistakes in Small Business Invoicing" (30 min of genuine insights)
+- **Natural transition**: "Two of these mistakes come down to timing, which software can handle for you. Let me show you how"
 - **Live demo**: 10 min demo of [your brand] on a real case
-- **CTA**: "Try it free on your next open position"
+- **CTA**: "Try it free on your next invoice"
 
 ### 4. "Launch, learn, repeat" for social content
 
@@ -226,22 +226,22 @@ The first video will get 50 views. The tenth will get 500. The fiftieth will get
 **1. The vulnerable personal story**
 - Porterfield often opens with a personal failure ("my first course made $267")
 - Vulnerability creates immediate connection and lowers defenses
-- Application for [your brand]: "The first time we tested our AI, it failed spectacularly. Here's what we learned."
+- Application for [your brand]: "The first route plan we built for a client sent two vans to the same street at the same hour. It cost us the contract and taught us to test every plan on a real day first." (logistics company)
 
 **2. The "Imagine if..."**
-- "Imagine waking up on Monday and finding the perfect candidate shortlist already in your inbox"
+- "Imagine opening your laptop on Monday and finding this week's LinkedIn drafts already written in your brand's voice" (AI Social Media Manager)
 - Paints a desirable future that creates desire
-- Application for [your brand]: "Imagine never having to read 200 CVs again to find 3 decent candidates"
+- Application for [your brand]: "Imagine a January where every new member is still coming in March" (local gym)
 
 **3. The numbered list with a promise**
 - "3 steps to...", "5 mistakes that...", "7 ways to..."
 - Numbers create expectation and predictable structure
-- Application for [your brand]: "The 5 Signs Your Recruiting Process Needs an AI Upgrade"
+- Application for [your brand]: "The 5 Signs Your Practice Needs a Second Hygienist" (dental clinic)
 
 **4. The "Are you...?" question**
-- "Are you an HR manager who spends more time screening CVs than conducting interviews?"
+- "Are you a business owner who spends more time chasing invoices than doing the work you bill for?" (B2B invoicing SaaS)
 - Those who relate can't stop reading/watching
-- Application for [your brand]: "Are you the kind of HR professional who reads every CV from top to bottom? Or are you ready to evolve?"
+- Application for [your brand]: "Are you the kind of shop owner who still packs every online order by hand after closing time?" (independent retailer)
 
 ### Recurring Patterns
 1. **Vulnerability -> Lesson -> Framework -> CTA**: Share a failure, extract the lesson, present the system, invite action
@@ -271,8 +271,8 @@ The first video will get 50 views. The tenth will get 500. The fiftieth will get
 > **"Content is the bridge between stranger and subscriber."**
 
 ### Quotable Concepts for [your brand]
-- "Your email list of HR managers is worth more than 100K Instagram followers. Every subscriber is a potential client who has given you PERMISSION to talk to them."
-- "You don't need to be an AI expert to understand [your brand]. You just need to be tired of reading CVs by hand."
+- "An email list of 800 local business owners is worth more than 100K Instagram followers to an accounting firm. Every subscriber is a potential client who has given you PERMISSION to talk to them."
+- "You don't need to be a developer to use [your brand]. You just need to be tired of rewriting AI drafts by hand." (AI Social Media Manager)
 - "The first post will get 50 views. The fiftieth will get 5,000. Don't chase perfection -- chase consistency."
 
 ---

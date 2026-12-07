@@ -96,9 +96,9 @@ Social platform algorithms are engineered to favor content that captures and hol
 **Step 5: Test, refine, repeat** — Publish, measure performance (retention in the first 3 seconds, engagement rate, shares), iterate. Every test is a data point.
 
 > **Application for [your brand]**: For every video or post, generate at least 10-15 alternative hooks before choosing one. Examples:
-> - "Your ATS just discarded the perfect candidate" (perspective shift + pain point)
-> - "200 resumes. 1 HR manager. 0 time. Do the math." (minimal words + curiosity)
-> - "I asked AI to read 500 resumes. What it found at number 347 shocked me." (curiosity + originality)
+> - "Your cheapest courier is costing you the most customers" (logistics company: perspective shift + pain point)
+> - "One bookkeeper, 40 invoices to file by Friday" (accounting firm: minimal words + curiosity)
+> - "I checked 300 of our gym's cancelled memberships. Number 212 explained the other 211." (local gym: curiosity + originality)
 
 ---
 
@@ -133,7 +133,7 @@ The operational framework from Hook Point for creating viral content systematica
 - Apply the lessons to the next video
 - The cycle is infinite: every video is an experiment that feeds the next one
 
-> **Application for [your brand]**: Identify 3-5 formats that work in the Italian B2B/HR sector (e.g., "POV: you're an HR and...," "3 mistakes SMEs make in recruiting," "before vs after AI") and produce content exclusively in those formats for 30 days. Analyze the results, keep the formats that perform, eliminate those that don't.
+> **Application for [your brand]**: Identify 3-5 formats that work in your sector. For a dental clinic, e.g., "POV: you're a dental hygienist and...," "3 mistakes people make when brushing," "before vs after whitening" and produce content exclusively in those formats for 30 days. Analyze the results, keep the formats that perform, eliminate those that don't.
 
 ---
 
@@ -148,9 +148,9 @@ A simple formula for creating hooks that immediately connect the viewer's proble
 - "If you waste time in useless meetings, here's how to cut them in half in a week"
 
 **Application for [your brand]:**
-- "If you spend more time reading resumes than conducting interviews, there's a problem"
-- "If your ATS discards candidates for a missing keyword, you're losing talent"
-- "If every hire costs you 3 months and endless anxiety, here's what smart SMEs are doing"
+- "If you spend more time chasing unpaid invoices than selling, there's a problem" (B2B invoicing SaaS)
+- "If your posts sound like every other AI post in the feed, give the model your brand files before the prompt" (AI Social Media Manager)
+- "If your contracts get signed and then renegotiated every six months, read this before the next one" (law office)
 
 ---
 
@@ -161,12 +161,12 @@ A simple formula for creating hooks that immediately connect the viewer's proble
 **C — Call**: Highlight the discovery/insight that pulled you out of the fog
 **S — Send**: Send the reader to take action (clear CTA)
 
-**Example for your brand (LinkedIn post):**
+**Example for your brand (LinkedIn post, manufacturing supplier):**
 
-**A**: "Have you ever lost a perfect candidate because your hiring process was too slow?"
-**R**: "We've been there. We knew the talent was out there, but between screening, scheduling, and evaluations, the candidate had already accepted elsewhere."
-**C**: "Then we realized the problem wasn't finding candidates — it was stopping the loss. We needed an AI that reasoned like a senior recruiter, not one that searched for keywords."
-**S**: "If you want to see how it works on one of your real positions, the link is in the first comment."
+**A**: "Have you ever lost an order because your quote arrived two days after the competitor's?"
+**R**: "We've been there. The drawings came in on Monday, the quote went out on Thursday, and by then the buyer had already signed with someone else."
+**C**: "When we looked at those three days, most of the time went into waiting for one person to check the material prices. We gave the sales team a price table they can update themselves, and quotes now leave in [N] hours."
+**S**: "If you want the template of that price table, the link is in the first comment."
 
 ---
 
@@ -186,11 +186,11 @@ Kane uses the PCM (developed by NASA) to create content that resonates with all 
 **Key principle**: The best storytellers use all 6 vocabularies to hook 100% of the audience. A single piece of content can contain elements for multiple types.
 
 > **Application for [your brand]**: In LinkedIn posts, strategically alternate:
-> - **Thinker hook**: "73% of SMEs lose candidates in the first 7 days. Here's the data."
-> - **Persister hook**: "It's not right that an HR manager does data entry instead of strategy."
-> - **Harmonizer hook**: "I know what it's like. You're overwhelmed, the CEO wants results yesterday, and candidates disappear."
-> - **Rebel hook**: "Everyone uses keyword-based ATS. Everyone loses candidates. Coincidence?"
-> - **Promoter hook**: "3 actions you can take TODAY to halve your screening time."
+> - **Thinker hook** (logistics): "[N]% of our late deliveries last quarter started with a wrong address in the order form. Here's the data."
+> - **Persister hook** (accounting firm): "A business owner shouldn't find out about a tax penalty from the bank statement."
+> - **Harmonizer hook** (dental clinic): "I know what it's like. You booked the appointment in January, moved it twice, and now the tooth hurts."
+> - **Rebel hook** (independent retailer): "Every shop on this street runs a 'Black Friday' sale. We close that Friday and give the staff the day off."
+> - **Promoter hook** (software team): "3 things you can change TODAY to make your code reviews take half the time."
 
 ---
 
@@ -211,9 +211,9 @@ This process eliminates creative bias ("MY favorite hook") and lets the data spe
 
 ## How to Apply to Your Brand
 
-### 1. The 3-second rule applied to HR-tech
+### 1. The 3-second rule applied to B2B
 
-For [your brand], the first 3 seconds are everything. But in the Italian B2B context, the 3 seconds work differently:
+For [your brand], the first 3 seconds are everything. But in a B2B context, the 3 seconds work differently:
 
 **On LinkedIn (vertical scroll, desktop/mobile)**:
 - The 3 seconds correspond to the **first 2 lines** of the post (before the "...see more")
@@ -225,27 +225,27 @@ For [your brand], the first 3 seconds are everything. But in the Italian B2B con
 - You need: visual pattern interrupt + on-screen text + strong opening line
 - If retention drops after 3 seconds, the video is dead
 
-### 2. Repeatable formats for Italian HR-tech
+### 2. Repeatable formats, with examples from different businesses
 
-Following the "formats over one-offs" principle, here are validated formats for your brand:
+Following the "formats over one-offs" principle, here are formats to test for your brand:
 
-**Format 1: "POV: you're an HR and..."**
+**Format 1: "POV: you're a [role] and..."** (e.g., "POV: you're the warehouse manager and the truck arrives two hours early")
 - Recognizable situational setup --> comedic escalation --> twist/solution
 - Ideal length: 15-30 seconds
 - Works because: immediate identification + humor
 
-**Format 2: "3 things your ATS doesn't tell you"**
+**Format 2: "3 things your [tool/supplier] doesn't tell you"** (e.g., an accounting firm: "3 things your invoicing app doesn't tell you")
 - Numbered list with progressive reveal --> each point more shocking than the last
 - Ideal length: 30-45 seconds
 - Works because: curiosity + predictable structure + informational value
 
-**Format 3: "Before vs After"**
-- Split screen or timeline: boring manual process --> smooth AI process
+**Format 3: "Before vs After"** (e.g., a local gym: a member's first week vs month six)
+- Split screen or timeline: the old way --> the new way
 - Ideal length: 15-20 seconds
 - Works because: visual contrast + aspiration
 
-**Format 4: "The candidate you lost"**
-- Storytelling: tell the story of an unjustly discarded candidate --> reveal why --> lesson
+**Format 4: "The customer you lost"** (e.g., an independent retailer: the regular who stopped coming)
+- Storytelling: tell the story of a customer who left --> reveal why --> lesson
 - Ideal length: 30-60 seconds
 - Works because: narrative + empathy + insight
 
@@ -262,9 +262,10 @@ For a startup like [your brand], 50 hooks per piece of content isn't realistic. 
 ### 4. PCM for segmenting [your brand] content
 
 Not all posts need to speak to everyone. Plan the editorial calendar with PCM:
-- **Monday**: Data/logic post (Thinker) — "The average cost of a bad hire: the numbers"
-- **Wednesday**: Empathy/storytelling post (Harmonizer) — "That time I received 300 resumes and zero right candidates"
-- **Friday**: Irony/provocation post (Rebel) — "If your hiring process lasts longer than an elephant's pregnancy, you have a problem"
+Example for a law office:
+- **Monday**: Data/logic post (Thinker) — "What a missed contract deadline cost our clients last year: the numbers"
+- **Wednesday**: Empathy/storytelling post (Harmonizer) — "The client who signed a lease without reading page 14"
+- **Friday**: Irony/provocation post (Rebel) — "If your supplier contract is longer than the novel on your nightstand, nobody has read it"
 
 ---
 
@@ -276,29 +277,29 @@ Not all posts need to speak to everyone. Plan the editorial calendar with PCM:
 - Unexpected movement in the first frames (rushing into frame, falling object, exaggerated expression)
 - Color change or strong contrast
 - Large, bold text overlaid on the first frames
-- Application for [your brand]: Start a Reel with a pile of resumes falling off the desk, or an HR manager with their head in their hands
+- Application for [your brand]: Start a Reel with a pile of unpaid invoices falling off the desk (accounting firm), or a stack of boxes tipping over in the warehouse (logistics)
 
 **2. The "Yes" Question**
 - Open with a question the target can only answer "yes" to
-- "Have you ever received over 100 resumes for a single position?"
-- "Has it ever happened that you lost a candidate because you responded too late?"
+- "Have you ever paid for a gym membership you didn't use for three months?"
+- "Has it ever happened that you lost a client because you answered their email too late?"
 - The mental "yes" creates immediate engagement and commitment to continue
 
 **3. The Shock Data**
 - A number or statistic that violates expectations
-- "73% of candidates are discarded before a human sees them"
-- "A bad hire costs on average 30-50% of the annual salary"
+- "[N]% of our new patients last year had skipped a check-up for more than two years" (dental clinic, from your own records)
+- "A pallet that arrives one day late costs our customer [N] euros in idle line time" (manufacturing supplier, illustrative)
 - Specific numbers (73%, not "most") create instant credibility
 
 **4. The Immediate Cliffhanger**
 - Open with a story fragment that REQUIRES completion
-- "I had AI analyze 500 resumes. The result at number 347 left me speechless."
+- "We fed Claude Code 60 expert profiles and asked for one LinkedIn post. The fourth draft is the one we published." (AI Social Media Manager)
 - The brain can't resist an open loop — it has to find out how it ends
 
 **5. The Counterintuitive Provocation**
 - State the opposite of what everyone thinks
-- "Stop reading resumes" (said by a recruiting company)
-- "The perfect candidate doesn't exist. And that's good news."
+- "Don't buy a new bike this spring" (said by a bike shop)
+- "The perfect supplier doesn't exist. Plan for the late delivery."
 - Cognitive dissonance stops the scroll
 
 ### Recurring patterns in Kane's viral content
@@ -312,7 +313,7 @@ Not all posts need to speak to everyone. Plan the editorial calendar with PCM:
 **Pattern 2: The "Wait, What?"**
 - Say something so unexpected the viewer has to stop and process it
 - Works because it creates an irresistible "information gap"
-- Example for [your brand]: "Our AI failed our own CEO's resume. Here's why that's good news."
+- Example for [your brand] (B2B invoicing SaaS): "Our own invoicing software sent our biggest customer a payment reminder for an invoice they had already paid. We kept the bug report on the office wall."
 
 **Pattern 3: The Numbered Series**
 - "3 reasons why...," "5 mistakes that...," "7 signs that..."
@@ -322,7 +323,7 @@ Not all posts need to speak to everyone. Plan the editorial calendar with PCM:
 **Pattern 4: "Reaction" Format**
 - React to something (a trend, a data point, a comment) in real time
 - Low production, high authenticity
-- Perfect for current HR topics (new laws, market trends, national statistics)
+- Perfect for current topics in your sector (new laws, market trends, national statistics)
 
 ### Maximum success short video structure
 
@@ -372,9 +373,9 @@ Not all posts need to speak to everyone. Plan the editorial calendar with PCM:
 > **"Instead of jumping to the first idea, create 50 hooks — then rank them. The best hook is never the first one you think of."**
 
 ### Quotable concepts for your brand
-- Adaptation: "We live in a 3-second world. Your ATS still lives in a 3-week world."
-- Adaptation: "60 billion messages a day. If your job posting looks like everyone else's, the perfect candidate will scroll right past."
-- Adaptation: "Treat every candidate like they're your only candidate. AI does that. Your ATS doesn't."
+- Adaptation (logistics): "Your customer lives in a 3-second world. Your delivery updates arrive once a day."
+- Adaptation (independent retailer): "60 billion messages a day. If your shop's post looks like a catalog page, your regulars will scroll right past."
+- Adaptation (dental clinic): "Treat every patient like they're your only patient, starting with the reminder message."
 
 ---
 

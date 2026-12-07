@@ -70,7 +70,7 @@ Use `WebSearch` to find news from the last 7 days on:
 
 **3b-trending) Ongoing social trends**
 Use `WebSearch` to find:
-- Trending LinkedIn hashtags in the niche
+- Trending LinkedIn topics and debates in the niche (not hashtags: they don't affect distribution in 2026)
 - Viral TikTok/Reels topics in the sector
 - Viral discussions on Twitter/X about the niche
 - Viral memes or formats adaptable to the brand's sector
@@ -86,7 +86,7 @@ Discard trends with high reputational risk or low relevance.
 
 ### Step 3d — Detect Language
 Determine the language for the output:
-1. Read the `Language:` field from the brand's `brand-voice.md`
+1. Read the language from the brand's `brand-voice.md` (a `Language:` field or a `Language` heading)
 2. If specified, use that language without asking
 3. If not specified, detect the language of the conversation
 4. Present ideas and hooks in the detected/specified language
@@ -124,6 +124,7 @@ Present up to 10 ideas, ordered by priority (urgency for trending, viral potenti
 **Concept**: [description in 2-3 lines]
 **Suggested hook**: "[opening line]"
 **Why it works**: [1-2 lines]
+**Real detail needed**: [the author/brand-only detail the post will rest on, or "missing: [question to ask]"]
 **Inspiration source**: [what inspired the idea]
 **Pillar**: [N] | **Framework**: [LN/VN] | **Persona**: [name] | **Format**: [type]
 **Brand level**: [0-4]
@@ -157,8 +158,9 @@ After presentation, offer:
 - `/content-ideas --trending "EU directive"` — trends on a specific topic
 
 ## Important Notes
-- Online searches don't always produce relevant results: in that case, generate ideas based on sector knowledge and the brand's frameworks
+- Online searches don't always produce relevant results: in that case, generate ideas from the brand's files, content library and frameworks, without uncited statistics
 - Prioritize ideas that fit the brand's tone (as defined in the tone guide)
 - For trending ideas, timeliness is key: a good idea published now beats a perfect idea published late
 - Never suggest content that could be perceived as insensitive or opportunistic
-- **AI detection**: all suggested hooks and concept descriptions must avoid AI red-flag words and patterns from `framework/ai-detection-signals.md`. Hooks should sound like something a human would actually say, not like AI-generated marketing copy
+- **AI detection**: suggested hooks and concept descriptions must pass items 3, 5, 6, 7 of the Pre-publish AI check in `framework/ai-detection-signals.md` (section 7): no negation pivots, no signposting or suspense openers ("Il risultato?", "Ecco perché"), no red-flag vocabulary, no arrows/emoji/em dashes. Hooks should sound like something the speaker would actually say
+- **Substance**: for each idea, name the author/brand-only detail (substance test S1, section 2 of the same file) the post will need, e.g. "needs: the real before/after numbers from [project]". If the brand files don't contain it, write "missing: [what to ask]". Ideas that can't get a real detail are weaker on LinkedIn in 2026, which filters "polished but empty" posts

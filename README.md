@@ -2,7 +2,7 @@
 
 Open-source framework to generate social content with [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
 
-60 expert profiles | 14 templates | 5 automated skills | Multi-brand
+60 expert profiles | 17 templates | 6 automated skills | Multi-brand
 
 ---
 
@@ -14,9 +14,10 @@ Turns Claude Code into a social media manager that knows the strategies of the b
 - **`/video-script [topic]`** — Create a complete video script (Reels, TikTok, YouTube)
 - **`/carousel [topic]`** — Generate a LinkedIn carousel (PDF document post) with structured slides
 - **`/content-ideas [topic]`** — Find content ideas by analyzing the market (with `--trending` flag)
+- **`/viral-remix [topic]`** — Find viral posts from other markets or niches and rebuild the idea for your brand (`--market US|FR|ES|...`, `--count N`)
 - **`/create-brand [name]`** — Set up a new brand from scratch: from a repo, slides, documents, or with a guided interview
 
-Every piece of content is personalized to YOUR brand's voice, not generic.
+Every piece of content is written from your brand's files: voice, tone guide and audience personas.
 
 ---
 
@@ -24,7 +25,7 @@ Every piece of content is personalized to YOUR brand's voice, not generic.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/AlessandroFilworworworino/ai-social-media-manager.git
+git clone <your-fork-url>
 cd ai-social-media-manager
 
 # 2. Open with Claude Code
@@ -42,7 +43,7 @@ The `/create-brand` command works in 3 modes:
 - **Guided interview**: it asks you about tone, personas, pillars step by step
 - **Hybrid**: extracts what it can from materials and only asks for missing info
 
-Competitors are researched automatically by the AI — you don't need to know them.
+Competitors are researched automatically, so you don't need a list to start.
 
 ---
 
@@ -55,13 +56,13 @@ The system:
 1. Loads your brand voice (tone, style, personality)
 2. Reads your audience personas (who you're talking to)
 3. Consults 60 expert profiles for strategies and frameworks
-4. Selects the best-fitting template from 14 available
+4. Selects the best-fitting template from the 17 available
 5. Searches online for fresh data and trends
 6. Generates the post with optimized hook, structure, and CTA
 7. Saves the content to the brand's content library
 ```
 
-The difference from a single prompt: the system **knows** your brand, your target, and the strategies that work. It doesn't generate generic content — it generates content that's **yours**.
+The difference from a single prompt: the system **knows** your brand, your target, and the strategies that work. It writes from your brand files and your own facts, and asks when a fact is missing.
 
 ---
 
@@ -70,7 +71,8 @@ The difference from a single prompt: the system **knows** your brand, your targe
 ```
 framework/                         # Generic — reusable for all brands
   content-frameworks.md            # Templates L1-L8 (LinkedIn) + V1-V6 (Video) + S1-S3
-  linkedin-playbook.md             # LinkedIn rules (algorithm, timing, hashtags)
+  linkedin-playbook.md             # LinkedIn rules (2026 algorithm facts, length, CTA, templates, checklist)
+  ai-detection-signals.md          # How not to sound AI-written (EN + IT): substance test, tells, humanization pass
   video-playbook.md                # Video specs (hooks, retention, formats)
 
 experts/                           # 60 expert profiles with frameworks and techniques
@@ -91,11 +93,12 @@ brands/                            # One brand per directory
     framework-examples.md          # Generated content examples
     content-library/               # Content archive
 
-.claude/skills/                    # The 5 automated skills
+.claude/skills/                    # The 6 automated skills
   linkedin-post/SKILL.md
   video-script/SKILL.md
   carousel/SKILL.md
   content-ideas/SKILL.md
+  viral-remix/SKILL.md
   create-brand/SKILL.md
 ```
 
@@ -103,7 +106,7 @@ brands/                            # One brand per directory
 
 ## The 60 experts
 
-Each profile contains: bio, philosophy, detailed frameworks, hook techniques, quotes, resources. These aren't summaries — they're in-depth guides with actionable examples.
+Each profile contains: bio, philosophy, detailed frameworks, hook techniques, quotes, resources. Each is an in-depth guide with actionable examples.
 
 ### LinkedIn Strategy (6)
 | Expert | Specialty |
@@ -187,36 +190,38 @@ Each profile contains: bio, philosophy, detailed frameworks, hook techniques, qu
 
 ---
 
-## The 14 templates
+## The 17 templates
 
 ### LinkedIn (L1-L8)
 | Template | Type | When to use |
 |----------|------|-------------|
-| L1 | The Surprising Data | You have a statistic that challenges expectations |
-| L2 | The Client Story | A concrete result story |
-| L3 | The Educational Post | List of tips, mistakes, lessons |
-| L4 | The Contrarian | An opinion that goes against consensus |
-| L5 | The Professional Meme | Relatable situation + humor |
-| L6 | The Founder Post | Personal story + project |
-| L7 | The Before/After | Measurable transformation |
-| L8 | The Provocative Question | A question that sparks discussion |
+| L1 | The Surprising Data Point | You have a statistic, ideally your own, that challenges expectations |
+| L2 | The Before vs After | A transformation: a product result or a process change |
+| L3 | The Practical List (How-To) | Something the reader can apply right away |
+| L4 | The Uncomfortable Question | A habit your audience rarely questions |
+| L5 | The Narrative Case Study | A real case (client or situation) told as a story |
+| L6 | Personal Storytelling (Founders) | A founder's experience, lesson or startup moment |
+| L7 | The Contrarian Take | An opinion against industry consensus that you can back up |
+| L8 | The Shared Frustration | A daily frustration your audience recognizes (infotainment) |
 
 ### Video (V1-V6)
 | Template | Type | When to use |
 |----------|------|-------------|
-| V1 | POV Situational | "POV: you're a [role] and..." |
-| V2 | Data + Sketch | Real data + mini-sketch |
-| V3 | Quick Tutorial | How-to in 30-60 seconds |
-| V4 | Role Conflict | Dialogue between two professional figures |
-| V5 | The Reaction | Reaction to a trend/news |
-| V6 | Behind the Scenes | Authentic behind the scenes |
+| V1 | The Professional's POV | "POV: you're a [role] and..." Reel/TikTok |
+| V2 | The Comparison (Split Screen) | The old way next to the new way |
+| V3 | The Data with Reaction | A surprising data point in a short video |
+| V4 | The Mini-Lesson (Quick How-To) | Something practical in under 30 seconds |
+| V5 | The Comedy Sketch (Daily Situation) | An acted-out scene that informs and makes people laugh |
+| V6 | The Daily Situation + Plot Twist | Frustrating setup, escalation, twist with an implicit solution (infotainment) |
 
 ### Strategic (S1-S3)
 | Template | Type | When to use |
 |----------|------|-------------|
-| S1 | Content Pyramid | From 1 long-form piece to 10+ micro-content |
-| S2 | Jab Jab Hook | Plan the value/sales mix |
-| S3 | Calendar Builder | Generate an editorial calendar |
+| S1 | The TOFU-MOFU-BOFU Weekly Framework | Balance the funnel mix over a cycle of posts |
+| S2 | The Content Distribution Framework | Turn 1 pillar piece into many micro-contents |
+| S3 | The Zero-Click Framework | Deliver the full value on the platform, without teasers |
+
+Names and full templates are in `framework/content-frameworks.md`.
 
 ---
 

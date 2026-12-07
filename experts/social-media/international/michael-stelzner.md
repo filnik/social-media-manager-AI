@@ -151,43 +151,45 @@ In a world flooded by AI-generated content, Stelzner bets big on authenticity. C
 ## How to Apply to Your Brand
 
 ### 1. The Elevation Principle applied to your brand
-[Your brand] should follow the formula: content of enormous value for HR professionals and recruiters at Italian SMEs, without ever selling directly. The product emerges as a natural consequence of the trust built. Every post, every video must solve a real HR problem — not promote [your brand]. When the HR professional thinks "who created this incredibly useful content?", [your brand] has already won.
+[Your brand] should follow the formula: content of enormous value for its audience, without ever selling directly. For an accounting firm, that means content for freelancers and small business owners about deadlines, deductions and cash flow. The product emerges as a natural consequence of the trust built. Every post, every video must solve a real problem of the reader — not promote [your brand]. When the freelancer thinks "who created this incredibly useful content?", [your brand] has already won.
 
 ### 2. Two Fuels Strategy for your brand
 
+Example for a logistics company serving small e-commerce shops:
+
 **Primary Fuel** (daily/weekly):
-- Infotainment LinkedIn posts about the daily frustrations of HR
-- Reels/TikTok videos about recognizable situations
-- Practical tips for improving the hiring process
-- HR and AI trends in recruiting
+- Infotainment LinkedIn posts about the daily frustrations of shipping
+- Reels/TikTok videos about recognizable situations (the parcel that went to the neighbor, the box three times bigger than the product)
+- Practical tips for packing, labeling and returns
+- Trends in delivery times and carrier pricing
 
 **Nuclear Fuel** (quarterly):
-- **"State of Hiring at Italian SMEs"** — annual report with original data (survey of Italian HR professionals on time wasted, hiring mistakes, hidden costs)
-- **White paper**: "AI Reasoning vs Keyword Matching: why your ATS loses the best candidates"
-- **Event/webinar**: "HR Tech Day" — free half-day online event for HR at SMEs
-- **ROI Calculator**: interactive tool "How much time do you lose each month on manual screening?"
+- **"State of Small E-commerce Shipping"** — annual report with original data (survey of shop owners on delivery delays, return rates, hidden costs)
+- **Guide**: "Why your returns cost more than your deliveries"
+- **Event/webinar**: "Peak Season Prep" — free half-day online event before November
+- **Calculator**: interactive tool "How much do failed deliveries cost you each month?"
 
-Nuclear fuel positions [your brand] as an authority in the Italian HR-tech sector, not as "yet another software."
+Nuclear fuel positions the company as an authority in its sector, not as "yet another courier."
 
 ### 3. Fire Starters for the launch
-Identify 10-15 "fire starters" in the Italian HR world:
-- HR influencers on LinkedIn (HR directors at well-known companies)
-- Founders of complementary HR-tech startups (not competitors)
-- Labor consultants with a social audience
-- University professors of human resources management
-- HR directors of innovative SMEs willing to testify
+Identify 10-15 "fire starters" in your field. Example for the AI Social Media Manager open-source framework:
+- Developers on LinkedIn and X who write about Claude Code
+- Maintainers of complementary open-source tools (not competitors)
+- Social media managers with an audience who test AI tools in public
+- University lecturers who teach digital marketing
+- Early users willing to show their own brand files and results
 
 Involve them as contributors: interviews, guest posts, content co-creation. Each brings their own audience.
 
 ### 4. Research as Nuclear Fuel
-Stelzner's Social Media Marketing Industry Report is proof that an original annual study can build unassailable authority. [Your brand] could create:
-- **"HR Benchmark Italy"** — annual survey of 500+ Italian HR professionals
-- Questions: average time to hire, screening costs, turnover rate, AI adoption
+Stelzner's Social Media Marketing Industry Report is proof that an original annual study can build unassailable authority. A B2B invoicing SaaS, for example, could create:
+- **"Late Payment Benchmark"** — annual survey of 500+ small business owners
+- Questions: average days to get paid, share of invoices paid late, time spent on reminders, use of e-invoicing
 - Free publication (in exchange for email) --> supreme lead magnet
 - Annual repetition --> historical series --> growing authority
 
 ### 5. Community for your brand
-Create a community for HR professionals at Italian SMEs:
+Create a community for your audience (e.g., a dental clinic's group for parents of young patients):
 - LinkedIn group or dedicated community
 - Answer every question (as SME did with 3 people 24/7 on Facebook)
 - Community questions become content
@@ -198,7 +200,7 @@ Create a community for HR professionals at Italian SMEs:
 Stelzner teaches that in times of disruption, you need to test, not resist. For [your brand]:
 - Communicate AI as an opportunity, not a threat
 - Constantly test new formats (don't become tied to a single format)
-- Create authentic content that an AI couldn't generate (real stories of Italian HR professionals, culturally specific irony)
+- Create authentic content that an AI couldn't generate (real stories from your customers and team, culturally specific irony)
 
 ## Hook and Virality Techniques
 
@@ -208,28 +210,28 @@ Stelzner teaches that in times of disruption, you need to test, not resist. For 
 Stelzner uses data and statistics as powerful hooks. The Social Media Marketing Industry Report generates hype simply by revealing surprising numbers.
 - Pattern: "[Surprising percentage]% of marketers [unexpected fact]"
 - Example: "46% of marketers say video is the most important format — but 40% admit that social media marketing has become harder"
-- **For [your brand]**: "73% of Italian HR professionals lose more than 20 hours/month on manual screening" (data from your own report)
+- **For [your brand]**: "[N]% of the shop owners we surveyed spend more than [N] hours a month on returns" (logistics company, data from your own report)
 
 **2. The Expert Authority Hook**
 Involve recognized experts to give weight to content.
 - Pattern: "[Well-known expert] says that [counterintuitive insight]"
-- **For [your brand]**: Interview HR directors of well-known SMEs and use their quotes as hooks
+- **For [your brand]**: A law office interviews well-known local business owners about the contract that went wrong and uses their quotes as hooks
 
 **3. The Disruption Hook**
 Present a radical change that requires immediate action.
 - Pattern: "[What's changing] and why you must adapt now"
 - Example: "AI is rewriting the rules of marketing. Here are the 3 truths you must accept"
-- **For [your brand]**: "AI reasoning is making your keyword-based ATS obsolete. Here's why"
+- **For [your brand]**: "E-invoicing becomes mandatory for [your segment] on [date]. What changes in your month-end routine" (accounting firm)
 
 **4. The Irresistible How-To**
 Promise a practical solution to a felt problem.
 - Pattern: "How to [desired result] in [specific time]"
-- **For [your brand]**: "How to halve your screening time without losing quality candidates"
+- **For [your brand]**: "How to cut your quote turnaround from four days to one without adding estimators" (manufacturing supplier)
 
 **5. The Trend Report Hook**
 Present emerging trends that the audience can't afford to ignore.
 - Pattern: "[Number] trends that will change [industry] in [year]"
-- **For [your brand]**: "5 trends that will revolutionize hiring at Italian SMEs in 2026"
+- **For [your brand]**: "5 trends that will change independent bookshops in 2026" (independent retailer)
 
 ### SME content structural patterns
 
@@ -289,10 +291,10 @@ Present emerging trends that the audience can't afford to ignore.
 
 ### Adaptable phrases for your brand
 
-- "Is your hiring process still the same as 5 years ago? Here's why it has diminishing returns"
-- "Valuable content for HR + Authentic community – Direct selling = Growth for [your brand]"
-- "You don't need 100K followers. You need 10 HR directors talking about you (Fire Starters)"
-- "The 'State of Hiring at SMEs' report is our nuclear fuel — it positions us as an authority"
+- "Is your marketing still the same as 5 years ago? It has diminishing returns, whatever your sector"
+- "Valuable content for [your audience] + Authentic community – Direct selling = Growth for [your brand]"
+- "You don't need 100K followers. You need 10 respected people in your niche talking about you (Fire Starters)"
+- "Our annual benchmark report is our nuclear fuel — it positions us as an authority"
 
 ## Key Resources
 

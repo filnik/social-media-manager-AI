@@ -84,12 +84,14 @@ Brunson's foundational strategic framework. Every business should have a "ladder
 
 **Critical rule**: If you don't have a Value Ladder, you're leaving money on the table at every level.
 
-> **Value Ladder for [your brand]:**
-> - **Bait**: Free calculator "How Much Does a Bad Hire Cost You?" + Weekly newsletter
-> - **Frontend**: Complete guide "AI Recruiting for SMBs" (free/low cost download)
-> - **Middle**: Basic [your brand] plan (AI screening for individual positions)
-> - **Backend**: Professional plan (screening + assessment + automated scheduling)
-> - **Peak**: Enterprise plan / Done-for-you (complete process with dedicated consulting)
+> **Value Ladder for [your brand]** (example: a B2B invoicing SaaS):
+> - **Bait**: Free calculator "How Much Do Late Payments Cost You?" + Weekly newsletter
+> - **Frontend**: Complete guide "Getting Paid on Time: A Small Business Playbook" (free/low cost download)
+> - **Middle**: Basic [your brand] plan (invoicing + automatic reminders)
+> - **Backend**: Professional plan (multi-currency + accounting integrations + cash flow forecast)
+> - **Peak**: Enterprise plan / Done-for-you (full collections setup with dedicated consulting)
+>
+> The same ladder for a local gym: free mobility video series -> 2-week trial pass -> monthly membership -> personal training package -> small-group coaching with a nutritionist.
 
 ---
 
@@ -114,10 +116,10 @@ The framework Brunson applies to EVERYTHING: social posts, landing pages, emails
 - An irresistible offer does all the heavy lifting in the sale
 - Rule: if you have to "convince" someone, the offer isn't good enough
 
-> **Application for [your brand] (LinkedIn post):**
-> - **Hook**: "73% of CVs get rejected by an algorithm. But not the AI you're thinking of."
-> - **Story**: "Marco, an HR manager at an SMB in the northeast, was losing 2 out of 3 candidates because his ATS searched for keywords nobody uses anymore. Then he discovered there's a different way..."
-> - **Offer** (implicit in the social context): "If you want to see how it works on one of your real cases, link in the first comment"
+> **Application for [your brand] (LinkedIn post, logistics company):**
+> - **Hook**: "[N] of the parcels we failed to deliver last month were addressed to shops that were open at the time."
+> - **Story**: "The owner of a hardware store we deliver to kept getting 'nobody home' notices while standing behind his counter. Our driver was ringing the bell of the flat upstairs, because the address had no unit number. We started calling every business address the day before..."
+> - **Offer** (implicit in the social context): "If you ship to shops and want the address checklist we use, it's in the first comment"
 
 ---
 
@@ -136,8 +138,8 @@ Brunson's most powerful narrative framework for selling through storytelling.
 
 **Why it works**: People resist others' conclusions ("our product is better") but accept their own conclusions. The Epiphany Bridge makes them live the experience instead of imposing the conclusion.
 
-> **Epiphany Bridge for [your brand]:**
-> "When we started working in recruiting, we used the same ATS as everyone else. Keyword matching: if the CV had the right words, it passed. If not, it got rejected. One day we discovered that our best employee, the one who had grown revenue by 40%, would have been rejected by our own ATS. His CV didn't have the keyword 'project management.' He did project management every day, but he hadn't written it in those exact words. That day we understood: the problem isn't the candidates. The problem is how we search for them. We needed an AI that REASONED like an expert recruiter, not one that searched for keywords like an Excel filter. That's how [your brand] was born."
+> **Epiphany Bridge for [your brand]** (example: a B2B invoicing SaaS; every detail must come from the founders' real story):
+> "When I ran my design agency, I chased late invoices the way everyone does: a polite email after 30 days, a phone call after 60, and a lot of waiting in between. One December I added up what clients owed us and it was more than three months of salaries. I went through the list and noticed that almost every late payer had paid within a week of the first reminder. Clients paid when someone asked, and at my agency nobody asked before day 30. I started sending a short reminder 3 days before the due date, by hand, from a spreadsheet. Within a quarter our average payment time had dropped from [N] days to [M]. The spreadsheet became [your brand]."
 
 ---
 
@@ -152,13 +154,15 @@ Brunson's most powerful narrative framework for selling through storytelling.
 4. **Collaborate**: Guest posts, reciprocal interviews, co-creation
 5. **Monetize**: The audience of your Dream 100 starts to know and follow you
 
-> **Dream 100 for [your brand]:**
-> The Dream 100 for [your brand] are the 100 LinkedIn accounts that HR managers and SMB CEOs already follow:
-> - HR influencers (Luca La Mesa, Veronica Gentili, etc.)
-> - Entrepreneur communities (StartupItalia, Italia Startup, etc.)
-> - LinkedIn pages of HR associations (AIDP, AIDIM, etc.)
-> - CEOs/founders of SMBs who publish content
-> - Industry media/blogs (HROnline, Ninja Marketing, etc.)
+> **Dream 100 for [your brand]** (example: the AI Social Media Manager demo brand):
+> The Dream 100 are the accounts and communities that developers, content marketers and solo founders already follow:
+> - Developers and AI engineers who write about Claude Code and coding agents
+> - Content marketing and LinkedIn creators (many of them are profiled in this repo's `experts/` folder)
+> - Developer communities (Hacker News, AI and Claude subreddits, Discord servers)
+> - Founders and solopreneurs who build in public
+> - AI and marketing newsletters and podcasts
+>
+> For a dental clinic the Dream 100 is local: neighborhood Facebook groups, pharmacies, gyms, the parents' association of the local school.
 
 ---
 
@@ -181,7 +185,7 @@ The framework for building a character (personal brand) that attracts and retain
 3. **Character flaws**: Showing your vulnerabilities (imperfect = human = trustworthy)
 4. **Polarity**: Taking strong positions. Not trying to please everyone
 
-> **For the [your brand] founders**: Marta and Michele can be the "Reluctant Hero/Crusader" type -- entrepreneurs who saw an absurd problem in recruiting (keyword screening) and decided to fix it. The backstory, vulnerabilities (mistakes made), and strong positions (against traditional ATS) make the character interesting and worth following.
+> **For the [your brand] founders**: they can be the "Reluctant Hero/Crusader" type -- e.g., the agency owner above who got tired of chasing invoices and built the tool to stop doing it, or a logistics founder who started by driving the routes himself. The backstory, vulnerabilities (mistakes made), and strong positions (e.g., "payment terms longer than 30 days hurt small suppliers") make the character interesting and worth following.
 
 ---
 
@@ -193,7 +197,7 @@ The framework for building a character (personal brand) that attracts and retain
 **Step 4**: Analyze the structure (don't copy the content, model the framework)
 **Step 5**: Adapt the structure to your business, messaging, and audience
 
-> **Application for [your brand]**: Funnel hack HR-tech competitors (Factorial, Personio, Recruitee, etc.) -- sign up for their demos, enter their email funnels, study their landing pages. Not to copy, but to understand the structure and do it better.
+> **Application for [your brand]**: Funnel hack the 5-10 competitors your customers compare you with (for an invoicing SaaS, the other invoicing tools; for a gym, the chains and studios in your area) -- sign up for their demos or trials, enter their email funnels, study their landing pages. Not to copy, but to understand the structure and do it better.
 
 ---
 
@@ -218,10 +222,10 @@ OFFER: [Actionable insight + soft CTA]
 ### 2. The Epiphany Bridge for Infotainment Content
 
 Every video/post can tell a mini Epiphany Bridge:
-1. Setup: An HR manager has an everyday problem (relatable)
-2. Conventional attempt: Uses the classic method (doesn't work / is frustrating)
-3. Epiphany: Discovers there's a different way
-4. Result: Time saved, perfect candidate found
+1. Setup: The customer has an everyday problem (relatable). E.g., a marketer whose AI drafts all sound the same (AI Social Media Manager)
+2. Conventional attempt: Uses the classic method (a longer prompt; doesn't work / is frustrating)
+3. Epiphany: Discovers there's a different way (brand files and expert rules the model reads every time)
+4. Result: A draft that needs one pass of edits instead of a rewrite
 5. Implicit: [your brand] is the "different way"
 
 ### 3. The Value Ladder for Structuring the [your brand] Offer
@@ -231,7 +235,7 @@ Every level of the Value Ladder is a content opportunity:
 - **Frontend**: Premium lead magnets, webinars, in-depth guides
 - **Middle**: The base [your brand] product
 - **Backend**: Premium plans with advanced features
-- **Peak**: Dedicated consulting for larger SMBs
+- **Peak**: Dedicated consulting for your largest customers
 
 ---
 
@@ -242,20 +246,20 @@ Every level of the Value Ladder is a content opportunity:
 **1. The specific promise**
 - Not "learn marketing" but "how I generated $100M in 3 years without venture capital"
 - Specificity creates credibility and curiosity
-- Application for [your brand]: Not "improve recruiting" but "how a 30-person SMB hired 8 talents in 3 weeks"
+- Application for [your brand]: Not "improve your accounting" but "how a 30-person company closed its books in 4 days instead of 12" (accounting firm)
 
 **2. The Epiphany Bridge as a hook**
 - Open with the beginning of a story that demands completion
-- "I thought recruiting worked like this. I was dead wrong."
+- "For eight years I priced every quote by weight. Then a client showed me what our competitor charged for the same pallet." (manufacturing supplier)
 - The viewer HAS to know how it ends
 
 **3. The "old world vs new world" contrast**
 - Show the before (painful) and the after (desirable)
 - Draw a clear line between those in the "old way" and those in the "new way"
-- Application for [your brand]: "Keyword recruiting is the old world. Reasoning AI is the new world. Which side are you on?"
+- Application for [your brand]: "Old way: you rewrite the same prompt every Monday. New way: your brand voice lives in files the model reads every time." (AI Social Media Manager)
 
 **4. The "If... then..." phrase**
-- "If you spend more than 3 hours a week reading CVs, then you're wasting your time"
+- "If you spend more than 3 hours a week chasing unpaid invoices, then your reminders go out too late" (invoicing SaaS)
 - Simple, direct, the target recognizes themselves immediately
 
 ### Recurring Patterns
@@ -291,9 +295,9 @@ Every level of the Value Ladder is a content opportunity:
 > **"Ask 'How can I serve people?' rather than 'How can I sell my product?'"**
 
 ### Quotable Concepts for [your brand]
-- "Your recruiting process is a funnel -- even if you don't call it that. Job posting -> CV -> screening -> interview -> hire. Every step loses candidates. AI optimizes every step."
-- "Old world: you search candidates by keyword. New world: AI understands potential. Which side are you on?"
-- "If you change your bait, you change the candidate. A boring job description attracts boring candidates."
+- "Your patient journey is a funnel even if you don't call it that. Google search -> website -> phone call -> first visit -> treatment plan. Every step loses people, and most clinics only measure the last one." (dental clinic)
+- "Old world: you call the client when the invoice is 60 days late. New world: the reminder goes out before the due date." (invoicing SaaS)
+- "If you change your bait, you change the customer. A gym that advertises 'summer body in 6 weeks' fills up in May and empties in July." (local gym)
 
 ---
 

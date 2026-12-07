@@ -59,12 +59,12 @@ Context is the true director of meaning. The same word, in the same industry, ca
 4. **Continuity** — Communication isn't a campaign. It's a continuous process that builds reputation brick by brick
 5. **Community** — Building a community of people who share the brand's values and become spontaneous ambassadors
 
-**For [your brand]**: The 5 C's are directly applicable:
-- **Awareness**: knowing who we are (AI reasoning, not keywords) and what differentiates us
-- **Connection**: dialoguing with HR professionals and CEOs, not broadcasting
-- **Coherence**: the same infotainment tone on LinkedIn, Reels, newsletter, website
+**For [your brand]**: The 5 C's are directly applicable (example: the AI Social Media Manager demo brand, an open-source framework that turns Claude Code into a social media manager):
+- **Awareness**: knowing who we are (a structured system of expert files and templates, not one more prompt) and what differentiates us
+- **Connection**: dialoguing with developers, content marketers and founders in issues and comments, not broadcasting
+- **Coherence**: the same tone on LinkedIn, GitHub README, newsletter, website
 - **Continuity**: publishing every week, not sporadically
-- **Community**: building the community of modern Italian HR professionals
+- **Community**: building a community of contributors who add brands, experts and templates
 
 ### Framework 2: 360-Degree Trust Capital Audit
 
@@ -80,10 +80,10 @@ Context is the true director of meaning. The same word, in the same industry, ca
 6. **Action plan** — Intervention priorities, key messages, crisis protocols
 7. **Continuous monitoring** — Reputational KPIs, alert system, periodic reports
 
-**For [your brand]**: Essential for an HR-tech startup:
+**For [your brand]**: Essential for any young brand (example: a B2B invoicing SaaS):
 - Monitor how [your brand] is perceived (early adopters, reviews, mentions)
-- Ensure coherence between social communication (infotainment) and product experience (professional)
-- Prepare protocols for critical scenarios (AI making screening errors, data privacy, bias)
+- Ensure coherence between social communication (light, ironic) and product experience (precise, professional)
+- Prepare protocols for critical scenarios (invoices sent with wrong amounts, a service outage on the last day of the month, a data leak)
 
 ### Framework 3: Reputational Crisis Management
 
@@ -112,10 +112,10 @@ Context is the true director of meaning. The same word, in the same industry, ca
 4. Communicate the measures taken
 5. Monitor reputational recovery
 
-**For [your brand]**: Specific crisis scenarios for HR-tech:
-- "The AI discarded valid candidates" -> response: transparency on how reasoning works, it's not keyword matching
-- "The AI has bias" -> response: audit protocol, data diversity, human oversight
-- "Data breach of CVs" -> response: GDPR protocol, immediate communication, corrective measures
+**For [your brand]**: Specific crisis scenarios, by domain:
+- Logistics company: "A client's Christmas stock arrived on December 27" -> response: acknowledge the delay, explain the cause, state the compensation and what changes in the next peak season
+- Dental clinic: "A negative review says the clinic charged for a treatment that wasn't done" -> response: reply publicly with facts, move the details to a private conversation, never disclose patient data
+- B2B invoicing SaaS: "Data breach of client invoices" -> response: GDPR protocol, immediate communication, corrective measures
 - Prepare these scenarios NOW, before they happen
 
 ### Framework 4: Ethical and Inclusive Communication
@@ -131,9 +131,9 @@ Context is the true director of meaning. The same word, in the same industry, ca
 5. **Silence as communication** — Sometimes not communicating is the most powerful communication choice
 
 **For [your brand]**: Direct application:
-- Inclusive language in recruiting (not "we're looking for a man/woman" but the role)
-- Cultural awareness in the Italian context (SMBs, bureaucracy, work culture)
-- Listening to the HR community before proposing solutions
+- Inclusive language in every piece of content: a local gym that shows only twenty-something athletes is telling its 55-year-old members the place isn't for them
+- Cultural awareness in the local context (for an accounting firm in Italy: small businesses, bureaucracy, the relationship with the "commercialista")
+- Listening to your customers before proposing solutions (a law office reading the questions clients actually ask at the first meeting)
 
 ### Framework 5: Influence Media Lab (Omnichannel Narrative Ecosystem)
 
@@ -153,41 +153,41 @@ Context is the true director of meaning. The same word, in the same industry, ca
 ## How to Apply to Your Brand
 
 ### 1. Reputation is built from day zero
-For an HR-tech startup, reputation is everything:
-- B2B decision makers (HR Director, CEO) buy from those they trust
+For a B2B startup, reputation is everything:
+- B2B decision makers (CFO, operations director, CEO) buy from those they trust
 - Every social content builds or erodes your brand's reputation
 - Infotainment works IF the underlying reputation is solid
 - Being funny isn't enough — you must be authoritative AND funny
 
 ### 2. Prepare for crisis BEFORE it happens
-AI in recruiting is a sensitive topic. [your brand] must have ready:
-- **Clear position on AI and bias**: "Our AI reasoning analyzes competencies, not keywords. Here's how we prevent bias"
-- **Position on privacy**: "CVs are protected by [standard]. We don't sell data. Ever"
-- **Position on AI vs human**: "[your brand] doesn't decide who to hire. It does the screening. The decision is always human"
-- These messages must be ready BEFORE a journalist asks
+Every brand has a sensitive topic. For the AI Social Media Manager demo brand it is AI-written content. It must have ready:
+- **Clear position on AI and authenticity**: "The framework drafts. A person checks every fact and signs the post. The checklist we run before publishing is in the repo"
+- **Position on privacy**: "Your brand files stay on your machine. We don't collect them. Ever"
+- **Position on AI vs human**: "[your brand] doesn't decide what you publish. It writes the first draft. The decision is always human"
+- These messages must be ready BEFORE a journalist asks. A dental clinic needs the same for patient data, a law office for confidentiality
 
 ### 3. Omnichannel coherence
-Your brand's infotainment tone must be coherent everywhere:
-- LinkedIn: professional infotainment
-- Reels/TikTok: light infotainment
-- Website: infotainment + professionalism
-- Email/newsletter: infotainment + value
+Your brand's tone must be coherent everywhere (example: a brand with an ironic, competent tone):
+- LinkedIn: professional irony
+- Reels/TikTok: light irony
+- Website: irony + professionalism
+- Email/newsletter: irony + value
 - Demo call: professional + accessible
 - If the tone changes between channels, trust breaks
 
-### 4. Conscious communication in HR-tech
-The HR sector is sensitive by nature (it's about people's work):
-- Never trivialize: "AI is better than humans" -> WRONG
-- Never generate fear: "Without AI you're done" -> WRONG
-- Right tone: "We know screening is frustrating. There's a way to make it less boring and more effective"
-- Empathy > Superiority: understand the HR professional's frustration, don't judge it
+### 4. Conscious communication in sensitive sectors
+Some sectors are sensitive by nature (health, money, legal trouble). Example: an accounting firm talking about tax audits:
+- Never trivialize: "Audits are nothing to worry about" -> WRONG
+- Never generate fear: "Without us you'll get fined" -> WRONG
+- Right tone: "We know an audit letter ruins your week. Here is what the first 10 days usually look like"
+- Empathy > Superiority: understand the business owner's frustration, don't judge it
 
 ### 5. PR as an authority accelerator
-For [your brand], traditional and digital PR can accelerate growth:
-- Articles in Italian HR/business publications (Il Sole 24 Ore, HROnline, etc.)
-- Interviews with founders as "AI in recruiting" experts
+For [your brand], traditional and digital PR can accelerate growth (example: a logistics company):
+- Articles in business and trade publications (Il Sole 24 Ore, logistics and retail trade magazines, etc.)
+- Interviews with the founders as experts on last-mile delivery
 - Case studies shared with industry journalists
-- Participation in HR events as speakers
+- Participation in industry events as speakers
 - PR builds "third-party" credibility that social alone cannot provide
 
 ## Hook and Virality Techniques
@@ -197,27 +197,27 @@ For [your brand], traditional and digital PR can accelerate growth:
 **1. The Conscious Reflection Hook**
 A question or observation that forces reflection.
 - Pattern: "[Provocative statement about communication] — have you ever thought about it?"
-- **For [your brand]**: "Your job posting communicates who you are as a company. If it's poorly written, you're communicating that you don't care about whoever reads it."
+- **For [your brand]** (law office): "Your engagement letter tells clients who you are as a firm. If it takes four pages to say what you'll charge, the client reads that you don't care about their time."
 
 **2. The Avoidable Crisis Hook**
 A real crisis scenario that could have been avoided.
 - Pattern: "[Example of reputational crisis] — here's how it could have been avoided"
-- **For [your brand]**: "A company lost their ideal candidate because their ATS discarded them for a missing keyword. The candidate went to the competitor. That's why keyword matching is a reputational risk."
+- **For [your brand]** (manufacturing supplier): "A supplier we know lost its biggest client over one shipment of mislabeled parts. The client found the error before the supplier did, and a phone call the same morning would have kept the contract."
 
 **3. The Silence Hook**
 Using the unsaid to generate curiosity.
 - Pattern: "What you're NOT communicating to your target says more than what you ARE saying"
-- **For [your brand]**: "The silence after submitting an application says everything about the company. Every day without a response, your employer reputation deteriorates."
+- **For [your brand]** (B2B invoicing SaaS): "When a client's question about an invoice goes unanswered for a week, they start wondering what else you'll ignore once they've paid."
 
 **4. The Common Mistake Hook**
 A mistake everyone makes without realizing it.
 - Pattern: "Most companies do [mistake] without realizing it. And the damage is [consequence]"
-- **For [your brand]**: "Most Italian SMBs don't respond to rejected candidates. The damage? Those candidates talk. And they don't speak well of you."
+- **For [your brand]** (dental clinic): "Most clinics never reply to a 3-star review. The patient who wrote it reads the silence, and so does everyone choosing a dentist that week."
 
 **5. The Trust Hook**
 Linking communication to trust (Anzalone's core theme).
 - Pattern: "Trust is built [how]. It's lost [how]. What are you doing?"
-- **For [your brand]**: "A candidate's trust is built over weeks of interviews. It's lost with an automated rejection email with no explanation."
+- **For [your brand]** (local gym): "A member's trust takes months of early-morning sessions to build, and one automatic renewal charge they weren't warned about can end it."
 
 ### Anzalone's content structural patterns
 
@@ -271,10 +271,10 @@ Linking communication to trust (Anzalone's core theme).
 
 ### Adaptable phrases for your brand
 
-- "Every unread CV is a broken promise. [your brand] keeps them all: it reads every application, none excluded."
-- "Your employer brand reputation is also built in how you handle applications. Slow screening = weak reputation."
-- "No need to say 'trust our AI.' You need to show it: here's how reasoning analyzes competencies, not keywords."
-- "Conscious communication in recruiting: responding to everyone, quickly, with respect. [your brand] makes this possible."
+- "Every unanswered delivery complaint gets retold to other customers. We reply to all of them within [N] hours, including the ones that are our fault." (logistics company)
+- "A clinic's reputation is also built in how it handles cancellations. A patient who gets a new slot within a day remembers it." (dental clinic)
+- "We won't ask you to trust AI-written posts. Here are the same post's first draft and published version, with every change the human editor made." (AI Social Media Manager)
+- "Clients judge an accounting firm by how fast it answers in the week before a tax deadline. We answer every email within [N] hours in those weeks." (accounting firm)
 
 ## Key Resources
 

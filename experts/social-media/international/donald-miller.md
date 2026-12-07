@@ -90,19 +90,19 @@ Miller identifies **three levels of problem**, all of which need to be mapped:
 **External Problem** (the tangible, visible problem)
 - The physical, practical problem the customer needs to solve
 - It's the symptom, not the disease
-- Generic example: "I have 200 resumes on my desk and don't know where to start"
+- Generic example: "I have 40 unpaid invoices and don't know which client to call first" (B2B invoicing SaaS)
 
 **Internal Problem** (the emotional, hidden problem)
 - How the external problem makes the customer FEEL
 - Frustration, inadequacy, stress, fear of making a mistake, guilt
 - THIS is the real purchase driver
-- Generic example: "I feel overwhelmed. I'm not good enough. I'm afraid of making a bad hire."
+- Generic example: "I feel overwhelmed. I'm not good enough. I'm afraid of running out of cash in March."
 
 **Philosophical Problem** (the principled, universal problem)
 - Something that "shouldn't be this way" — an injustice
 - The formula is: "It's not right that [unjust situation]"
 - It connects the customer to a larger cause
-- Generic example: "An HR manager shouldn't be doing data entry. They should be doing strategy."
+- Generic example: "A business owner shouldn't spend Friday afternoons chasing money they've already earned."
 
 **The Villain**
 Miller suggests personifying the problem as a villain. The villain must be:
@@ -231,11 +231,11 @@ Miller identifies **three types of success**:
 
 **Winning power or position**
 - Status, respect, recognition
-- "The HR manager who brings A-players becomes a strategic partner to the CEO"
+- "The operations manager who cuts late deliveries in half becomes the person the CEO calls first"
 
 **Union / Completeness**
 - Connection, belonging, collaboration
-- "The HR team works in harmony, without chaos"
+- "The front desk and the dentists finally work from the same schedule"
 
 **Self-realization / Identity transformation**
 - Who does the customer become after using the product?
@@ -442,7 +442,7 @@ Example: NOT "[your brand] is a tool for [X]" BUT "Are you losing [something val
 **2. Create a "story gap"**
 The distance between where the customer is now and where they want to be generates narrative tension. The human brain is programmed to want to close gaps. Open the gap, and the audience will stay to find out how to close it.
 
-Example: "67% of SMEs hire the wrong person at least once a year. The cost? Up to 50% of the annual salary. But there is a way to drastically reduce this risk..."
+Example (logistics company): "Last year [N]% of the parcels we picked up from small retailers had to be delivered twice. Each second attempt costs the shop a day and sometimes a customer. Most of them can be avoided with one change at checkout..."
 
 **3. Use the "survival brain" rule**
 The brain pays attention to what helps it survive and thrive. Connect your message to:
@@ -451,7 +451,7 @@ The brain pays attention to what helps it survive and thrive. Connect your messa
 - Conserving relationships (team, boss's trust)
 
 **4. Clarity > Creativity**
-Don't be clever. Be clear. A clear headline beats a creative headline 100% of the time. "How to find the right candidate in 3 days" beats "Rethink the future of talent with AI innovation."
+Don't be clever. Be clear. A clear headline beats a creative headline 100% of the time. "How to get paid in 30 days instead of 60" beats "Rethink the future of your cash flow with AI innovation."
 
 ### Recurring Narrative Patterns
 
@@ -466,21 +466,21 @@ Don't be clever. Be clear. A clear headline beats a creative headline 100% of th
 3. Show the desirable "after"
 
 **Pattern 3: Villain -> Guide -> Victory**
-1. Identify the villain (manual screening, keyword-based ATS)
+1. Identify the villain (paper appointment books for a dental clinic, the blank prompt for the AI Social Media Manager demo brand)
 2. Present the guide ([your brand] with empathy + authority)
 3. Show the victory (transformation)
 
 **Pattern 4: "What if..." (Hypothetical)**
-1. "What if you could reduce screening time by 75%?"
+1. "What if your month-end close took 3 days instead of 12?" (accounting firm)
 2. Describe how
 3. CTA
 
 ### How to Use Narrative Structure for Video/Post Hooks
 
 **For short-form video (Reel/TikTok)**:
-- **Second 1-3**: Open with the internal problem ("Have you ever felt overwhelmed by resumes?")
-- **Second 3-8**: Escalate ("And the best part is, you know you're losing good candidates")
-- **Second 8-15**: Present the guide ("Here's what SMEs that solved this are doing")
+- **Second 1-3**: Open with the internal problem ("Have you ever felt buried by supplier paperwork?" for a manufacturing supplier)
+- **Second 3-8**: Escalate ("And somewhere in that pile is the delivery date you promised a client")
+- **Second 8-15**: Present the guide ("Here's what suppliers that solved this are doing")
 - **Second 15-25**: Show the plan (3 simple steps)
 - **Second 25-30**: CTA + success ("Try free / the result")
 

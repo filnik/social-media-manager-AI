@@ -12,7 +12,7 @@ allowed-tools: Read, Write, Glob, Grep, WebSearch, WebFetch
 
 When the user invokes `/viral-remix`, find posts that have already gone viral in the same niche but different geographic markets (or in adjacent niches), then adapt them for the active brand. The goal is to maximize success probability by reusing proven content structures, hooks, and angles.
 
-**This is NOT `/content-ideas`** (which finds inspiration) or **`/linkedin-post`** (which generates from scratch). This skill specifically hunts for **proven viral content** and creates near-copies adapted to the brand's voice, language, and market.
+**This is NOT `/content-ideas`** (which finds inspiration) or **`/linkedin-post`** (which generates from scratch). This skill specifically hunts for **proven viral content** and rebuilds the proven angle and format for the brand, with the brand's own facts, wording, language and market. It never produces near-copies: LinkedIn deprioritizes recycled, low-substance posts.
 
 **Default active brand**: ai-social-media-manager (`brands/ai-social-media-manager/`). For other brands, specify `--brand [name]`.
 
@@ -22,7 +22,8 @@ ALWAYS read these files from the active brand before doing anything:
 - `brands/[brand]/audience-personas.md` — target personas
 - `brands/[brand]/tone-guide.md` (or `tono-infotainment.md` for legacy brands) — tone, humor, linguistic patterns
 - `brands/[brand]/content-pillars.md` — pillars and editorial calendar
-- `framework/ai-detection-signals.md` — AI detection red flags to avoid in adapted text
+- `framework/ai-detection-signals.md` — substance test, AI tells to strip from the source post, humanization pass, pre-publish check
+- `framework/linkedin-playbook.md` — 2026 platform rules: length, hook, hashtags, CTA, links, and the pre-publishing checklist
 - `framework/content-frameworks.md` — frameworks L1-L8 (LinkedIn) + V1-V6 (Video)
 
 ### Step 2 — Parse Arguments
@@ -34,7 +35,7 @@ The user provides a **topic** (required) and optionally:
 
 ### Step 2b — Detect Language
 Determine the language for the adapted content:
-1. Read the `Language:` field from the brand's `brand-voice.md`
+1. Read the language from the brand's `brand-voice.md` (a `Language:` field or a `Language` heading)
 2. If specified, use that language without asking
 3. If not specified, detect the language of the conversation
 4. If the user is speaking a language different from English and no brand language is set, ask: "I notice you're speaking [language]. Should I generate adapted content in [language]?"
@@ -76,7 +77,7 @@ Query patterns:
 
 ### Step 4 — Analyze & Score Each Viral Post
 For each post found, extract and present:
-- **Original content**: the post text (or a summary if full text not available)
+- **Original content**: a short summary in your own words plus the hook line only. Never copy or save the full text of someone else's post (it isn't ours to republish, and the demo brand's folder is public)
 - **Original author**: name, niche, market/country
 - **Engagement signals**: likes, comments, shares (estimated from source)
 - **Framework match**: map to L1-L8 / V1-V6 from `framework/content-frameworks.md`
@@ -93,7 +94,7 @@ For each post found, extract and present:
   **Priority note**: Posts scoring highest on Relatability + Identity validation should be prioritized — they have the highest adaptation success rate because the self-identification mechanism is universal across markets. A frustration that resonates in the US market will resonate in Italy too, because the underlying human experience is the same. Format-dependent virality (meme, trending audio) is harder to transfer across markets.
 
 - **Adaptability score** (1-5): how easy it is to adapt to the brand
-  - 5 = universal emotion/structure, zero brand-specific elements
+  - 5 = universal situation, and the brand has its own first-hand detail for it
   - 4 = easy swap of niche-specific details
   - 3 = requires some creative reframing
   - 2 = heavily tied to the original author's personal story
@@ -113,29 +114,25 @@ Rewrite the original hook in the brand's voice + target language. Keep the same 
 Write the full post skeleton mapped to the brand's niche and personas:
 - Replace the original niche/industry references with the brand's niche
 - Replace the original audience with the brand's target persona
-- Keep the emotional arc and structural rhythm identical
-- Adapt examples, data points, and scenarios to the brand's world
+- Keep the emotional arc and the format idea; rebuild sentences and rhythm in the brand's voice
+- Replace examples, data points and scenarios with ones from the brand's files or the user; where none exist, use a `[TO CONFIRM: ...]` placeholder. Never transplant the source's numbers or invent equivalents
 - Apply the brand's tone (from tone-guide.md)
 - Match the brand level (0-4) to the content pillars strategy
 
 **5c) Key changes log**
 Document what was changed and why, so the user understands the adaptation logic.
 
-**5d) What to keep identical**
-Document the structural/emotional elements that made it viral and MUST be preserved: hook pattern, paragraph rhythm, emotional arc, CTA style, etc.
+**5d) What to keep**
+Document the elements that made it work and that the adaptation preserves: hook type (curiosity gap, data shock, scene) and emotional arc. Never the source's sentence devices or CTA wording.
 
-### Step 6 — AI Detection Check
+### Step 6 — Humanization Pass and AI Check
+Viral source posts are often dense with AI devices (negation pivots, staccato triplets, "The result?" reveals, arrow bullets, aphorism closers). Step 5 keeps the format idea and the emotional arc, **not** these devices: rebuild the surface in the brand's own voice.
+
 Apply `framework/ai-detection-signals.md` to all adapted text:
-- [ ] No Tier 1/Tier 2 red-flag words (delve, leverage, seamless, robust, etc.)?
-- [ ] No AI-typical opening phrases ("In today's fast-paced world", "Let's dive in", etc.)?
-- [ ] Sentence length varies (mix short 3-7 words and long 20+ words, not all 12-18)?
-- [ ] Paragraph lengths vary (not all the same size)?
-- [ ] Uses contractions naturally (it's, can't, don't)?
-- [ ] Includes at least one specific/concrete detail (not generic)?
-- [ ] No relentless positivity — includes honest/critical perspective where appropriate?
-- [ ] No formulaic structure (not everything grouped in 3s, not perfectly symmetrical)?
-- [ ] Avoids em dash overuse?
-- [ ] Passes the "would a human say this to a friend?" test?
+1. Substance test (section 2): the author/brand-only detail (S1) must come from the active brand (brief, brand files, `content-library/`), never from the original post and never invented. If it's missing, ask, or leave a visible `[TO CONFIRM: ...]` placeholder.
+2. Humanization pass (section 6).
+3. All 12 items of the Pre-publish AI check (section 7), quoting the failing line for any "no". Item 1 may stay "pending" while placeholders remain; mark the adaptation not ready to publish.
+4. For LinkedIn adaptations, the Pre-Publishing Quality Checklist in `framework/linkedin-playbook.md`.
 
 Fix any issues before presenting.
 
@@ -184,7 +181,7 @@ Format showing side-by-side: original viral post vs adapted version for the bran
 ### Step 8 — Save & Offer Next Actions
 
 **8a) Save to archive**
-Save the remix report to `brands/[brand]/content-library/remixes/YYYY-MM/YYYY-MM-DD-remix-slug.md` with frontmatter:
+Save the remix report to `brands/[brand]/content-library/remixes/YYYY-MM/YYYY-MM-DD-remix-slug.md` (this folder is gitignored for every brand). The report holds the source URL, author, metrics and hook line only, never the full original text. Frontmatter:
 
 ```yaml
 ---
@@ -213,8 +210,8 @@ status: draft
 5. "Want a carousel version? Tell me the number and I'll use `/carousel`"
 
 ## Invocation Examples
-- `/viral-remix "AI recruiting"` — find viral posts about AI recruiting across multiple markets
-- `/viral-remix "AI recruiting" --market US` — focus search on the US market
+- `/viral-remix "AI-written posts"` — find viral posts about AI-written content across multiple markets
+- `/viral-remix "AI-written posts" --market US` — focus search on the US market
 - `/viral-remix "remote work productivity" --count 3` — find top 3 viral posts on the topic
 - `/viral-remix "employer branding" --market FR --market DE` — search French and German markets
 - `/viral-remix "leadership mistakes" --format carousel` — find viral carousels on leadership

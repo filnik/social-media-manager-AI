@@ -40,7 +40,7 @@ On LinkedIn, you have 3 visible lines before "see more." The hook (first line) c
 The most powerful line in a post is often the last one. But most people waste it. The trick: write the conclusion FIRST, then build the post that leads to that conclusion. This reverses the creative process and makes every post more impactful.
 
 **3. "Position your thoughts as facts"**
-Don't write "I think maybe keyword matching doesn't work well." Write "keyword matching doesn't work." Confidence in writing conveys authority. People follow those with strong opinions, not those with doubts.
+Don't write "I think maybe planning taxes in September could save some money." Write "Planning taxes in September saves money." Confidence in writing conveys authority. People follow those with strong opinions, not those with doubts.
 
 **4. "One idea, one post"**
 Every post must have ONE clear message. Not three insights, not five lessons. One. If you have 5 ideas, you have 5 posts. Clarity is the prerequisite for virality.
@@ -69,12 +69,12 @@ Types of hooks that work:
 
 | Type | Formula | Example |
 |------|---------|---------|
-| **Bold statement** | [Strong, clear statement] | "Keyword matching is dead." |
-| **Number hook** | [Number] + [surprising result] | "200 resumes. 3 hours. Zero candidates lost." |
-| **Question hook** | [Question the target can't ignore] | "How much time do you waste every week on screening?" |
-| **Contrarian hook** | [Opinion against the consensus] | "ATS hasn't improved recruiting." |
-| **Curiosity gap** | [Partial information that creates curiosity] | "I discovered why 73% of recruiters get screening wrong." |
-| **Story hook** | [Start of a story in medias res] | "It was 6:30 PM on a Friday. 200 resumes. Zero shortlist." |
+| **Bold statement** | [Strong, clear statement] | "Most people overpay for an annual gym membership." |
+| **Number hook** | [Number] + [surprising result] | "We had zero no-shows in March after changing one reminder text." |
+| **Question hook** | [Question the target can't ignore] | "How many hours a week do you spend chasing unpaid invoices?" |
+| **Contrarian hook** | [Opinion against the consensus] | "Free returns have made our customers' shops less profitable." |
+| **Curiosity gap** | [Partial information that creates curiosity] | "I found out why we lost most of our quotes on day two." |
+| **Story hook** | [Start of a story in medias res] | "It was 6:30 PM on a Friday when the client called about the lease." |
 
 **Hook rules:**
 - ONE line. Never two
@@ -95,14 +95,14 @@ The re-hook answers the reader's unconscious question: "Why should I keep readin
 | Type | Formula | Example |
 |------|---------|---------|
 | **Promise re-hook** | "Here's [what you'll get]" | "Here are the 5 mistakes nobody tells you about." |
-| **Credibility re-hook** | "[Proof you know what you're talking about]" | "I learned this after 10,000 screenings." |
-| **Stakes re-hook** | "[What you lose if you don't read]" | "If you don't fix this, you're losing candidates every day." |
+| **Credibility re-hook** | "[Proof you know what you're talking about]" | "I learned this after reviewing 400 supplier contracts." |
+| **Stakes re-hook** | "[What you lose if you don't read]" | "If you don't fix this, you'll pay a late-filing penalty every quarter." |
 | **Teaser re-hook** | "[Preview of the content]" | "#3 surprised me the most." |
 
 > *Example for a B2B brand*:
-> Hook: "73% of resumes get discarded without being read."
+> Hook: "[N]% of the invoices our customers send are paid after the due date."
 > [space]
-> Re-hook: "And the perfect candidate? Probably in that 73%."
+> Re-hook: "Most of the late ones have the same thing missing from the email."
 
 ---
 
@@ -139,10 +139,10 @@ The re-hook answers the reader's unconscious question: "Why should I keep readin
 - Alternate short and medium to create rhythm
 
 > *Example*:
-> "200 resumes." (short — impact)
-> "3 hours of screening." (short — impact)
-> "The result? 5 perfect candidates, one of them discarded by keyword matching." (medium — explanation)
-> "The problem isn't HR. It's the process." (short — power close)
+> "40 invoices." (short — impact)
+> "All filed the night before the deadline." (short — impact)
+> "Two of them had the wrong VAT rate, and the penalty letter arrived in March." (medium — explanation)
+> "Now we close the books on the 25th." (short — power close)
 
 ---
 
@@ -156,13 +156,13 @@ The re-hook answers the reader's unconscious question: "Why should I keep readin
 
 | Technique | How it works | Example |
 |-----------|-------------|---------|
-| **Contextual experience** | Insert your experience within the story's context | "After analyzing 10,000 resumes in our first year..." |
-| **Proprietary data** | Share data that only an expert would have | "43% of the resumes we analyze contain the phrase 'team player.'" |
+| **Contextual experience** | Insert your experience within the story's context | "After shipping 10,000 parcels in our first year..." |
+| **Proprietary data** | Share data that only an expert would have | "[N]% of the commercial leases we review have no clause on who pays for repairs." |
 | **Original framework** | Teach a framework that's yours, not generic | "The method we use internally has 3 steps..." |
-| **Gentle correction** | Correct a common industry misconception | "Many think AI replaces HR. In reality..." |
-| **Behind the scenes** | Share the "behind the scenes" | "When we built our system, the first mistake was..." |
+| **Gentle correction** | Correct a common industry misconception | "Many think whitening damages enamel. In reality..." |
+| **Behind the scenes** | Share the "behind the scenes" | "When we wrote our first expert profile, the first mistake was..." |
 
-> *Example*: Instead of "We're experts in [industry]," write "Last week we analyzed 500 resumes for an 80-person company. The result? 7 perfect candidates in 3 hours. One had been discarded by their ATS." — Signposting: you demonstrate expertise without saying it.
+> *Example*: Instead of "We're experts in [industry]," write "Last week we reviewed the supplier contracts of an 80-person manufacturer. Two of them renew automatically for five years, and nobody in the company knew." — Signposting: you demonstrate expertise without saying it.
 
 ---
 
@@ -217,20 +217,20 @@ Apply Alic's structure to EVERY piece of content:
 **1. The unexpected bold statement**
 - Open with a statement that seems wrong or exaggerated
 - The reader must think "really?" — clicks "see more"
-- *Example*: "The resume is the worst selection tool ever invented."
+- *Example*: "The weekly status meeting is the worst way to find out a project is late." (software team)
 
 **2. The number + contrast**
 - A concrete number that reveals a gap or an absurdity
-- *Example*: "3 weeks of screening. 200 resumes. 1 hire. The ratio is absurd."
+- *Example*: "Three weeks to approve the quote, twenty minutes to machine the part." (manufacturing supplier)
 
 **3. The micro-story in 1 line**
 - A specific scene that immediately creates an image
-- *Example*: "Monday morning, 8:30. 200 resumes on the desk. The CEO wants names by Friday."
+- *Example*: "Monday morning, 8:30, forty parcels on the loading dock and one driver called in sick." (logistics company)
 
 **4. The anti-advice**
 - "Stop doing X" or "Never do X"
 - Generates curiosity: "why not?"
-- *Example*: "Stop looking for the perfect candidate. They don't exist."
+- *Example*: "Stop discounting in January. Your regulars buy anyway." (independent retailer)
 
 ### Recurring Patterns
 1. **Bold hook — Rational explanation — Framework**: "X is dead — here's why — here's the alternative"

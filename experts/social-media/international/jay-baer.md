@@ -121,7 +121,7 @@ A Talk Trigger must satisfy ALL 4 requirements:
 - Extend the trigger to all customers
 - Amplify the organic stories that emerge (repost testimonials, share)
 
-> **Application for [your brand]**: [Your brand]'s Talk Trigger could be a **free AI report** on every completed hiring process — not just the shortlist, but a complete analysis of the job market for that role in the SME's area. Remarkable (no ATS does this), relevant (recruiting), reasonable (the AI generates it automatically), repeatable (for every client). The HR manager shows it to the CEO -> word-of-mouth.
+> **Application for [your brand]**: A dental clinic's Talk Trigger could be a **photo report** after every cleaning — not just the bill, but before/after pictures of the patient's teeth with two lines on what to watch. Remarkable (few clinics do it), relevant (it's about their teeth), reasonable (the intraoral camera is already in the room), repeatable (for every patient). The patient shows it to their partner -> word-of-mouth.
 
 ---
 
@@ -134,17 +134,17 @@ A Talk Trigger must satisfy ALL 4 requirements:
 **1. Self-Serve Information**
 - Give customers the information they're looking for BEFORE they have to ask
 - Eliminate the information friction
-- *[your brand]*: Create a free calculator "What does a bad hire really cost you?" — a useful tool that solves a real problem and positions [your brand] as a resource
+- *Example (B2B invoicing SaaS)*: Create a free calculator "What do late-paying customers really cost you?" — a useful tool that solves a real problem and positions the brand as a resource
 
 **2. Radical Transparency**
 - Show everything: pricing, process, limitations, mistakes
 - Transparency generates trust that no campaign can replicate
-- *[your brand]*: Openly publish how the AI reasoning works, including the cases where it gets it wrong. "Last week our AI made a mistake. Here's what we learned."
+- *Example (AI Social Media Manager)*: Openly publish the expert profiles and templates the framework uses, including the drafts it gets wrong. "Last week the framework wrote a post that invented a client anecdote. We added a rule against it, and this is the rule."
 
 **3. Real-Time Relevancy**
 - Provide useful information at the exact moment it's needed
 - Use context (seasonality, events, trends) to create immediate usefulness
-- *[your brand]*: Weekly newsletter with updated data on the Italian job market by industry. "This week in recruiting: the most in-demand roles in SMEs in the Northeast"
+- *Example (logistics company)*: Weekly newsletter with updated delivery times and carrier delays by region. "This week on the roads: which routes are slow before the holidays"
 
 ---
 
@@ -166,7 +166,7 @@ A Talk Trigger must satisfy ALL 4 requirements:
 4. **Never delete** — deleting a criticism is gasoline on the fire
 5. **Find the kernel of truth** — even exaggerated complaints contain a core of truth
 
-> **Application for [your brand]**: On LinkedIn, ALWAYS respond to critical comments (e.g., "AI can't understand people") with empathy + data. "You're right that people are complex. That's why our AI doesn't 'discard' — it creates a prioritization based on reasoning, which HR then validates. The final judgment is always human."
+> **Application for [your brand]**: A local gym should ALWAYS respond to critical reviews (e.g., "the changing rooms are always dirty in the evening") with empathy + data. "You're right, the evening shift had one cleaner for the whole building. Since Monday there are two, and the last cleaning round is at 9 pm. Come and check, the first week is on us."
 
 ---
 
@@ -178,17 +178,17 @@ A Talk Trigger must satisfy ALL 4 requirements:
 
 | Step | Name | Action |
 |------|------|--------|
-| 1 | **Got It Audit** | Measure how long your customers take to get what they need (a quote, an answer, a delivery, a shortlist) |
+| 1 | **Got It Audit** | Measure how long your customers take to get what they need (a quote, an answer, a delivery, a refund) |
 | 2 | **Answer Before They Ask** | Anticipate questions and provide answers before they're asked. Stop playing hide-and-seek with information |
 | 3 | **Respond Without Answers** | If you don't have the answer yet, respond anyway saying "we're working on it." Remove the anxiety of waiting |
 | 4 | **Set Speed Expectations** | Under-promise, over-deliver. State realistic timelines, then beat them |
 | 5 | **Close Uncertainty Gaps** | Customers hate uncertainty. Send proactive status updates |
 | 6 | **Offer a Fast Pass** | Offer a premium option for those who want to skip the line. 1 in 4 will pay more for speed |
 
-> **Application for [your brand]**: [Your brand]'s core value proposition is speed (AI analyzes in minutes vs days of manual screening). This framework applies directly:
-> - Got It Audit: "From uploading the job description to the shortlist in X hours" (measure and communicate)
-> - Close Uncertainty Gaps: Real-time updates during the analysis ("Analyzing 234 resumes... 67% complete")
-> - Fast Pass: Premium tier with priority analysis and detailed reports
+> **Application for [your brand]**: For a manufacturing supplier whose value proposition is speed (quotes and deliveries faster than the competitors), this framework applies directly:
+> - Got It Audit: "From receiving the drawing to sending the quote in X hours" (measure and communicate)
+> - Close Uncertainty Gaps: Proactive updates during production ("Your order is in machining, 2 of 4 steps done, shipping Thursday")
+> - Fast Pass: Express option with a guaranteed 48-hour lead time at a premium
 
 ---
 
@@ -198,21 +198,21 @@ A Talk Trigger must satisfy ALL 4 requirements:
 
 **Analysis using the framework:**
 
-The ideal Talk Trigger for [your brand] should be **Talkable Usefulness** + **Talkable Speed**:
+Worked example for an accounting firm serving small businesses. The ideal Talk Trigger here is **Talkable Usefulness** + **Talkable Speed**:
 
-**Proposal**: For every completed hiring process, [your brand] automatically generates a **"Market Intelligence Report"** — not just the shortlist, but:
-- Job market analysis for that role in the geographic area
-- Salary benchmark
-- Average industry hiring time vs [your brand] time
-- "Ideal candidate" profile based on top-performer patterns
+**Proposal**: After every annual tax filing, the firm sends a one-page **"Your Year in Numbers"** report — not just the filed return, but:
+- Where the money went, by category, compared with last year
+- The three deductions the client used and one they could use next year
+- The month cash was tightest, and why
+- The deadlines for the next 12 months on a single calendar
 
 **Verification against the 4 requirements:**
-- Remarkable: No ATS or recruiting tool offers this for free
-- Relevant: Directly connected to recruiting
-- Reasonable: The AI generates it automatically, zero marginal cost
-- Repeatable: For every client, every hire
+- Remarkable: Few small firms send anything beyond the filed return
+- Relevant: Directly connected to the service the client pays for
+- Reasonable: The data is already in the accounts; a template makes it a short job
+- Repeatable: For every client, every year
 
-**Expected result**: The HR manager shows the report to the CEO -> "Look at what [your brand] gives us, beyond the shortlist" -> word-of-mouth among entrepreneurs
+**Expected result**: The owner shows the report to their business partner or a fellow owner -> "Look at what our accountant sends us" -> word-of-mouth among entrepreneurs
 
 ### 2. How to Use Youtility for Content Marketing
 
@@ -220,28 +220,30 @@ Following the "help, not hype" principle, every piece of [your brand] content mu
 
 > "Is this content so useful the reader would pay for it?"
 
-**Youtility content for [your brand]:**
-- **Free calculator**: "What does a bad hire really cost you?" (self-serve information)
-- **Template**: "The template for the perfect job description — according to AI" (self-serve information)
-- **Monthly report**: "The Italian SME job market: data and trends" (real-time relevancy)
-- **Behind the scenes**: "How our AI reasoning works — limitations included" (radical transparency)
+**Youtility content, examples from different businesses:**
+- **Free calculator**: "How much does a no-show cost your clinic each month?" (dental clinic, self-serve information)
+- **Template**: "The brand-voice file template we give Claude Code before every post" (AI Social Media Manager, self-serve information)
+- **Monthly report**: "Delivery times by region: data and trends" (logistics company, real-time relevancy)
+- **Behind the scenes**: "How we price a lease review — hours, rates, and what makes it cost more" (law office, radical transparency)
 
-### 3. "Same is lame" Applied to Italian HR-tech
+### 3. "Same is lame" Applied to a B2B Software Company
 
-**What all HR-tech competitors do:**
+Example: a B2B invoicing SaaS.
+
+**What most competitors in the category do:**
 - Corporate and boring communication
 - Technical whitepapers and webinars
 - Serious, "professional" tone
 - Generic content for enterprise
 
-**How [your brand] is different (the communication Talk Trigger):**
-- Infotainment tone with Italian irony
+**How the brand can be different (the communication Talk Trigger):**
+- Infotainment tone with local irony
 - Content that entertains AND informs
-- Exclusive focus on SMEs (not enterprise)
-- AI reasoning explained with everyday analogies, not technical jargon
+- Exclusive focus on small businesses (not enterprise)
+- Tax rules explained with everyday analogies, not technical jargon
 - Memes, skits, recognizable situations
 
-This difference in HOW you communicate is itself a Talk Trigger: "Have you seen [your brand] on LinkedIn? They talk about recruiting but they make you laugh."
+This difference in HOW you communicate is itself a Talk Trigger: "Have you seen them on LinkedIn? They talk about invoices but they make you laugh."
 
 ---
 
@@ -253,22 +255,22 @@ This difference in HOW you communicate is itself a Talk Trigger: "Have you seen 
 Baer often opens with data that violates expectations:
 - "19% of purchases are caused by word-of-mouth. But less than 1% of companies have a strategy for word-of-mouth."
 - The gap between the importance of the phenomenon and companies' action creates irresistible tension
-- Application for [your brand]: "73% of candidates are screened out before a human sees them. But 91% of SMEs think their process is 'good enough.'"
+- Application for [your brand] (dental clinic): "[N]% of our patients say they floss every day. [N]% of them have the gums of someone who doesn't." (use your own clinic's data)
 
 **2. The simple, memorable phrase**
 - "Same is lame" — 3 words that capture an entire framework
 - "Help, not hype" — 3 words that redefine marketing
-- Application for [your brand]: "Reasoning, not keywords" — 3 words that capture [your brand]'s difference
+- Application for [your brand]: "Framework > Prompt" (AI Social Media Manager) — a short phrase that captures the brand's difference
 
 **3. The unexpected concrete example**
 - He never talks about theory without a real example, often from unexpected industries
 - A "nice" debt collection agency, a restaurant with playing cards
-- Application for [your brand]: Use real-world examples that surprise: "A pizza place in Naples has a Talk Trigger. Your hiring process doesn't."
+- Application for [your brand]: Use real-world examples that surprise: "A pizza place in Naples has a Talk Trigger. Does your quote process have one?" (manufacturing supplier)
 
 **4. The numerical framework**
 - 4-5-6 (Talk Triggers), 3 types (Youtility), 6 pieces (Time to Win)
 - Numbers create memorable structure and set expectations
-- Application for [your brand]: "The 3 reasons your ATS is losing you candidates"
+- Application for [your brand]: "The 3 reasons your online shop's returns cost more than its deliveries" (logistics company)
 
 ### Recurring Patterns
 
@@ -317,9 +319,9 @@ Baer often opens with data that violates expectations:
 > **"Nobody says 'let me tell you about this perfectly adequate experience I had last night.'"**
 
 ### Quotable Concepts for [Your Brand]
-- "Is your hiring process adequate? Adequate isn't enough. Same is lame."
-- "Reasoning, not keywords. In 3 words, everything you need to know about how NOT to recruit in 2026."
-- "73% of candidates are screened out by a keyword algorithm. Word-of-mouth among candidates? 'Don't apply there, their system rejects you over a comma.'"
+- "Is your customer service adequate? Adequate isn't enough. Same is lame."
+- "Nobody tells a friend about an invoice that arrived on time. They tell them about the accountant who called before the deadline." (accounting firm)
+- "Word-of-mouth works both ways. One parcel left in the rain becomes 'don't order from them, it'll arrive soaked.'" (logistics company)
 
 ---
 
@@ -328,9 +330,9 @@ Baer often opens with data that violates expectations:
 ### Books
 | Title | Year | Focus | Relevance for [your brand] |
 |-------|------|-------|-----------------------------|
-| **The Time to Win** | 2023 | Speed as a CX strategy | **Essential** — speed is [your brand]'s core |
+| **The Time to Win** | 2023 | Speed as a CX strategy | **Essential** — if speed is your brand's core |
 | **Talk Triggers** (with Daniel Lemin) | 2018 | Strategic word-of-mouth | **Essential** — creating experiences that generate referrals |
-| **Hug Your Haters** | 2016 | Criticism management and customer service | **Very useful** — handling objections about AI/recruiting |
+| **Hug Your Haters** | 2016 | Criticism management and customer service | **Very useful** — handling objections and public criticism |
 | **Youtility** | 2013 | Useful marketing > noisy marketing | **Very useful** — content marketing philosophy |
 | **The NOW Revolution** (with Amber Naslund) | 2011 | Social media and business | Useful — social strategy foundations |
 
@@ -349,8 +351,8 @@ Baer often opens with data that violates expectations:
 - **Instagram**: @jaybaer
 
 ### For [Your Brand] — Priority Resources
-1. **Talk Triggers** (book) — For designing experiences that generate word-of-mouth among Italian SMEs
-2. **The Time to Win** (book) — For positioning AI speed as a competitive advantage in CX
+1. **Talk Triggers** (book) — For designing experiences that generate word-of-mouth among your customers
+2. **The Time to Win** (book) — For positioning speed as a competitive advantage in CX
 3. **Convince & Convert blog** — Updated articles on content marketing and customer experience
 
 ---

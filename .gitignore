@@ -1,7 +1,16 @@
-# Brand privati
-brands/mastrohr/
-brands/alphastock/
-brands/filippo-de-pretto/
+# Brands: only the demo brand is public. Every other brand folder stays local.
+brands/*
+!brands/ai-social-media-manager/
+# Remix reports describe other people's posts: keep them local, also for the demo brand
+brands/*/content-library/remixes/
+
+# Local, personal context and notes (not for the public repo)
+CLAUDE.local.md
+experts/meme/
+
+# Claude Code local files
+.claude/settings.local.json
+.claude/.cc-writes/
 
 # macOS
 .DS_Store

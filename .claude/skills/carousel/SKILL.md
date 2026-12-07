@@ -1,6 +1,6 @@
 ---
 name: carousel
-description: Genera un carousel LinkedIn (PDF document post) per il brand attivo. Usa quando l'utente vuole creare un carousel o trasformare un post esistente in carousel.
+description: Generate a LinkedIn carousel (PDF document post) for the active brand. Use when the user wants to create a carousel or turn an existing post into a carousel.
 user-invocable: true
 argument-hint: [topic or "from post [slug]"] [--slides N] [--persona name]
 allowed-tools: Read, Write, Glob, Grep, WebSearch, WebFetch
@@ -58,13 +58,16 @@ Summarize findings into:
 - 1-2 original angles from the research
 - Patterns from viral carousels (what works, what to avoid)
 
-**Note**: if research doesn't produce relevant results, proceed with generation based on sector knowledge.
+**Note**: if research doesn't produce relevant results, proceed without external statistics: the carousel rests on the brand's first-hand detail, and every number still needs a source.
 
 ### Step 4 — Parse Arguments
 The user provides a topic (required) and optionally:
-- `--slides N` (4-10): number of slides. Default: 6
+- `--slides N` (5-15): number of slides. Default: 9 (the 9-12 range performs best in 2026 data; under 5 is the weakest)
 - `--persona name`: target persona. Default: auto-select
 - `--pillar N`: content pillar. Default: auto-select
+
+### Step 4b — Collect First-Hand Material (substance test)
+Before writing any slide, run the substance test (`framework/ai-detection-signals.md` section 2): at least one detail only the brand or author could know (S1), a point of view (S2), a stake (S3). Look in the user's brief, the brand files, the brand's published posts and `brands/[brand]/ai-calibration.md` if it exists. If S1 is missing, ask the user one or two concrete questions now. If they want a draft anyway, use visible `[TO CONFIRM: ...]` placeholders. Never invent numbers, cases or quotes.
 
 ### Step 5 — Generate Carousel Content
 Create the carousel following this structure:
@@ -95,8 +98,8 @@ Rules for content slides:
 - Alternate between data slides, insight slides, and actionable slides
 
 **Slide N — CTA (The Close)**
-- Recap the key takeaway in one sentence
-- Clear CTA: follow, comment, save, share, or "link in comments"
+- End on the most useful fact, decision or next step from the slides (not a moral or a recap slogan)
+- One CTA only: save, follow, or one question specific to this carousel. Never "comment KEYWORD to get the PDF", "tag a colleague" or "Agree?" (LinkedIn deprioritizes engagement bait since March 2026)
 - Author name/handle and brand logo
 - Optional: teaser for related content
 
@@ -107,33 +110,32 @@ For each slide, add two visual options after the text content:
 
 ### Step 6 — Write the Companion Caption
 Write the LinkedIn caption that accompanies the carousel:
-- 2-4 sentences that complement (not repeat) the carousel content
-- Include a question to drive comments
-- "Link in comments" if applicable
-- 3-5 hashtags at the end
+- 2-4 sentences that complement (not repeat) the carousel content, with the hook in the first ~140 characters
+- At most one question, specific to this carousel, or none
+- A link only if the click is the goal, in the caption or the first comment, chosen on purpose
+- 0-2 hashtags at the end
 
 ### Step 7 — Verify Quality
 Check every point:
-- [ ] Cover slide hooks in <3 seconds?
+- [ ] Does the cover title fit in 10 words and name the reader's situation?
 - [ ] One clear idea per slide?
 - [ ] Max 40 words per slide?
 - [ ] Logical flow from slide to slide?
 - [ ] Data/statistics are accurate with source?
 - [ ] Brand voice is consistent?
-- [ ] CTA is clear and natural?
-- [ ] 4-10 slides total?
+- [ ] At most one CTA, free of engagement bait?
+- [ ] 9-12 slides (or a stated reason for fewer; never under 5)?
+- [ ] At least one slide with a first-hand detail from the brand or the user?
+- [ ] Proofread: the PDF can't be edited after posting?
 - [ ] Caption is ready?
 - [ ] Self-identification: does the target persona see themselves in slide 2's problem?
 - [ ] The hero is the reader, not the brand?
 
-**AI Detection Check** (refer to `framework/ai-detection-signals.md`):
-- [ ] No Tier 1/Tier 2 red-flag words in slide text or caption?
-- [ ] No AI-typical phrases ("In today's fast-paced world", "Let's dive in", etc.)?
-- [ ] Slide titles are punchy and concrete, not generic buzzwords?
-- [ ] Caption uses contractions and natural language?
-- [ ] Not everything grouped in perfect 3s — vary the structure?
-- [ ] Includes specific/concrete details, not just vague claims?
-- [ ] Passes the "would a human write this on a whiteboard?" test?
+**AI Check** (`framework/ai-detection-signals.md`, sections 6-7):
+- Run the humanization pass (section 6) on slide text and caption.
+- Apply the Pre-publish AI check (section 7) as the per-format table says for `/carousel`: items 1, 2, 3, 5, 6, 7, 9, 12 on slides and caption, item 10 on Italian slides and caption; items 4 and 8 on the caption only. Quote the failing line for any "no" and fix it.
+- At least one slide carries a detail only the brand or author could know (substance test, section 2). Never invent numbers or cases to fill a slide; use a visible `[TO CONFIRM: ...]` placeholder and ask.
+- Slide titles in sentence case (no Title Case in Italian), no arrow or emoji bullets, no "—".
 
 ### Step 8 — Present the Carousel
 Present the finished carousel with these metadata:
@@ -146,7 +148,7 @@ Present the finished carousel with these metadata:
 **Pillar**: [number and name]
 **Persona target**: [name]
 **Brand level**: [0-4]
-**Funnel**: [TOFU/MOFU/BOFU]
+**Funnel**: [TOFU/MOFU/BOFU/BRAND]
 **Research sources**: [list of sources used]
 
 ---
@@ -224,7 +226,7 @@ slides: N
 pillar: N
 persona: name
 brand_level: N
-funnel: TOFU|MOFU|BOFU
+funnel: TOFU|MOFU|BOFU|BRAND
 topic: "short description"
 sources: []
 status: draft
@@ -239,22 +241,22 @@ After presentation, offer:
 4. "Want to adjust the number of slides?"
 
 ## Language Behavior
-- Read the `Language:` field from the brand's `brand-voice.md`
+- Read the language from the brand's `brand-voice.md` (a `Language:` field or a `Language` heading)
 - If not specified, use the language of the conversation
 - Generate all carousel content in the detected/specified language
 - If the user is speaking a language different from the brand's configured language, ask for confirmation before switching
 
 ## Invocation Examples
-- `/carousel "5 mistakes in content marketing"` — generate a 6-slide carousel on the topic
+- `/carousel "5 mistakes in content marketing"` — generate a 9-slide carousel on the topic (default)
 - `/carousel "AI trends 2026" --slides 8` — generate an 8-slide carousel
-- `/carousel from post 2026-02-10-screening-ai` — transform existing post into carousel
+- `/carousel from post 2026-03-30-ai-marketing-paradox` — transform existing post into carousel
 - `/carousel "lead generation" --persona marco --pillar 2` — targeted carousel
 
 ## Important Notes
 - LinkedIn carousels are uploaded as PDF documents (document posts)
 - Optimal ratio: 4:5 (1080x1350px) or 1:1 (1080x1080px). 4:5 takes more feed space
-- Carousels get ~6.1% avg engagement rate — higher than most other formats
-- Sweet spot: 6-10 slides. Engagement drops after 10+ slides
+- Document posts had the highest engagement rate of any format in 2025 Company Page data (about 7%); see the format table in `framework/linkedin-playbook.md`. Small accounts get little or no carousel reach premium
+- Slide count: 9-12 is the best-performing range in 2026 data; under 5 is the weakest; 13+ is fine if every slide earns its place
 - The first slide IS the thumbnail in the feed — it must hook on its own
 - Each slide must be self-contained enough to make sense if screenshotted
-- Document posts increase dwell time, which LinkedIn's algorithm rewards heavily
+- LinkedIn's ranker predicts whether a member will read for a long time or skip; a carousel that earns every swipe works with that (weights are not published)

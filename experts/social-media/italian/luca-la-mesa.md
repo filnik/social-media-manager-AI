@@ -91,12 +91,12 @@ With 14,500+ students, La Mesa demonstrates that teaching is the most scalable w
 
 **Case study #MioCapitano (AS Roma)**: When Totti reached historic milestones, the team reacted within minutes with perfectly branded emotional content. Result: viral engagement, spontaneous media coverage.
 
-**For [your brand]**: React in real time to:
-- News about AI and the future of work
-- New HR/labor regulations in Italy
-- Employment statistics published by ISTAT
-- Industry HR events (forums, conferences)
-- "Viral" moments related to the world of work (viral LinkedIn posts on hiring/layoffs)
+**For [your brand]**: React in real time to events in your own industry. Examples:
+- AI Social Media Manager: a new Claude model or Claude Code release, a LinkedIn algorithm change
+- Accounting firm: a new tax rule or deadline extension, new data from the national statistics office
+- Logistics company: a fuel price spike, a transport strike, the Black Friday peak
+- Industry events (trade fairs, conferences)
+- "Viral" moments in your niche (a LinkedIn post everyone in your sector is commenting on)
 
 ### Framework 3: The Editorial Plan Strategy
 
@@ -121,7 +121,7 @@ With 14,500+ students, La Mesa demonstrates that teaching is the most scalable w
 3. Current case studies show what works NOW, not what worked 5 years ago
 4. Students can replicate immediately
 
-**For [your brand]**: Every educational piece of content should include a real case study. Not "here's how AI screening works" but "here's how company X found the perfect candidate in 2 hours with AI reasoning."
+**For [your brand]**: Every educational piece of content should include a real case study. Instead of "how route optimization works", tell how a specific bakery chain cut its morning delivery time by 40 minutes once routes were planned the night before (with the client's permission and real numbers).
 
 ### Framework 5: The Sport-to-Brand Strategy
 
@@ -139,36 +139,36 @@ With 14,500+ students, La Mesa demonstrates that teaching is the most scalable w
 
 ### 1. Strategy before tools
 Before creating content, [your brand] must be clear on:
-- **Objective**: lead generation of HR managers at Italian SMBs
-- **Target**: Francesca (HR Director), Marco (CEO), Sara (TA Specialist)
-- **Positioning**: "AI reasoning for those tired of keyword matching"
+- **Objective**: e.g., lead generation of small business owners for an accounting firm, or GitHub stars and contributors for the AI Social Media Manager demo brand
+- **Target**: the brand's personas (from `audience-personas.md`)
+- **Positioning**: the brand's one-line positioning (from `brand-voice.md`)
 - **Editorial plan**: defined pillars, calendar, formats, tone
 - Only THEN decide: what kind of LinkedIn post? Which video format?
 
-### 2. Real-time marketing for HR-tech
-The HR sector constantly generates news and trends to react to:
-- New ISTAT data on employment/unemployment -> immediate post with insight
-- New labor regulations -> "What changes for your screening?"
-- AI news (new models, regulation) -> "How this impacts recruiting"
-- Viral LinkedIn post on a hiring/layoff -> quick and smart commentary
+### 2. Real-time marketing in your industry
+Every sector constantly generates news and trends to react to:
+- New national data on your market (e.g., small business payment times for an invoicing SaaS) -> immediate post with insight
+- New regulations -> "What changes for your invoices?" (invoicing SaaS) or "What changes for your lease?" (law office)
+- AI news (new models, regulation) -> "How this changes the drafts the framework writes" (AI Social Media Manager)
+- Viral LinkedIn post in your niche -> quick and smart commentary
 - **Rule**: have templates ready to react in under 1 hour
 
 ### 3. Real case studies as primary content
 Don't talk about your brand in the abstract. Tell case studies:
-- "Company X screened 500 CVs in 3 hours with [your brand]. Before, it took 3 weeks."
-- "Sara found a candidate that her ATS had discarded. Why? The CV didn't have the keyword 'project management' but described exactly that competency."
+- "A 6-person agency used to spend 3 days a month chasing invoices. With [your brand] it's down to one morning." (invoicing SaaS)
+- "A patient told us she'd postponed her check-up for two years because she was afraid of the bill. We now publish our prices on the website." (dental clinic)
 - Case studies are the most convincing format for B2B decision makers
 
 ### 4. Cross-sector for inspiration
 Look at what sports, luxury, and entertainment brands do on social:
-- How AS Roma creates emotional engagement -> [your brand] creates engagement with HR frustrations
-- How FENDI tells behind-the-scenes stories -> [your brand] tells behind-the-scenes of the startup
-- How a 90th-minute goal generates virality -> a counterintuitive insight about HR generates shares
+- How AS Roma creates emotional engagement -> a local gym creates engagement around members' first pull-up
+- How FENDI tells behind-the-scenes stories -> a manufacturing supplier shows the night shift preparing an urgent order
+- How a 90th-minute goal generates virality -> a counterintuitive insight about your industry generates shares
 
 ### 5. Data as content
 La Mesa's data-driven approach suggests:
-- Share real performance data (completed screenings, time saved)
-- Publish micro-reports with surprising numbers about Italian HR
+- Share real performance data (parcels delivered on time, hours saved, drafts generated)
+- Publish micro-reports with surprising numbers about your sector
 - Use graphics with statistics as a content format (highly shareable)
 
 ## Hook and Virality Techniques
@@ -178,27 +178,27 @@ La Mesa's data-driven approach suggests:
 **1. The Real Case Study Hook**
 Start with a concrete result from a well-known brand.
 - Pattern: "[Well-known brand] achieved [impressive result] with [specific strategy]"
-- **For [your brand]**: "An 80-employee company halved their selection time in 1 week. Here's how."
+- **For [your brand]**: "An 80-employee manufacturer halved the time it takes to send a quote, in one week, by changing who approves the price." (manufacturing supplier)
 
 **2. The ISTAT/Report Data Hook**
 Current data that creates urgency.
 - Pattern: "[Current data point] — here's what it means for you"
-- **For [your brand]**: "The turnover rate at Italian SMBs has risen to 25%. It costs more than you think."
+- **For [your brand]**: "Small businesses in [country] now wait [N] days on average to get paid, according to [source]. For a firm billing 20,000 euros a month, that is [M] euros sitting in other people's accounts." (invoicing SaaS; fill in a real, cited figure)
 
 **3. The Real-Time Hook**
 React to breaking news.
 - Pattern: "[Today's news] -> What changes for [your industry]"
-- **For [your brand]**: "The EU approved the AI Act. Here's what changes for recruiting."
+- **For [your brand]**: "LinkedIn changed how it ranks posts this week. We reran last month's drafts through the new rules to see which ones would still work." (AI Social Media Manager)
 
 **4. The Before/After with Numbers Hook**
 Show the transformation with real numbers.
 - Pattern: "Before: [situation with numbers]. After: [result with numbers]"
-- **For [your brand]**: "Before: 200 CVs, 3 weeks, 0 right candidates. After: 200 CVs, 3 hours, 5 perfect candidates."
+- **For [your brand]**: "Before, our members booked classes by phone and 1 in 5 slots went empty. Since the app opened bookings, empty slots are down to 1 in 12." (local gym, with your real numbers)
 
 **5. The Unexpected Cross-Sector Hook**
 Connect your industry to an example from a completely different sector.
-- Pattern: "What [non-HR brand] teaches us about [HR topic]"
-- **For [your brand]**: "What Netflix teaches us about recruitment (spoiler: it's about the algorithms)"
+- Pattern: "What [brand from another sector] teaches us about [your topic]"
+- **For [your brand]**: "What Formula 1 pit stops taught us about loading a delivery van" (logistics company)
 
 ### La Mesa's content structural patterns
 
@@ -244,10 +244,10 @@ Connect your industry to an example from a completely different sector.
 
 ### Adaptable phrases for your brand
 
-- "Strategy first, then the post. [your brand] has a clear strategy: freeing HR from busywork. Every piece of content serves this objective."
-- "When new ISTAT employment data comes out, [your brand] is ready with a comment in under 1 hour."
-- "We don't tell you how [your brand] works. We tell you how company X solved their screening problem."
-- "Netflix changed the way we choose movies with algorithms. [your brand] changes the way you choose candidates."
+- "Strategy first, then the post. [your brand] has one objective this year (e.g., an accounting firm: 20 new small business clients from LinkedIn), and every piece of content is checked against it."
+- "When the new tax deadlines are published, [your brand] is ready with a comment in under 1 hour." (accounting firm)
+- "Instead of explaining how [your brand] works, tell how one client solved one problem with it, using their numbers." (any B2B brand)
+- "Netflix changed the way we choose movies with recommendations. A clinic that sends each patient the one check-up they're due for borrows the same idea." (dental clinic)
 
 ## Key Resources
 

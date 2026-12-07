@@ -100,8 +100,8 @@ Personal branding isn't "selling yourself" — it's building an authentic and re
 **Bandiera's infotainment techniques**:
 
 1. **Opening with irony** — Never start with the main point. Start with a joke, a paradox, an ironic observation that captures attention
-2. **The surprising data + the punchline** — Present a serious data point, then comment on it with irony. "73% of HR professionals read CVs by hand. The remaining 27% are lying."
-3. **The unexpected analogy** — Connect your technical topic to something everyday and funny. "Keyword-based CV screening is like choosing a restaurant by only reading the sign"
+2. **The surprising data + the punchline** — Present a serious data point, then comment on it with irony. "73% of small businesses say they post on social media every week. The remaining 27% are telling the truth." (numbers illustrative)
+3. **The unexpected analogy** — Connect your technical topic to something everyday and funny. "Judging a supplier by its website is like choosing a restaurant by only reading the sign"
 4. **The smart provocation** — Make a provocation that stimulates debate. Not offensive, but stimulating
 5. **The closing twist** — After delivering value, close with a punchline or observation that flips the perspective
 

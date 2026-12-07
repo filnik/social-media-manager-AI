@@ -13,7 +13,7 @@
 
 **Best formats**: Reflective LinkedIn posts, X threads, "before/after" carousels
 
-**Example**: "I stopped writing prompts. I started building systems. Here's why."
+**Example**: "My LinkedIn prompts kept producing the same post, so I moved the rules into files the model reads every time."
 
 ---
 
@@ -61,7 +61,7 @@
 
 **Best formats**: LinkedIn storytelling posts, vlog-style videos
 
-**Example**: "I spent weeks reading everything about 60 content creators. Here's the thing that surprised me the most."
+**Example**: "What I got wrong in the first version of the 60 expert profiles: [TO CONFIRM: the real mistake and how it showed up]"
 
 ---
 
@@ -69,11 +69,11 @@
 
 | Day | Pillar | Format |
 |-----|--------|--------|
-| Monday | Framework > Prompt | Reflective LinkedIn post |
 | Tuesday | 60 Experts | Carousel (one expert's framework) |
 | Wednesday | How It Works | Tutorial / how-to |
-| Thursday | Behind the Scenes | Storytelling post |
-| Friday | Mix / Community | Q&A responses, contribution highlights |
+| Thursday | Framework > Prompt or Behind the Scenes (alternate weeks) | Reflective or storytelling post |
+
+Default: 3 posts a week (the playbook's 2-4 range). Optional extra slot when there is something real to share: Q&A answers or contribution highlights.
 
 ## Distribution by Pillar
 

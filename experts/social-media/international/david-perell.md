@@ -77,7 +77,7 @@ Unlike content marketing gurus (Gary Vee, Neil Patel) or persuasive copywriters,
 - Write about every aspect of your monopoly: people, concepts, history
 
 **Practical application for [your brand]:**
-The Personal Monopoly for [your brand] could be: **"The intersection of AI reasoning, SMBs, and the ironic demystification of traditional recruiting."** No other HR-tech player combines: (1) AI with real reasoning (not keyword matching), (2) exclusive focus on SMBs, (3) infotainment communication with irony and value. This should be written everywhere, repeatedly, from different angles.
+For the AI Social Media Manager demo brand, the Personal Monopoly could be: **"The intersection of Claude Code, knowledge engineering, and social content that doesn't read as AI-written."** Few projects combine: (1) a coding agent used as a writing system, (2) 60 expert profiles and templates stored as plain files, (3) open source, so anyone can read and fork the rules. A dental clinic's monopoly might instead be "anxious patients + evening hours + plain explanations of costs". Whatever yours is, write it everywhere, repeatedly, from different angles.
 
 ---
 
@@ -94,9 +94,10 @@ Every piece of content is evaluated on three dimensions:
 **Balance is key.** Content that feels stale is almost always lacking in one of these three dimensions.
 
 **Application for [your brand]:**
-- **Personal:** Real stories of frustrated recruiters, ghosted candidates, founders who can't sleep because they can't find people
-- **Observational:** "73% of CVs get rejected by ATS for missing keywords - but the best candidate often doesn't use the right keywords." Patterns your target recognizes but can't articulate
-- **Playful:** Recruiting memes, absurd analogies ("Searching for talent with keyword matching is like searching for your soulmate by filtering only for height"), ironic tone
+Example: a logistics company that delivers for small retailers.
+- **Personal:** Real stories of drivers stuck at a closed loading dock, a shop owner waiting for Christmas stock, the founder who covered a route himself when two drivers were sick
+- **Observational:** "Most failed deliveries we see happen between 12 and 2, when the shop owner is at lunch." Patterns your target recognizes but can't articulate (use your own numbers)
+- **Playful:** Delivery memes, absurd analogies ("Planning routes by postcode alone is like seating a wedding by alphabetical order"), ironic tone
 
 ---
 
@@ -127,7 +128,7 @@ Phase 3: EDITORS
 **Famous example:** James Clear wrote weekly articles on habits for 5 years, using feedback to refine ideas, until he compiled them into "Atomic Habits."
 
 **Application for [your brand]:**
-Before writing a long article on "Why SMBs can't find talent," test the thesis as a short LinkedIn post. If it generates comments and shares, it's ready to become an in-depth article. If it generates silence, reformulate the angle.
+Before writing a long article on "Why small businesses get paid late" (for a B2B invoicing SaaS), test the thesis as a short LinkedIn post. If it generates comments and shares, it's ready to become an in-depth article. If it generates silence, reformulate the angle.
 
 ---
 
@@ -145,7 +146,7 @@ Before writing a long article on "Why SMBs can't find talent," test the thesis a
 > Write your best ideas --> Like-minded people find you --> Unexpected opportunities materialize --> Opportunities generate new ideas --> Repeat
 
 **Application for [your brand]:**
-The founders of [your brand] should write regularly on LinkedIn about: (1) the real problems of recruiting in SMBs, (2) how AI is changing the rules of the game, (3) real success stories and failures. This writing attracts exactly the target: HR managers and SMB entrepreneurs who recognize themselves in those problems.
+The founders of [your brand] should write regularly on LinkedIn about: (1) the real problems their customers face (for an accounting firm: cash flow, deadlines, the first tax audit), (2) how their industry is changing, (3) real success stories and failures. This writing attracts exactly the target: the small business owners who recognize themselves in those problems.
 
 ---
 
@@ -166,7 +167,7 @@ The founders of [your brand] should write regularly on LinkedIn about: (1) the r
 - **E**ffective: it's useful for your writing
 
 **Application for [your brand]:**
-Every conversation with clients, every objection in a sales call, every candidate feedback is material for content. Create a Slack/Notion channel where the whole team can drop "content nuggets" in real time.
+Every conversation with clients, every objection in a sales call, every support ticket is material for content. Create a Slack/Notion channel where the whole team can drop "content nuggets" in real time.
 
 ---
 
@@ -200,7 +201,7 @@ Use CRIBS as an internal checklist before publishing any content. Have someone o
 **The metaphor:** As a child, Perell built airports with toy models. Instead of drawing a control tower, he placed a shiny dime on the floor and "the entire airport came to life." The same is true for writing: find your shiny dime and everything else organizes around it.
 
 **Application for [your brand]:**
-Don't write "Everything About AI Recruiting." Write: "Why the best candidate for your SMB probably doesn't use the word 'proactive' in their CV." One precise, visualizable idea that captures attention.
+Don't write "Everything About Gym Membership Retention." Write: "Why members who skip their third week rarely come back in the fourth." One precise, visualizable idea that captures attention.
 
 ---
 
@@ -225,10 +226,10 @@ Twitter/LinkedIn (discovery)
 
 **Application for [your brand]:**
 1. LinkedIn as the discovery platform (daily founder posts)
-2. Newsletter/free mini-course on "How to Hire Your First Employee with AI" as a bridge to email
+2. Newsletter/free mini-course as a bridge to email (for the AI Social Media Manager demo brand: "5 Days to Your First Brand Setup with Claude Code")
 3. Community/group as a trust-building space
 4. The product (the platform) as a natural conversion
-5. Every SMB that hires well with [your brand] becomes a case study that feeds step 1
+5. Every user who publishes well with [your brand] becomes a case study that feeds step 1
 
 ---
 
@@ -236,24 +237,24 @@ Twitter/LinkedIn (discovery)
 
 ### 1. Building the Personal Monopoly for [your brand]
 
-**The formula:** AI reasoning (not keywords) + SMBs + infotainment communication = no direct competitors.
+**The formula:** [what you do differently] + [who it's for] + [how you talk] = no direct competitors. Example for the AI Social Media Manager demo brand: expert knowledge in files + people who already use Claude Code + build-in-public tone.
 
 **Concrete actions:**
-- Define in one sentence: "[your brand] is the only recruiting platform that reasons like a headhunter but costs like software, built for SMBs"
-- Write about every aspect of this monopoly: AI, SMBs, broken recruiting, human stories
-- Don't try to please everyone. Polarize: "Keyword matching is dead. Here's why."
+- Define in one sentence: "[your brand] is the [category] that [specific difference], built for [specific audience]". For a B2B invoicing SaaS: "invoicing software that chases late payments for you, built for agencies under 30 people"
+- Write about every aspect of this monopoly: the method, the audience, the problem, human stories
+- Don't try to please everyone. Take a clear position and defend it (e.g., a gym: "We closed the cardio room and nobody asked for it back.")
 - Give yourself 12-18 months to crystallize the positioning in the market's mind
 
-### 2. Using the POP Framework to Balance Infotainment and Value
+### 2. Using the POP Framework to Balance Entertainment and Value
 
-**Personal:** The founders tell real stories -- how they discovered that keyword recruiting doesn't work, the failures before [your brand], conversations with frustrated HR managers.
+**Personal:** The founders tell real stories. For the AI Social Media Manager demo brand: why single prompts stopped working, the first version that didn't work, conversations with marketers who spent more time editing AI drafts than writing.
 
-**Observational:** Data and patterns your target lives but can't explain:
-- "50% of SMBs have never used an ATS"
-- "The companies that hire fastest aren't the ones with the most applicants, but the ones with the clearest processes"
+**Observational:** Data and patterns your target lives but can't explain (fill with your own numbers):
+- Manufacturing supplier: "[N]% of our rush orders come from clients who placed a regular order the week before"
+- Law office: "The clients who settle fastest aren't the ones with the strongest case, but the ones who kept every email"
 
-**Playful:** The infotainment that sets you apart:
-- "The perfect CV doesn't exist. But the perfect candidate for your company does -- your ATS just rejected them because they didn't write 'team player'"
+**Playful:** The humor that sets you apart:
+- Dental clinic: "Patients floss with great dedication in the 48 hours before their appointment, and we can tell"
 - Memes, pop culture analogies, conversational tone
 
 ### 3. Founder Writing as an Audience Engine
@@ -268,17 +269,17 @@ Perell demonstrates that the founder who writes regularly becomes the face of th
 
 **Phase 1 (Months 1-3): Seeding**
 - Publish pure-value content without asking for anything in return
-- Identify the 50 most relevant LinkedIn profiles (SMB HR managers, labor consultants, founders) and engage with their content
-- Launch a free email mini-course: "5 Days to Revolutionize Recruiting at Your SMB"
+- Identify the 50 most relevant LinkedIn profiles (for an accounting firm: small business owners, bank relationship managers, business consultants) and engage with their content
+- Launch a free email mini-course: "5 Days to Get Your Small Business Books in Order"
 
 **Phase 2 (Months 3-6): Cultivation**
 - Launch the weekly newsletter with exclusive insights
-- Create a community (Slack, LinkedIn group) for SMB HR managers
+- Create a community (Slack, LinkedIn group) for your core audience (e.g., owners of businesses under 20 people)
 - Start collecting success stories (even small ones)
 
 **Phase 3 (Months 6-12): Harvesting**
-- Case studies become your flywheel: every satisfied SMB = content + referral
-- Founders get invited as guests on HR podcasts
+- Case studies become your flywheel: every satisfied client = content + referral
+- Founders get invited as guests on industry podcasts
 - The community becomes self-sustaining with discussions and shares
 
 ---
@@ -331,20 +332,22 @@ Gather ideas, facts, and stories in a single document. Collect, collect, then se
 ### Application for [your brand] -- LinkedIn Post Example
 
 ```
-HOOK: "We analyzed 10,000 hiring processes in SMBs.
-The result? The best candidate was rejected in 34% of cases."
+Example brand: a B2B invoicing SaaS. Numbers in brackets come from your own data.
 
-TENSION: "Not because they weren't good enough. But because their CV didn't contain
-the right keywords. The paradox of modern recruiting: the tools designed
-to find talent have become the main obstacle."
+HOOK: "We looked at [N] overdue invoices from our customers last year.
+[M]% of them were paid within 3 days of the first reminder."
 
-SHINY DIME: "Keyword matching is the equivalent of choosing
-a restaurant only by the name of the dish, without tasting anything."
+TENSION: "Most of our customers wait until day 30 to send that reminder,
+because chasing money feels rude. So the invoice sits there
+and the client assumes nobody is counting."
 
-DEVELOPMENT: [Data, real example, how reasoning AI solves the problem]
+SHINY DIME: "A payment reminder works like a dentist's recall card:
+people pay when they're reminded, and almost never on their own."
 
-CTA: "If you want to see how recruiting without keywords works,
-the link is in the first comment."
+DEVELOPMENT: [Data, a real customer example, how automatic reminders change the timing]
+
+CTA: "If you want the reminder template our customers use most,
+it's in the first comment."
 ```
 
 ---

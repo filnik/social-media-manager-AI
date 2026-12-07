@@ -75,10 +75,10 @@ Vignali embodies the "digital nomad" concept before it went mainstream. Digital 
 | Inspiration + Entertainment | Success storytelling with humor | Virality |
 | Info + Inspiration + Entertainment | The perfect combination | Maximum impact |
 
-**For [your brand]**: The required infotainment tone is exactly the **Information + Entertainment** combination (+ Inspiration when showing results):
-- **Info**: real insights on recruiting, data, best practices
-- **Entertainment**: irony about absurd HR situations, memes, POV
-- **Inspiration**: stories of HR pros who solved the problem, before/after
+**For [your brand]**: An infotainment tone is exactly the **Information + Entertainment** combination (+ Inspiration when showing results). Example for a local gym:
+- **Info**: real insights on training, data, best practices
+- **Entertainment**: irony about absurd gym situations (the person who films every set, the January crowd), memes, POV
+- **Inspiration**: stories of members who got back in shape, before/after
 
 ### Framework 2: The Community-to-Business Model
 
@@ -96,7 +96,7 @@ Vignali embodies the "digital nomad" concept before it went mainstream. Digital 
 
 **The "string of pearls" strategy**: Impact people individually, one person at a time. Every genuine relationship in the community becomes a "pearl" that, together, forms a string of immeasurable value.
 
-**For [your brand]**: Build a community of Italian HR professionals (e.g., LinkedIn/Slack group) where they share best practices, frustrations, and solutions. Listen to needs -> create content and product features based on those real needs.
+**For [your brand]**: A B2B invoicing SaaS can build a community of small business owners (e.g., LinkedIn/Slack group) where they share best practices, frustrations, and solutions about getting paid. Listen to needs -> create content and product features based on those real needs.
 
 ### Framework 3: SEO as "Content Monopoly"
 
@@ -110,7 +110,7 @@ Vignali embodies the "digital nomad" concept before it went mainstream. Digital 
 4. **Monitor and update** — content that ranks needs maintenance and updates
 5. **Accumulate properties** — more ranked keywords = more compound traffic = more leads
 
-**For [your brand]**: Keywords like "automated CV screening", "SMB recruitment software", "how to hire faster", "AI for HR". Every well-ranked article automatically generates leads for months/years.
+**For [your brand]**: For a law office, keywords like "commercial lease termination", "how to collect an unpaid invoice", "supplier contract template", "non-compete clause". Every well-ranked article automatically generates leads for months/years.
 
 ### Framework 4: The Marketers Launch Model
 
@@ -138,32 +138,32 @@ Vignali embodies the "digital nomad" concept before it went mainstream. Digital 
 4. **Online + Offline** — Marketers World (offline) + online community = complete ecosystem
 5. **Events are not a cost — they're an investment** in community and brand
 
-**For [your brand]**: Organize an annual "HR Tech Day" for SMB HR professionals in Italy. Even a small event (50-100 people) can create a loyal community. Online: monthly webinars with Italian HR experts.
+**For [your brand]**: A manufacturing supplier can organize an annual open day at the plant for its customers' engineers and buyers. Even a small event (50-100 people) can create a loyal community. Online: monthly webinars with the company's technicians.
 
 ## How to Apply to Your Brand
 
 ### 1. The 3 I's applied to your brand
-Every piece of [your brand] content must pass the 3 I's test:
-- **Information**: "Does the HR professional learn something useful from this content?"
-- **Inspiration**: "Does the HR professional feel driven to act after this content?"
-- **Entertainment**: "Does the HR professional enjoy/smile reading/watching this content?"
+Every piece of [your brand] content must pass the 3 I's test (example for a dental clinic):
+- **Information**: "Does the patient learn something useful from this content?"
+- **Inspiration**: "Does the patient feel driven to book the check-up after this content?"
+- **Entertainment**: "Does the patient enjoy/smile reading/watching this content?"
 
-The infotainment required by the plan is literally **Info + Entertainment**. Every post must inform AND entertain. The best posts also add Inspiration.
+Infotainment is literally **Info + Entertainment**. Every post must inform AND entertain. The best posts also add Inspiration.
 
-### 2. Community of Italian HR professionals
-Following the Marketers model, [your brand] could:
-- Create a LinkedIn or Slack group for SMB HR professionals in Italy
+### 2. Community of your customers
+Following the Marketers model, an accounting firm could:
+- Create a LinkedIn or Slack group for the freelancers and small business owners it serves
 - Offer free value: templates, checklists, practical guides
-- Organize monthly online meetups on HR topics
+- Organize monthly online meetups on tax and cash-flow topics
 - Listen to real problems -> use them for content and product development
 - Community members become the first clients and ambassadors
 
 ### 3. SEO for organic lead generation
 Apply Vignali's "Content Monopoly":
-- Create 10-15 long-form articles optimized for Italian HR keywords
-- "How to reduce selection time in SMBs"
-- "CV screening software: complete 2026 guide"
-- "AI for recruiting: how it works and when you need it"
+- Create 10-15 long-form articles optimized for your sector's keywords. Example for the AI Social Media Manager framework:
+- "How to write LinkedIn posts with Claude Code"
+- "Brand voice document: complete 2026 guide with template"
+- "AI content that doesn't sound like AI: how to check a draft"
 - Every ranked article generates leads for months
 
 ### 4. The launch model for features/products
@@ -174,10 +174,10 @@ When [your brand] launches a new feature or makes an offer:
 - Post-launch: excellent onboarding, customer community
 
 ### 5. Bootstrap as a narrative
-The fact that [your brand] (like Vignali) grows without VC is a powerful narrative:
-- "We're an Italian startup that grows on its own strength"
+If [your brand] (like Vignali) grows without VC, that is a powerful narrative:
+- "We're a family logistics company that has grown with its own money for 30 years"
 - "We have no investors to please — we answer only to our clients"
-- This narrative creates empathy with target SMBs (which are bootstrapped by definition)
+- This narrative creates empathy with small business customers (most of which are bootstrapped too)
 
 ## Hook and Virality Techniques
 
@@ -187,28 +187,28 @@ The fact that [your brand] (like Vignali) grows without VC is a powerful narrati
 Tell a personal transformation story that the audience wants to replicate.
 - Pattern: "From [initial situation] to [extraordinary result] — here's how"
 - Example: "From a blog at zero to EUR 300K/year revenue in 2 years"
-- **For [your brand]**: "From 200 CVs to read by hand to 5 perfect candidates automatically — here's how it works"
+- **For [your brand]**: "From 3 days to answer a quote request to 4 hours. We changed one step in the process" (manufacturing supplier)
 
 **2. The Impossible Number Hook**
 A data point that seems impossible and sparks curiosity.
 - Pattern: "[Surprising number] without [expected constraint]"
 - Example: "EUR 5 million in revenue without a single euro of external funding"
-- **For [your brand]**: "0 CVs read by hand. 3 perfect hires. How? AI reasoning."
+- **For [your brand]**: "[N] new members in a year without spending a euro on ads" (local gym, use your real figure)
 
 **3. The Anti-Guru Hook**
 Challenge the sector's common narrative.
 - Pattern: "Everyone says [X]. The truth is [Y]"
-- **For [your brand]**: "Everyone says you need an ATS with more filters. The truth is that filters are the problem."
+- **For [your brand]**: "Everyone says you need a bigger warehouse. Our late deliveries dropped when we made it smaller." (logistics company, only if it happened)
 
 **4. The Community/Sharing Hook**
 Activate the sense of belonging.
 - Pattern: "If you do [X], then you're one of us"
-- **For [your brand]**: "If you've ever received a CV with a beach photo, raise your hand. You're one of us."
+- **For [your brand]**: "If you've ever sent an invoice to the wrong client, raise your hand. You're one of us." (B2B invoicing SaaS)
 
 **5. The "Behind the Scenes" Hook**
 Showing behind-the-scenes creates curiosity and authenticity.
 - Pattern: "Let me show you how [hidden process]"
-- **For [your brand]**: "Let me show you how your brand's AI analyzes a CV in 3 seconds. And what it finds that a human would never see."
+- **For [your brand]**: "Let me show you the files Claude Code reads before it writes a single line of a post" (AI Social Media Manager)
 
 ### Vignali's content structural patterns
 
@@ -262,9 +262,9 @@ Showing behind-the-scenes creates curiosity and authenticity.
 ### Adaptable phrases for your brand
 
 - "Information + Entertainment = your brand's tone. Every post must teach something AND make people smile."
-- "A strong Italian HR community doesn't exist yet. [your brand] can create it."
-- "Every SEO article ranked for 'how to hire in SMBs' is a property that generates leads for years."
-- "We have no investors. We answer only to HR professionals who want to work better."
+- "A strong community of [your audience] doesn't exist yet in [your market]. [your brand] can create it."
+- "Every SEO article ranked for 'how to read a commercial lease' is a property that generates leads for years." (law office)
+- "We have no investors. We answer only to the shop owners who buy from us." (wholesale supplier to independent retailers)
 
 ## Key Resources
 

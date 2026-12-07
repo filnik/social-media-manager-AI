@@ -153,27 +153,27 @@ Montemagno chose the generalist audience. For [your brand]:
 **1. The Surprising Case Study Hook**
 Start with a fact/story that seems incredible.
 - Pattern: "You know what [person/company] did? [surprising fact]"
-- **For [your brand]**: "A company in Bergamo hired their best employee from a CV that any ATS would have discarded. Let me tell you how."
+- **For [your brand]**: "A hardware store in Bergamo doubled its online orders without a website redesign. It changed the delivery promise on the product page from 'up to 5 days' to 'tomorrow if you order by 3pm'." (independent retailer)
 
 **2. The Provocative Question Hook**
 A question the audience can't ignore.
 - Pattern: "Have you ever wondered why [counterintuitive phenomenon]?"
-- **For [your brand]**: "Have you ever wondered why the best candidates never get called for an interview?"
+- **For [your brand]**: "Have you ever wondered why the gym is packed on Monday and half empty by Thursday?" (local gym)
 
 **3. The Current Trend Hook**
 Latch onto something happening right now.
 - Pattern: "[Current news/trend] — here's what it means for you"
-- **For [your brand]**: "AI is changing everything. Including how you hire. And no, I'm not talking about ChatGPT."
+- **For [your brand]**: "Everyone is using AI to write LinkedIn posts this year, and you can spot most of them by the second line. I'll show you the three habits that give them away." (AI Social Media Manager)
 
 **4. The "Let Me Tell You" Hook**
 Promise of a personal story.
 - Pattern: "Let me tell you [personal experience/anecdote]"
-- **For [your brand]**: "Let me tell you what happened when we tested our AI on 1,000 real CVs"
+- **For [your brand]**: "Let me tell you what happened when we sent our first batch of e-invoices the day the new rules came in" (B2B invoicing SaaS)
 
 **5. The Number Hook**
 A specific data point that sparks curiosity.
 - Pattern: "[Specific number] — and let me explain why"
-- **For [your brand]**: "73%. That's the percentage of HR professionals who admit to choosing candidates 'by gut feeling.' Let me explain why that's a problem."
+- **For [your brand]**: "[N]%. That's the share of our new clients who had never seen their own cash flow on a single page. Let me explain why that matters." (accounting firm, with your own figure)
 
 ### Montemagno video structural patterns
 
@@ -241,10 +241,10 @@ A specific data point that sparks curiosity.
 
 ### Adaptable phrases for your brand
 
-- "I'm not going to tell you how [your brand] revolutionizes recruiting. I'm going to tell you what happened when an HR professional at an SMB stopped reading CVs by hand."
-- "Timing is everything. AI in recruiting isn't the future — it's already here. The question is: are you using it or is it using you?"
-- "You don't need magic recipes to hire better. You need to stop doing things the way they were done 10 years ago."
-- "Every day an Italian HR professional loses 4 hours reading CVs. Every day. Does that seem normal to you?"
+- "I'll tell you what happened when the owner of a small dental practice moved appointment reminders from phone calls to text messages, including the patients who complained." (dental clinic)
+- "The new e-invoicing rules start in [month]. If your invoices still leave as PDFs by email, here is what changes for you." (B2B invoicing SaaS)
+- "There's no magic recipe for on-time deliveries. Most of the gains we've seen came from fixing addresses before the van leaves." (logistics company)
+- "A small law office spends [N] hours a week answering the same five questions by email. We counted ours, and then we put the answers on one page." (law office)
 
 ## Key Resources
 

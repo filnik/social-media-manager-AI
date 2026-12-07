@@ -38,9 +38,9 @@
 
 ## How to Apply to Your Brand
 - **From professional to authoritative creator**: any professional or company with deep vertical expertise can use YouTube to build authority. [Your brand] can position an internal expert as the channel's voice, just as Mazzucchelli did with psychology.
-- **Education as content strategy**: making complex topics in your industry accessible builds trust and positioning. An HR SaaS can explain the world of recruiting with the same clarity Mazzucchelli uses to explain psychology.
+- **Education as content strategy**: making complex topics in your industry accessible builds trust and positioning. An invoicing SaaS can explain VAT rules and cash flow with the same clarity Mazzucchelli uses to explain psychology.
 - **"Problem-science-solution" format**: structure videos with (1) a common problem the target audience faces, (2) context with data/research, (3) a practical solution. Works for any B2B sector.
-- **Interviews with industry experts**: invite recognized experts to create content that leverages their authority and audience (the "borrowed authority" effect). Example: an HR tool can interview HR directors, employment lawyers, CEOs.
+- **Interviews with industry experts**: invite recognized experts to create content that leverages their authority and audience (the "borrowed authority" effect). Example: a dental clinic can interview orthodontists, hygienists and a patient who went through a long treatment.
 - **Ultra-long-term consistency**: Mazzucchelli's channel works because he has been publishing since 2012. The key is consistency, not virality.
 
 ## Key Resources

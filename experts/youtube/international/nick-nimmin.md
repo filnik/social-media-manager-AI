@@ -52,7 +52,7 @@ A 3-phase methodology:
 - **"Learn the technicalities. YouTube rewards creators who understand how the platform actually works."** — On the importance of technical knowledge
 
 ## How to Apply to Your Brand
-- **Start from the niche, not the brand**: even a B2B brand can find a micro-niche on YouTube. Example: instead of "HR software" (too generic), a channel could position itself on "HR process automation for SMBs" — more specific, less competition, more relevance.
+- **Start from the niche, not the brand**: even a B2B brand can find a micro-niche on YouTube. Example: instead of "accounting software" (too generic), a channel could position itself on "month-end closing for small manufacturing firms" — more specific, less competition, more relevance.
 - **Use keyword research as your editorial compass**: before creating any video, verify there's real demand. If nobody is searching for the topic, the video won't be found. Use the YouTube search bar to validate every idea.
 - **Create thematic Series Playlists**: organize videos into logical series. Example: Canva has playlists like "Design for social media", "Branding basics", "Canva for teams" — each playlist is a learning path.
 - **Reply to every comment in the first 30 days**: [your brand] should treat comments as conversations, not as metrics. This builds community and sends positive signals to the algorithm.

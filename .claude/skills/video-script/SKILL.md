@@ -42,11 +42,11 @@ Summarize findings into:
 - 1-2 original angles from the research
 - Patterns from viral videos (hooks, formats, duration, style)
 
-**Note**: if research doesn't produce relevant results, proceed with generation based on sector knowledge.
+**Note**: if research doesn't produce relevant results, proceed without external statistics: the script rests on the brand's first-hand detail, and every number still needs a source.
 
 ### Step 3 — Parse Arguments
 The user provides a topic (required) and optionally:
-- `--pillar N` (1-5): select the content pillar. Default: auto
+- `--pillar N` (1-N, per the brand's `content-pillars.md`): select the content pillar. Default: auto
 - `--framework VN` (V1-V6): select the video framework. Default: auto
 - `--platform reels|tiktok`: target platform. Default: reels
 - `--speaker name`: who speaks in the video. Default: auto (based on brand config)
@@ -59,10 +59,13 @@ If needed, also read:
 
 ### Step 3b — Detect Language
 Determine the language for the script:
-1. Read the `Language:` field from the brand's `brand-voice.md`
+1. Read the language from the brand's `brand-voice.md` (a `Language:` field or a `Language` heading)
 2. If specified, use that language without asking
 3. If not specified, detect the language of the conversation
 4. If the user is speaking a language different from English and no brand language is set, ask: "I notice you're speaking [language]. Should I generate this script in [language]?"
+
+### Step 3c — Collect First-Hand Material (substance test)
+Before writing the script, run the substance test (`framework/ai-detection-signals.md` section 2): at least one detail only the speaker or brand could know (S1), a point of view (S2), a stake (S3). Look in the user's brief, the brand files, the brand's published posts and `brands/[brand]/ai-calibration.md` if it exists. If S1 is missing, ask the user one or two concrete questions now. If they want a draft anyway, use visible `[TO CONFIRM: ...]` placeholders. Never invent the speaker's experiences, numbers or quotes.
 
 ### Step 4 — Generate the Complete Script
 The script must include ALL 5 levels for each time segment. Write all dialogue and on-screen text in the language determined in Step 3b:
@@ -97,13 +100,11 @@ The video must:
 - Follow the emotional structure: Frustration → Escalation → Payoff
 - Have accurate data/statistics with source
 
-**AI Detection Check** (refer to `framework/ai-detection-signals.md`):
-- [ ] No Tier 1/Tier 2 red-flag words in dialogue or on-screen text?
-- [ ] Dialogue sounds like natural speech (contractions, fragments, filler words)?
-- [ ] On-screen text avoids AI-typical phrases and buzzwords?
-- [ ] Sentence rhythm varies (short punchy lines mixed with longer ones)?
-- [ ] No relentless positivity — includes real/honest perspective?
-- [ ] Passes the "would someone actually say this on camera?" test?
+**AI Check** (`framework/ai-detection-signals.md`, sections 6-7):
+- Spoken lines may use fragments, fillers and contractions as real speech does.
+- Apply the Pre-publish AI check (section 7) as the per-format table says for `/video-script`: items 1, 2, 3, 5, 6, 9, 10, 11 on voiceover and dialogue; on-screen text follows the carousel rule.
+- Read every line aloud in the named speaker's voice: anything they wouldn't say on camera to a colleague goes.
+- Never invent the speaker's experiences or numbers; ask, or use a visible `[TO CONFIRM: ...]` placeholder.
 
 ### Step 7 — Present the Script
 Present the finished script with these metadata:
@@ -160,9 +161,9 @@ After presentation, offer:
 
 ## Invocation Examples
 - `/video-script "content creation workflow"` — generate a Reels script with auto framework and pillar
-- `/video-script "the CEO wants 5 candidates by tomorrow" --framework V6 --platform tiktok` — infotainment sketch for TikTok
-- `/video-script "3 screening mistakes" --framework V4` — mini-lesson
-- `/video-script "keyword matching vs AI reasoning" --framework V2 --pillar 4` — split screen comparison
+- `/video-script "the client wants 10 posts by Monday" --framework V6 --platform tiktok` — infotainment sketch for TikTok
+- `/video-script "3 signs a post was written by AI" --framework V4` — mini-lesson
+- `/video-script "single prompt vs brand framework" --framework V2 --pillar 4` — split screen comparison
 
 ## Important Notes
 - The AUDIO text must be the EXACT dialogue, word for word, not a summary

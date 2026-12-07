@@ -59,7 +59,7 @@ Fishkin is known for challenging conventional narratives of the startup and mark
 
 **Step-by-step**:
 
-1. **Define your audience profile** — Who are your ideal customers? (For [your brand]: HR managers, SMB CEOs, TA specialists)
+1. **Define your audience profile** — Who are your ideal customers? (e.g., for an accounting firm: freelancers, owners of shops and restaurants, small-company CFOs)
 2. **Map the sources of influence** — What podcasts do they listen to? What newsletters do they read? What YouTube channels do they follow? What LinkedIn profiles do they follow?
 3. **Identify behaviors** — How do they search for information? Do they use Google, ChatGPT, LinkedIn Search? Do they attend events?
 4. **Find the "hidden gems"** — Sources of influence that a keyword search would never reveal: niche communities, Telegram groups, vertical newsletters
@@ -75,8 +75,8 @@ Fishkin is known for challenging conventional narratives of the startup and mark
 **Step-by-step**:
 
 1. **Distinguish the two audiences**:
-   - **Buyer audience**: the people who buy your product (SMB HR managers)
-   - **Amplifier audience**: the people who share your content (HR consultants, industry bloggers, startup founders)
+   - **Buyer audience**: the people who buy your product (e.g., for a B2B invoicing SaaS: small business owners)
+   - **Amplifier audience**: the people who share your content (e.g., accountants, small-business bloggers, startup founders)
 2. **Create content for amplifiers** — Original research, visualized data, counterintuitive thought leadership, content that makes people "look good" when shared
 3. **Build relationships BEFORE asking for amplification** — Provide value, comment, share their content
 4. **Make sharing easy** — Quotable data, downloadable graphics, tweetable quotes
@@ -158,7 +158,7 @@ For [your brand], the amplifier audience includes:
 - **Industry consultants** — they have many clients and share useful content
 - **Startup founders** — they share content about growth and scaling
 - **Industry influencers** — they share content that makes them "look good"
-- **Entrepreneur communities** — groups where people discuss hiring and team building
+- **Entrepreneur communities** — groups where people discuss suppliers, pricing and cash flow
 
 Create content that THEY want to share: original research, surprising data, counterintuitive insights about your industry.
 
@@ -193,30 +193,30 @@ For [your brand], the metrics that matter are not site clicks:
 Fishkin uses surprising data that challenges expectations as his primary hook.
 - Pattern: "[Shocking data point] — and this changes everything"
 - Example: "58.5% of Google searches generate zero clicks. Is your SEO really working?"
-- **For [your brand]**: "67% of SMB HR professionals don't know what a bad hire actually costs. Spoiler: much more than you think."
+- **For [your brand]**: "[N]% of the shop owners we surveyed couldn't say what a returned parcel costs them. Our average is [N] euros." (logistics company, from your own survey)
 
 **2. The Contrarian Take Hook**
 Challenge a popular opinion or established practice.
 - Pattern: "[Common practice] is a mistake. Here's why"
 - Example: "Attribution is fully broken. Stop measuring clicks."
-- **For [your brand]**: "Your 'smart' keyword-based ATS is rejecting the best candidates. Here's why keyword matching is a flawed design."
+- **For [your brand]**: "Sending patients a reminder 24 hours before the appointment is too late. Most cancellations we get happen 3 days before." (dental clinic, only if your data shows it)
 
 **3. The Honest Vulnerability Hook**
 Share a failure or uncomfortable truth about your own experience.
 - Pattern: "I got [thing] wrong and here's what I learned"
 - Example: Fishkin wrote openly about the depression that led him to leave the CEO role
-- **For [your brand]**: Founders can share mistakes in building the product, bad hires they made before their own brand, moments of doubt
+- **For [your brand]**: Founders can share mistakes in building the product, the first big client they lost, moments of doubt (e.g., a software team posting about the release they had to roll back)
 
 **4. The "Terrible Advice" Hook**
 Take popular advice and dismantle it.
 - Pattern: "'[Popular advice]' — that's terrible advice. Here's why"
 - Example: "You don't got to be everywhere. That is terrible advice."
-- **For [your brand]**: "'Just put the right keywords in your job posting and resumes will pour in.' Terrible advice. Here's why."
+- **For [your brand]**: "'Write a better prompt and the AI will sound like you.' We tried that for a month, and the posts only improved when we wrote down the brand voice in a file." (AI Social Media Manager)
 
 **5. The Numeric Framework Hook**
 Present a specific number of tactics/principles/mistakes.
 - Pattern: "[N] [things] that [result]"
-- **For [your brand]**: "4 things your ATS can't do (but AI reasoning can)"
+- **For [your brand]**: "4 clauses to check before you sign a commercial lease" (law office)
 
 ### Fishkin's structural content patterns
 
@@ -283,10 +283,10 @@ Present a specific number of tactics/principles/mistakes.
 
 ### Adaptable phrases for your brand
 
-- "Your ATS measures clicks on job postings. But how many excellent candidates are you losing in the process?"
+- "Your analytics count clicks on the website. They don't count the customer who heard about you at the school gate."
 - "You don't need to be on every platform. You need to be where your target audience looks for solutions"
 - "Stop creating bait-content. Give all the value in the post — those who want to go deeper will seek you out"
-- "Your target customer isn't searching for 'ATS software' on Google. They're searching for 'how to hire faster.' Know your audience."
+- "Your target customer isn't searching for 'invoicing software' on Google. They're searching for 'how to get a client to pay.' Know your audience."
 - "Original research on the state of your industry is the content that amplifiers WANT to share"
 
 ## Key Resources

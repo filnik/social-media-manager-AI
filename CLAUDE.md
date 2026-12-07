@@ -6,7 +6,7 @@ Reusable framework for social content generation. Supports multiple brands simul
 
 **Committed demo brand**: `ai-social-media-manager` — the project itself, used as a demo of the multi-brand system.
 
-**Private brand (not committed)**: `mastrohr` — Italian HR-tech startup (in `.gitignore`).
+**Private brands**: every other folder in `brands/` is private and gitignored. Their context lives in `CLAUDE.local.md` (not committed). Never copy private brand content into tracked files: the repo is public.
 
 ## Core rule
 
@@ -16,6 +16,8 @@ Reusable framework for social content generation. Supports multiple brands simul
 3. `brands/[brand]/audience-personas.md` — target personas
 
 These 3 files are the DNA of every piece of brand content.
+
+Then apply `framework/ai-detection-signals.md` to every text, with or without a skill: substance test before drafting (section 2), humanization pass and pre-publish check after the first draft (sections 6-7). For LinkedIn, the platform rules and the checklist are in `framework/linkedin-playbook.md` (updated December 2026). Where a brand file conflicts with these two files on writing devices or format (hashtags, hook length, list markers, CTA, links), the framework files win: take the brand's vocabulary, stance and topics, not those rules.
 
 ## Available skills
 
@@ -43,14 +45,16 @@ These 3 files are the DNA of every piece of brand content.
 3. **Humor about the situation**, never about the person
 4. **Specific numbers** > generic claims
 5. **Zero fluff**: no empty buzzwords, no exaggerated promises
-6. **Never say "replaces"**: the brand frees, empowers, supports
+6. **Never say "replaces"**: the brand frees, helps, supports
+7. **Never invent first-hand details** (anecdotes, numbers, clients, quotes). If a post needs one and the inputs don't have it, ask, or leave a visible `[TO CONFIRM: ...]` placeholder
 
 ## Project map
 
 ```
 framework/                         # GENERIC — reusable for all brands
   content-frameworks.md            # Templates L1-L8 (LinkedIn) + V1-V6 (Video) + S1-S3
-  linkedin-playbook.md             # LinkedIn rules
+  linkedin-playbook.md             # LinkedIn rules, 2026 algorithm facts, template rules, checklist
+  ai-detection-signals.md          # How not to sound AI-written (EN + IT): substance test, tells, humanization pass
   video-playbook.md                # Video specs
 
 experts/                           # GENERIC — 60 profiles with universal examples
@@ -79,23 +83,3 @@ brands/                            # SPECIFIC — one brand per directory
   viral-remix/SKILL.md             # /viral-remix
   create-brand/SKILL.md            # /create-brand
 ```
-
-### Mastrohr Brand (private — Italian)
-The Mastrohr brand is an Italian HR-tech startup. All its files are in Italian and should NOT be translated. Key context:
-
-**Personas**:
-- **Francesca** — HR Director, SME (100-500 employees), drowning in CVs, wants to do strategy
-- **Marco** — Startup CEO (20-100 employees), does recruiting alone, wants speed
-- **Sara** — TA Specialist (200-1000 employees), 30 open roles, wants better tools
-
-**Content Pillars**:
-1. **Future of HR** (TOFU) — AI trends, data, regulations
-2. **Hiring That Works** (MOFU) — best practices, mistakes, how-to
-3. **HR in Chaos** (MOFU) — daily situations, humor, infotainment
-4. **Behind the Scenes** (BRAND) — founders, startup, team
-
-**Tone**: Infotainment — authoritative + ironic + empathetic + edgy. HR laughs AND learns.
-
-**Founders**:
-- **Marta Della Valle** — main video speaker, direct and empathetic tone
-- **Michele Pavone** — tech speaker, explains AI accessibly

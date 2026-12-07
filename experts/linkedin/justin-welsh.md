@@ -206,7 +206,7 @@ Welsh's model proves that you don't need huge teams to make an impact on LinkedI
 **3. The numbered list with a promise**
 - Number + clear benefit in the title
 - The reader knows exactly what they'll get
-- *Example*: "7 mistakes 90% of SMBs make in recruiting (#4 costs thousands)"
+- *Example*: "7 mistakes most small shops make with their first online store (#4 costs thousands)"
 
 **4. The provocative question**
 - A question the target can't ignore

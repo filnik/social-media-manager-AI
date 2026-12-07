@@ -110,7 +110,7 @@ The 17-step framework organized in 3 phases. From the 2nd edition of "Everybody 
 | 16 | **Let It Go with Love** | Publish without perfectionism. At some point you have to let go |
 | 17 | **Reconcile Emotions** | Accept the mix of pride and doubt after publishing. It's normal |
 
-> **Application for [your brand]**: This framework is directly applicable to LinkedIn posts. For each post: define the objective (awareness? lead?), write the TUFD without self-censoring, rewrite imagining an HR manager at an Italian SME, add your brand's ironic tone, cut the superfluous.
+> **Application for [your brand]**: This framework is directly applicable to LinkedIn posts. For each post: define the objective (awareness? lead?), write the TUFD without self-censoring, rewrite imagining one specific reader (the office manager of a three-chair dental clinic, the operations lead at a regional logistics company), add your brand's tone, cut the superfluous.
 
 ---
 
@@ -120,17 +120,17 @@ From the book of the same name written with C.C. Chapman (2011). Framework for c
 
 | # | Rule | Application for [your brand] |
 |---|--------|----------------------|
-| 1 | **Embrace Being a Publisher** | [your brand] is not "just" an HR tool. It's a media company that publishes content about the future of recruiting |
-| 2 | **Insight Inspires Originality** | Start from real recruiting data (average hiring times, costs, pain points) to generate original insights |
+| 1 | **Embrace Being a Publisher** | An accounting firm is not "just" a firm that files returns. It's a publisher of plain-language content on taxes, cash flow and deadlines for small business owners |
+| 2 | **Insight Inspires Originality** | Start from your own data (a logistics company's average delivery delays, a dental clinic's no-show rate, the questions clients ask most) to generate original insights |
 | 3 | **Build Momentum** | Consistency > virality. Publish regularly, create recurring series, build anticipation |
 | 4 | **Speak Human** | Enough with "synergistic end-to-end solutions." Talk the way your target would talk at a bar |
 | 5 | **Reimagine, Don't Recycle** | Don't republish the same content. Transform it: a data point becomes a meme, then a carousel, then a thread |
 | 6 | **Share or Solve, Don't Shill** | Never sell directly. Every post must share an insight OR solve a problem. The product comes later |
-| 7 | **Show, Don't Just Tell** | Don't say "our AI is better." Show a real before/after of a recruiting process |
-| 8 | **Do Something Unexpected** | The unexpected breaks the scroll. An HR post that starts with a recipe? A job description written like a dating profile? |
+| 7 | **Show, Don't Just Tell** | Don't say "our AI is better." Show a real before/after: a gym's onboarding flow, an invoicing SaaS's month-end close, a repo's README before and after the rewrite |
+| 8 | **Do Something Unexpected** | The unexpected breaks the scroll. A law office post that starts with a recipe? A logistics update written like a weather forecast? |
 | 9 | **Stoke the Campfire** | Build community, not audience. Ask questions, respond to comments, create rituals (e.g., weekly segment) |
 | 10 | **Create Wings and Roots** | Wings = content that travels (shareable). Roots = content that grounds the brand identity |
-| 11 | **Play to Your Strengths** | [your brand] has two strengths: HR-tech expertise + an ironic tone. Don't imitate boring B2B corporate players |
+| 11 | **Play to Your Strengths** | Name your two real strengths (e.g., deep domain expertise + a recognizable tone) and build on them. Don't imitate boring B2B corporate players |
 
 ---
 
@@ -150,15 +150,15 @@ And this matters because ________________ [how the customer becomes the hero]."
 **Application for [your brand]:**
 ```
 "Once upon a time there was [your brand].
-It has the ability to read CVs like a senior recruiter -- but in 3 seconds.
-Some doubt it because 'AI can't understand people.'
-But one day the HR manager of an SME with 47 open positions
-and 3,000 CVs to read found himself with no time and no budget.
-Which means he needed a way to intelligently screen
-without losing the best candidates.
-And this matters because now that HR manager hires
-the right people in half the time -- and gets back to the work
-he loves: talking to people, not reading CVs."
+It sends invoices and chases late payments on its own.
+Some doubt it because 'my clients only pay when I call them.'
+But one day the owner of a 12-person design studio
+found [N] invoices more than 60 days overdue at year end.
+Which means she needed reminders that went out on time
+without her writing each one by hand.
+And this matters because now she gets paid in [N] days
+instead of [M], and spends her Friday afternoons
+on client work instead of on the phone with accounts payable."
 ```
 
 **The 4 Pillars of Brand Story According to Handley:**
@@ -202,9 +202,9 @@ This is NOT addition. It's multiplication. If any one of the three factors is ze
 
 | Factor | Meaning | Example for [your brand] |
 |---------|-------------|------------------|
-| **Useful** | Solves a concrete problem | "3 interview questions to tell if a candidate will stay" |
-| **Empathy** | Understands the reader's pain | "We know: reading 200 CVs for a junior role makes you want to change careers" |
-| **Inspired** | Inspires action or change | "Here's how a 15-person company hired 8 talents in 30 days" |
+| **Useful** | Solves a concrete problem | "3 questions to ask a courier before you sign a delivery contract" |
+| **Empathy** | Understands the reader's pain | "Rebooking 40 no-show patients on a Monday morning makes anyone at a dental front desk want to change careers" |
+| **Inspired** | Inspires action or change | "How a 15-person accounting firm cut its month-end close from 9 days to 4" |
 
 ---
 
@@ -215,32 +215,32 @@ This is NOT addition. It's multiplication. If any one of the three factors is ze
 1. **Apply the Writing GPS in a condensed version for LinkedIn:**
    - GOAL: Every post has ONE objective (awareness, engagement, conversion)
    - TUFD: Write the post in one go, no self-censoring
-   - REWRITE TO ONE: Rewrite imagining an HR manager at an SME
+   - REWRITE TO ONE: Rewrite imagining one specific reader (e.g., the owner of an independent bike shop)
    - VOICE: Add [your brand]'s tone (irony + competence)
    - EDIT: Cut everything that doesn't add value. If you can remove it without losing meaning, remove it
 
 2. **"Assume the reader knows nothing. But don't assume the reader is stupid."**
-   - Explain HR-tech concepts without being condescending
-   - Don't assume everyone knows the difference between AI reasoning and keyword matching
+   - Explain technical concepts without being condescending
+   - Don't assume everyone knows the difference between a prompt and a set of files the model reads every time (for the AI Social Media Manager demo brand) or between cash and accrual accounting (for an accounting firm)
    - But don't treat the audience as if it's their first day on the job
 
 3. **Write to ONE person**
-   - Don't write "for SMEs." Write for a specific person -- a 42-year-old HR director at a manufacturing company who's losing candidates because his hiring process takes 45 days
+   - Don't write "for SMEs." Write for a specific person -- a 42-year-old operations manager at a manufacturing supplier who's losing orders because quotes take 10 days to go out
 
-### How to Make HR-Tech Tone Accessible and Witty
+### How to Make a Technical Tone Accessible and Witty
 
 **"Speak Human" technique applied:**
-- BEFORE: "Our AI recruiting solution uses advanced reasoning algorithms to optimize the talent acquisition process"
-- AFTER: "Our AI reads CVs the way you would after 3 coffees and 8 hours of sleep. In other words: well."
+- BEFORE: "Our end-to-end route optimization platform leverages advanced algorithms to maximize last-mile delivery efficiency"
+- AFTER: "Our software plans the van routes the way your best driver would after 3 coffees and 8 hours of sleep, so the 9am deliveries stop arriving at 11."
 
 **"Do Something Unexpected" technique:**
-- An HR post that starts talking about dating apps
+- A law office post on contract clauses that starts talking about dating apps
 - A reflection on AI that starts with a grandmother's recipe
-- An analysis of hiring costs told like a true crime podcast episode
+- An analysis of a gym's membership cancellations told like a true crime podcast episode
 
 **"Share or Solve, Don't Shill" technique:**
-- NEVER: "[your brand] reduces screening time by 60%" (shill)
-- YES: "Here are 3 ways to reduce screening time, with or without AI" (share/solve, with [your brand] mentioned as one of the ways)
+- NEVER: "[your brand] cuts invoice processing time by 60%" (shill)
+- YES: "3 ways to get invoices paid faster, with or without software" (share/solve, with [your brand] mentioned as one of the ways)
 
 ### How to Balance Authority and Lightness
 
@@ -250,18 +250,18 @@ Culture x Story x Empathy = Tone of Voice
 ```
 
 **For [your brand] this means:**
-- **Culture**: The culture is that of SMEs -- pragmatic, relational, allergic to American corporate bullshit
+- **Culture**: For a brand selling to small businesses, the culture is that of SMEs -- pragmatic, relational, allergic to American corporate bullshit
 - **Story**: REAL stories. Names, numbers, recognizable contexts
-- **Empathy**: Understanding that the pain point is not "digital transformation" but "I can't find anyone and my boss is asking me why"
+- **Empathy**: Understanding that the pain point is not "digital transformation" but "the shipment is late again and the client is asking me why"
 
-**Practical rule**: For every post, ask yourself: "Would an HR manager share this with a colleague saying 'check this out'?" If the answer is no, rewrite.
+**Practical rule**: For every post, ask yourself: "Would my reader (the clinic manager, the plant supervisor, the freelance marketer) share this with a colleague saying 'check this out'?" If the answer is no, rewrite.
 
 ### Editing Techniques for Stronger Hooks
 
 **Handley's 4-step editing framework:**
 
 1. **Robot Edit** - Fix mechanical errors (grammar, typos, punctuation). Tools: Grammarly, LanguageTool
-2. **Human Edit** - Have someone outside the team read it. A friend, a real HR manager. Ask: "Where did you get bored?"
+2. **Human Edit** - Have someone outside the team read it. A friend, a real member of your target audience. Ask: "Where did you get bored?"
 3. **Read Aloud** - Read the post out loud. Where you stumble, the reader stumbles. Where you get bored, the reader scrolls
 4. **Eyeball for Scanners** - 80% of people scan, they don't read. Every LinkedIn post must work even for someone who reads ONLY:
    - The first line (hook)
@@ -278,7 +278,7 @@ Handley dedicates an entire chapter of Everybody Writes to hook techniques. The 
 
 1. **Never start with an introduction** - Not "In this post we'll talk about..." But straight into the action
 2. **The Ugly First Draft frees the best hooks** - Often the perfect hook is buried in paragraph 3 or 4 of the first draft. By writing freely, you find it. Then you move it to the opening
-3. **Contrarian Opening** - Start with something that contradicts expectations: "The CV is dead. (No, not really. But I got you to click.)"
+3. **Contrarian Opening** - Start with something that contradicts expectations: "The annual gym membership is dead. (Not really. But I got you to click.)"
 4. **Personal Story as Gateway** - A personal story as a bridge to the professional topic
 
 ### Recurring Patterns (Openings, Closings, Structure)
@@ -286,15 +286,15 @@ Handley dedicates an entire chapter of Everybody Writes to hook techniques. The 
 **Handley-style opening patterns:**
 | Pattern | Example for your brand |
 |---------|---------------------|
-| **Shocking data point** | "73% of CVs are discarded within the first 6 seconds. [your brand]'s AI reads them all. In 3." |
-| **Provocative question** | "What if the perfect candidate were already in your database and you didn't know it?" |
-| **Micro-story** | "Monday morning. 347 CVs. One coffee. And the certainty that you'd need 346 more." |
-| **Counterintuitive statement** | "The problem with recruiting isn't finding candidates. It's finding the TIME to look at them." |
-| **Confession** | "I made a bad hire. Two, actually. Here's what I learned." |
+| **Shocking data point** | "[N]% of our booked cleanings last quarter were no-shows, and every one of them had received a reminder email." (dental clinic) |
+| **Provocative question** | "How many of the clients you lost last year had an unanswered invoice question in their inbox?" (accounting firm) |
+| **Micro-story** | "On Monday morning our only forklift driver called in sick, with 14 pallets due out by noon." (manufacturing supplier) |
+| **Counterintuitive statement** | "Most of my clients come to me after the contract is signed, which is about three weeks too late for me to help." (law office) |
+| **Confession** | "I signed a 3-year lease on a second location and closed it after 8 months, with [N] members who never moved over." (local gym) |
 
 **Closing patterns:**
 - **Callback to the opening** - Recall the opening image or phrase
-- **Soft CTA as a question** - "And you? How much time do you REALLY spend reading CVs?"
+- **Soft CTA as a question** - "If you run a small gym, how many weeks does a new member last before the first missed visit?"
 - **Memorable one-liner** - A sentence worth screenshotting
 - **Ironic punchline** - A light closing that leaves a smile
 
@@ -315,11 +315,11 @@ CLOSING + CTA (1-2 lines) --> invites action/comment
 
 Handley's specific techniques:
 
-1. **Everyday analogies** - Connect the technical topic to something universal. AI recruiting becomes "like Shazam, but for talent"
+1. **Everyday analogies** - Connect the technical topic to something universal. Route optimization software becomes "like Google Maps, but it also knows which customer is never home before 10"
 2. **Humor as a vehicle** - Irony lowers defenses and makes content memorable. Not forced humor, but sharp observations about reality
-3. **Data + Emotion** - A data point alone is cold. A data point inside a story is a bomb. "3,000 CVs in inbox. 1 HR manager. 0 interns. Do the math."
-4. **The "Show, Don't Tell" framework** - Don't explain why AI recruiting is useful. Show a before and after. Screenshots, real numbers, timelines
-5. **Surprise Factor** - "The best-performing posts use unexpected frameworks" (Handley). Example: talking about recruiting starting from Neapolitan pizza
+3. **Data + Emotion** - A data point alone is cold. A data point inside a story is a bomb. "One bookkeeper had 3,000 receipts to match before the VAT deadline, with two days left and no help."
+4. **The "Show, Don't Tell" framework** - Don't explain why your invoicing software is useful. Show a before and after. Screenshots, real numbers, timelines
+5. **Surprise Factor** - "The best-performing posts use unexpected frameworks" (Handley). Example: talking about warehouse logistics starting from Neapolitan pizza
 6. **White Space = Oxygen** - Visual breathing room makes even the densest topic readable. 1-2 line paragraphs max on LinkedIn
 
 ---

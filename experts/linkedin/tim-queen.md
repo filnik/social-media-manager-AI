@@ -74,7 +74,7 @@ LinkedIn isn't just a social network. It's a professional search engine. Optimiz
 - Maximum 8-10 words
 - Must work as a hook: the reader must want to swipe
 - Include: number + clear benefit
-- Example: "5 mistakes costing your SMB candidates"
+- Example: "5 mistakes costing your clinic new patients"
 
 **Slides 2-N — The Content**
 - ONE concept per slide (never two)
@@ -99,7 +99,7 @@ LinkedIn isn't just a social network. It's a professional search engine. Optimiz
 | File format | PDF |
 | Max words/slide | 50-60 |
 
-> *Example for a B2B brand*: Carousel "Keyword Matching vs AI Reasoning in 5 Differences" — Slide 1: hook title, Slides 2-6: one difference per slide with visual comparison, Slide 7: "Which approach do you use?" (engagement CTA). This type of carousel generates high reach + saves + comments.
+> *Example for a B2B brand*: Carousel "Spreadsheet vs Invoicing Software in 5 Differences" (B2B invoicing SaaS) — Slide 1: hook title, Slides 2-6: one difference per slide with visual comparison, Slide 7: "How many days late was the last invoice you chased?" (engagement CTA). This type of carousel generates high reach + saves + comments.
 
 ---
 
@@ -140,31 +140,31 @@ LinkedIn isn't just a social network. It's a professional search engine. Optimiz
 - The top performer overall
 - Structure: cover — 1 mistake per slide — final CTA slide
 - Works because: the target wants to know if they're making them
-- Example: "7 screening mistakes that cost you the best candidates"
+- Example: "7 packing mistakes that cost your online shop a return" (logistics company)
 
 **Template 2 — "X vs Y" (Comparison)**
 - Compares two approaches, methods, or tools
 - Structure: cover — 1 difference per slide — conclusion
 - Works because: polarization generates engagement
-- Example: "Manual screening vs AI reasoning: 5 differences"
+- Example: "One prompt vs a brand-voice file: 5 differences in the post you get" (AI Social Media Manager)
 
 **Template 3 — "How to [Do X] in [N] Steps"**
 - Practical how-to, immediately actionable
 - Structure: cover — 1 step per slide — summary
 - Works because: practical value generates saves
-- Example: "How to screen 200 resumes in 3 hours (5 steps)"
+- Example: "How to read a commercial lease in 30 minutes (5 steps)" (law office)
 
 **Template 4 — "The [N] Lessons from [Experience]"**
 - Insights extracted from a real experience
 - Structure: cover with context — 1 lesson per slide — conclusion
 - Works because: combines storytelling + practical value
-- Example: "5 lessons after analyzing 10,000 resumes"
+- Example: "5 lessons after quoting 1,000 custom parts" (manufacturing supplier)
 
 **Template 5 — "The Future of [Industry]"**
 - Trends and predictions
 - Structure: cover — 1 trend per slide — implications
 - Works because: generates comments (agreement/disagreement)
-- Example: "The future of recruiting: 5 trends for 2026"
+- Example: "The future of independent bookshops: 5 trends for 2026" (independent retailer)
 
 ---
 
@@ -205,15 +205,15 @@ Use the 5 carousel templates as a recurring system:
 
 **1. The cover with number + pain point**
 - The number promises concreteness, the pain point promises relevance
-- *Example*: "5 reasons you're losing candidates (without knowing it)"
+- *Example*: "5 reasons your gym members quit in March (without telling you)"
 
 **2. The cover with a provocative question**
 - A question the target can't ignore
-- *Example*: "Is your selection process still stuck in 2015?"
+- *Example*: "Is your month-end close still stuck in 2015?"
 
 **3. The cover with a shock data point**
 - A surprising number that creates curiosity
-- *Example*: "73% of resumes get discarded without being read"
+- *Example*: "[N]% of our patients had never been shown how to floss" (dental clinic, from your own data)
 
 **4. The "tease" on the first slide**
 - A preview of the most interesting content
